@@ -1,48 +1,48 @@
 {
-  "at": "2026-11-28T23:39:25.274Z",
+  "at": "2026-11-29T07:15:52.545Z",
   "channels": [
-    "FaKT Pauranik Katha",
-    "Jagannath Toons",
-    "Shri Leela Charitam",
-    "Divine Soul India",
-    "FaKT Dharmik Katha"
+    "GK Hindi Stories 1m",
+    "The Divine Journey",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha"
   ],
   "wants": [
     {
-      "topic": "Unusual and emotional Shiv Leela stories involving ordinary devotees (Amma/elderly people/humble villagers)",
-      "evidence": "Shri Leela Charitam videos like 'जब वृद्ध के प्राण लेने पहुँचे यमराज, तो स्वयं महादेव को झाड़ू लगाते देख रह गया दंग!' hit 22.14x vsNormal and 8.9M+ views ('बुढी अम्मा भगवान शिव को झाड़ू लेकर क्यों भगाने लगी').",
+      "topic": "Nostalgic and Historical Perspectives on Rituals ('100 Years Ago' style)",
+      "evidence": "The Divine Journey's '100 साल पहले Chhath Puja कैसी होती थी?' performed at 70.87x normal and 'पुराने जमाने में एकादशी कैसे रखते थे?' performed at 12.51x normal.",
       "strength": 10
     },
     {
-      "topic": "Time-sensitive major seasonal Vrat Kathas with complete Puja Vidhi and Niyam",
-      "evidence": "FaKT Pauranik Katha's Devuthani Ekadashi reached 93.01x vsNormal (1.4M views in 10 days) and Kartik Purnima reached 52.03x vsNormal.",
+      "topic": "Mata Laxmi & Daridrata / Poor vs. Rich Morality Tales",
+      "evidence": "18 Puranas' 'माता लक्ष्मी और दरिद्रता की परीक्षा' achieved 35.17x normal and 'माँ लक्ष्मी ने अमीर जेठानी का महल छोड़ गरीब बहू के घर बनाई खीर' achieved 2.99x normal.",
       "strength": 9
     },
     {
-      "topic": "Curiosity and humor-driven animated Mahadev stories with unexpected plot twists",
-      "evidence": "Jagannath Toons hit 17.02x vsNormal with 'बुरे फसे महादेव 😢' (3.3M views) and 4.77x with 'महादेव का चाँद अढ़ैया से डर कर भाग गया?!'.",
+      "topic": "Divine Intervention in Human Suffering (Mahadev-Parvati saving the needy/childless)",
+      "evidence": "18 Puranas' 'आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब बहन की सूनी गोद?' performed at 3.2x normal.",
       "strength": 8
     },
     {
-      "topic": "Nirgun and Chetawani philosophical Bhajans over general devotional songs",
-      "evidence": "Divine Soul India's Chetawani Nirgun Bhajan outperformed standard Khatu Shyam and Radha Krishna songs (2.36x vs 0.33x vsNormal).",
-      "strength": 6
+      "topic": "High-Emotion Acts of Charity Leading to Miraculous Karma",
+      "evidence": "GK Hindi Stories' 'प्यासे मुसाफिर को गरीब लड़की ने पानी पिलाया' reached an extraordinary 888.89x normal.",
+      "strength": 9
     }
   ],
   "gaps": [
-    "Heartwarming and dramatic stories showcasing Mahadev's direct, humble interactions with forgotten devotees rather than just high-level Puranic battles.",
-    "Comprehensive Vrat Kathas that combine engaging emotional storytelling with clear, easy-to-follow practical Puja Vidhi rules.",
-    "Lesser-known mythological twists focusing on celestial bodies (e.g., Chandra, Rahu-Ketu, Shani) interacting with main deities in humanized/humorous scenarios."
+    "Historically immersive visual storytelling showing how ancient/100-year-old ancestors practiced major festivals (Ekadashi, Shivratri, Chhath).",
+    "Lesser-known Puranic conflict stories focusing on moral dualities (e.g., Lakshmi vs. Daridrata) rather than standard puja procedure recitations.",
+    "Emotional character-driven Kathas featuring Mahadev-Parvati assisting ordinary villagers rather than dry mythological overviews."
   ],
   "saturated": [
-    "Standard weekly vrat stories with generic narration (e.g., Tuesday/Mangalvar Vrat Katha getting 0 vsNormal).",
-    "Chapter-by-chapter mechanical readings of scripture (e.g., Kartik Mahatmya Adhyay 3 getting 0 views/day).",
-    "Overdone epic combat scenes like standard Ram vs. Ravan battles (0.03x vsNormal on Jagannath Toons).",
-    "Generic devotional songs/bhajans without narrative hooks or storytelling elements."
+    "Generic day-by-day Navratri Kathas (e.g., Siddhidatri Mata Katha dropping to 0.12x normal).",
+    "Standard Pitru Paksha / Garuda Puran summaries without strong narrative hooks (dropping to 0.01x normal).",
+    "Short basic myth explainers (e.g., 'Why Vishnu turned to stone' shorts at 0.03x normal)."
   ],
   "title_patterns": [
-    "Shocking Premise + Emotion/Shock Emoji + Mystery Outcome: 'जब [Character] [Unexpected Action], तो [Deity/Yamraj] [Shocking Reaction]!😱फिर जो हुआ...'",
-    "Curiosity Question Hook: 'बुढी अम्मा/किसान [Deity] को [bizarre action] क्यों करने लगी😱 आखिर [Deity] ने ऐसा क्या कर दिया!'",
-    "Complete Seasonal Festival Format: '[Festival Name] Vrat katha ~ [Hindi Name] ~ [Puja Vidhi / Rules] [Year] ~ पूर्ण व्रत कथा'"
+    "100 साल पहले [Festival/Ritual] कैसी होती थी? | [Year] का महापर्व",
+    "आखिर क्यों [Mata Laxmi/Mahadev] ने अमीर [Relative] का महल छोड़ गरीब [Character] के घर...",
+    "आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब [Character] की [Struggle]?",
+    "[Poor character] ने [Simple Act of Kindness] किया, फिर जो हुआ किसी ने सोचा नहीं था"
   ]
 }
