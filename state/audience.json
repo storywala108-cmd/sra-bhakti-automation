@@ -1,54 +1,48 @@
 {
-  "at": "2026-11-28T01:26:24.666Z",
+  "at": "2026-11-28T23:39:25.274Z",
   "channels": [
-    "KATHA SAGAR",
-    "Rasiya Films",
-    "Mystery of the World",
-    "Anant Gatha",
-    "GuruVaani Studio\n"
+    "FaKT Pauranik Katha",
+    "Jagannath Toons",
+    "Shri Leela Charitam",
+    "Divine Soul India",
+    "FaKT Dharmik Katha"
   ],
   "wants": [
     {
-      "topic": "Domestic drama & daily life struggles resolved by divine intervention (Maa Durga)",
-      "evidence": "GuruVaani Studio's video about an old woman making Maa Durga do chores hit 322.13x vsNormal, and stepmother drama stories hit 45.96x-63.54x vsNormal.",
+      "topic": "Unusual and emotional Shiv Leela stories involving ordinary devotees (Amma/elderly people/humble villagers)",
+      "evidence": "Shri Leela Charitam videos like 'जब वृद्ध के प्राण लेने पहुँचे यमराज, तो स्वयं महादेव को झाड़ू लगाते देख रह गया दंग!' hit 22.14x vsNormal and 8.9M+ views ('बुढी अम्मा भगवान शिव को झाड़ू लेकर क्यों भगाने लगी').",
       "strength": 10
     },
     {
-      "topic": "High-curiosity Puranic secrets and untold post-event consequences",
-      "evidence": "Mystery of the World achieved 44.91x with Markandeya Purana secrets and 14.66x with 'which son was born after Indra fooled Ahalya'.",
+      "topic": "Time-sensitive major seasonal Vrat Kathas with complete Puja Vidhi and Niyam",
+      "evidence": "FaKT Pauranik Katha's Devuthani Ekadashi reached 93.01x vsNormal (1.4M views in 10 days) and Kartik Purnima reached 52.03x vsNormal.",
       "strength": 9
     },
     {
-      "topic": "Modern saint miracle stories framed as divine avatars (Neem Karoli Baba)",
-      "evidence": "Anant Gatha scored 41.38x and 20.2x vsNormal with 'Neem Karoli Baba: Hanuman Ansh Avtar' cinematic films.",
-      "strength": 9
-    },
-    {
-      "topic": "'Full Movie' mega-edits consolidating complete epics into one long video",
-      "evidence": "Rasiya Films got 20.47x vsNormal with 'Ramayana Full Movie in 1 Video', and Anant Gatha got 31.53x with their Ramayan 4K film.",
+      "topic": "Curiosity and humor-driven animated Mahadev stories with unexpected plot twists",
+      "evidence": "Jagannath Toons hit 17.02x vsNormal with 'बुरे फसे महादेव 😢' (3.3M views) and 4.77x with 'महादेव का चाँद अढ़ैया से डर कर भाग गया?!'.",
       "strength": 8
     },
     {
-      "topic": "Lesser-known regional folk kathas (e.g., Adhaiya Brahmana Katha)",
-      "evidence": "Rasiya Films achieved 10.9x and 10.47x vsNormal on videos specifically covering Adhaiya Brahmana.",
-      "strength": 7
+      "topic": "Nirgun and Chetawani philosophical Bhajans over general devotional songs",
+      "evidence": "Divine Soul India's Chetawani Nirgun Bhajan outperformed standard Khatu Shyam and Radha Krishna songs (2.36x vs 0.33x vsNormal).",
+      "strength": 6
     }
   ],
   "gaps": [
-    "Lesser-known consequences of major mythological events (e.g., descendants, lineage born out of divine/cursed events).",
-    "Deep-dive Puranic stories beyond standard Ramayan/Mahabharat episodes (e.g., Markandeya Purana, Ganga Sagar origins).",
-    " cinematic short film treatments for 20th-century Indian saints presented through a divine avatar lens."
+    "Heartwarming and dramatic stories showcasing Mahadev's direct, humble interactions with forgotten devotees rather than just high-level Puranic battles.",
+    "Comprehensive Vrat Kathas that combine engaging emotional storytelling with clear, easy-to-follow practical Puja Vidhi rules.",
+    "Lesser-known mythological twists focusing on celestial bodies (e.g., Chandra, Rahu-Ketu, Shani) interacting with main deities in humanized/humorous scenarios."
   ],
   "saturated": [
-    "Standard day-by-day Navratri ritual kathas (e.g., generic Katyayani story flopped at 0.07x vsNormal).",
-    "Generic Krishna birth in prison scene (Devaki in jail flopped at 0.04x vsNormal).",
-    "Standalone Janmashtami bhajan/HD song tracks (flopped at 0.01x vsNormal).",
-    "Dry historical documentaries without divine miracle focus (Chanakya/Chandragupta history flopped at 0.18x vsNormal)."
+    "Standard weekly vrat stories with generic narration (e.g., Tuesday/Mangalvar Vrat Katha getting 0 vsNormal).",
+    "Chapter-by-chapter mechanical readings of scripture (e.g., Kartik Mahatmya Adhyay 3 getting 0 views/day).",
+    "Overdone epic combat scenes like standard Ram vs. Ravan battles (0.03x vsNormal on Jagannath Toons).",
+    "Generic devotional songs/bhajans without narrative hooks or storytelling elements."
   ],
   "title_patterns": [
-    "Shocking Question / Domestic Conflict Hook: [गॉड] से आखिर क्यों [कैरेक्टर] ने [अनोखा काम / झाड़ू उठाई]?",
-    "Untold Detail / Secret Result: [घटना] के बाद, तब किस [पुत्र/अवतार] का जन्म हुआ?",
-    "Consolidated Feature Format: [विषय] Full Movie | [कहानी] एक ही फिल्म में 🚩",
-    "Avatar Connection Hook: [भगवान] अंश अवतार : The Story Of [संत/बाबा]"
+    "Shocking Premise + Emotion/Shock Emoji + Mystery Outcome: 'जब [Character] [Unexpected Action], तो [Deity/Yamraj] [Shocking Reaction]!😱फिर जो हुआ...'",
+    "Curiosity Question Hook: 'बुढी अम्मा/किसान [Deity] को [bizarre action] क्यों करने लगी😱 आखिर [Deity] ने ऐसा क्या कर दिया!'",
+    "Complete Seasonal Festival Format: '[Festival Name] Vrat katha ~ [Hindi Name] ~ [Puja Vidhi / Rules] [Year] ~ पूर्ण व्रत कथा'"
   ]
 }
