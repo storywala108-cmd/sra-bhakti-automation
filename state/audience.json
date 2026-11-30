@@ -1,48 +1,50 @@
 {
-  "at": "2026-11-29T07:15:52.545Z",
+  "at": "2026-11-30T00:07:59.063Z",
   "channels": [
-    "GK Hindi Stories 1m",
-    "The Divine Journey",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha"
+    "FaKT MAHADEV",
+    "KATHA SAGAR",
+    "Rasiya Films",
+    "Mystery of the World",
+    "Anant Gatha"
   ],
   "wants": [
     {
-      "topic": "Nostalgic and Historical Perspectives on Rituals ('100 Years Ago' style)",
-      "evidence": "The Divine Journey's '100 साल पहले Chhath Puja कैसी होती थी?' performed at 70.87x normal and 'पुराने जमाने में एकादशी कैसे रखते थे?' performed at 12.51x normal.",
+      "topic": "Provocative Riddles & Obscure Relationships in Mahabharata/Puranas",
+      "evidence": "'ऋषि मार्कंडेय ने इंद्र की पत्नी के साथ ऐसा क्यों किया' (53.3x vs normal) and 'दिन में बहन रात को नारी... वह कौन सी स्त्री है' (22.42x vs normal)",
       "strength": 10
     },
     {
-      "topic": "Mata Laxmi & Daridrata / Poor vs. Rich Morality Tales",
-      "evidence": "18 Puranas' 'माता लक्ष्मी और दरिद्रता की परीक्षा' achieved 35.17x normal and 'माँ लक्ष्मी ने अमीर जेठानी का महल छोड़ गरीब बहू के घर बनाई खीर' achieved 2.99x normal.",
+      "topic": "Full-Length Cinematic Movies of Saints as Deity Avatars",
+      "evidence": "Neem Karoli Baba as Hanuman Ansh Avtar Full Movie (40.74x & 20.4x) and Ramayan Full Movie (29.24x & 20.96x)",
       "strength": 9
     },
     {
-      "topic": "Divine Intervention in Human Suffering (Mahadev-Parvati saving the needy/childless)",
-      "evidence": "18 Puranas' 'आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब बहन की सूनी गोद?' performed at 3.2x normal.",
+      "topic": "Post-War Untold Secrets & Taboo Puranic Decisions",
+      "evidence": "'आखिर रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?' (2.86x) and Satyavati-Parashar Rishi story (14.13x)",
       "strength": 8
     },
     {
-      "topic": "High-Emotion Acts of Charity Leading to Miraculous Karma",
-      "evidence": "GK Hindi Stories' 'प्यासे मुसाफिर को गरीब लड़की ने पानी पिलाया' reached an extraordinary 888.89x normal.",
-      "strength": 9
+      "topic": "Lesser-Known Regional Folk Kathas & Rishi Biographies",
+      "evidence": "Adhaiya Brahman Katha series (11.16x & 11.02x) and Complete Markandeya Purana stories",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Historically immersive visual storytelling showing how ancient/100-year-old ancestors practiced major festivals (Ekadashi, Shivratri, Chhath).",
-    "Lesser-known Puranic conflict stories focusing on moral dualities (e.g., Lakshmi vs. Daridrata) rather than standard puja procedure recitations.",
-    "Emotional character-driven Kathas featuring Mahadev-Parvati assisting ordinary villagers rather than dry mythological overviews."
+    "Deep, full-length cinematic coverage of lesser-known Puranic Rishis (Markandeya, Parashar) with focus on controversial/mysterious encounters rather than surface summary",
+    "Nuanced psychological and textual explanations behind morally complex choices in Epics (e.g., Mandodari's remarriage, Ratnavali's rebuke of Tulsidas)",
+    "High-production full movie format compilations focusing on modern saint-avatar connections"
   ],
   "saturated": [
-    "Generic day-by-day Navratri Kathas (e.g., Siddhidatri Mata Katha dropping to 0.12x normal).",
-    "Standard Pitru Paksha / Garuda Puran summaries without strong narrative hooks (dropping to 0.01x normal).",
-    "Short basic myth explainers (e.g., 'Why Vishnu turned to stone' shorts at 0.03x normal)."
+    "Basic deity birth stories without a novel angle (e.g., Krishna birth in jail - 0.04x)",
+    "Generic Navratri day-by-day ritualistic kathas without specific character hooks (0.01x - 0.08x)",
+    "Over-told childhood stories like Hanuman eating the sun, especially with English titles (0.01x)",
+    "Music videos/bhajans uploaded on katha storytelling channels (0.01x)",
+    "Non-mythological historical political dramas like Chanakya & Chandragupta (0.18x)"
   ],
   "title_patterns": [
-    "100 साल पहले [Festival/Ritual] कैसी होती थी? | [Year] का महापर्व",
-    "आखिर क्यों [Mata Laxmi/Mahadev] ने अमीर [Relative] का महल छोड़ गरीब [Character] के घर...",
-    "आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब [Character] की [Struggle]?",
-    "[Poor character] ने [Simple Act of Kindness] किया, फिर जो हुआ किसी ने सोचा नहीं था"
+    "[Shocking Riddle/Contradictory Phrase] | [Character/Purana Name] | [Channel Name]",
+    "आखिर [Deity/Character] ने [Unexpected Action] क्यों किया? | [Epic Name] का अनसुना रहस्य",
+    "[CHARACTER/EPIC]: Full Movie || [Topic/Miracles] || 4K ULTRA HD / Short Film",
+    "[Obscure Character/Rishi] की संपूर्ण कथा | [Shocking Incident/Union]"
   ]
 }
