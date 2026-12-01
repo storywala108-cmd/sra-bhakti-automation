@@ -1,48 +1,41 @@
 {
-  "at": "2026-11-30T08:05:00.588Z",
+  "at": "2026-12-01T08:32:45.364Z",
   "channels": [
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Jagannath Toons",
-    "Shri Leela Charitam",
-    "Divine Soul India"
+    "FaKT Dharmik Katha",
+    "GK Hindi Stories 1m",
+    "The Divine Journey",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$"
   ],
   "wants": [
     {
-      "topic": "Mahadev interacting with humble devotees in unexpected, domestic situations",
-      "evidence": "Shri Leela Charitam's videos about Shivji sweeping floors in front of Yamraj (vsNormal 21.87, 2.2M views) and an old woman chasing Shivji with a broom (vsNormal 13.13, 8.9M views).",
+      "topic": "Historical & Nostalgic perspective of Hindu Festivals ('100 साल पहले' angle)",
+      "evidence": "The Divine Journey's video '100 साल पहले Chhath Puja कैसी होती थी?' got 71.54x normal views, and 'पुराने जमाने में एकादशी कैसे रखते थे?' got 12.8x normal views.",
       "strength": 10
     },
     {
-      "topic": "Cosmic origins and secrets from rare scriptures (e.g., Devi Bhagavata Puran, origin of Tridevs, Hayagriva Avatar)",
-      "evidence": "Kalyug Rahasya's videos on Hayagriva story (vsNormal 59.54) and the real parents/origin of Brahma, Vishnu, Mahesh (vsNormal 31.86, 23.23).",
+      "topic": "Emotional Vrat Kathas contrasting piety/poverty with divine grace (Rich vs Poor / Lakshmi vs Daridrata)",
+      "evidence": "18 Puranas video on Diwali Laxmi & Daridrata test got 34.95x normal views; Kojagiri Purnima (Rich Jethani vs Poor Bahu) got 3.08x normal views.",
       "strength": 9
     },
     {
-      "topic": "Seasonal Vrat Kathas featuring strict rules, rituals, and full puranic lore",
-      "evidence": "FaKT Pauranik Katha's Devuthani Ekadashi story hitting vsNormal 91.3 (1.4M views) and Kartik Purnima story hitting vsNormal 47.24.",
-      "strength": 9
-    },
-    {
-      "topic": "Lighthearted Kailash household drama and Mahadev in humorous dilemmas",
-      "evidence": "Jagannath Toons' 'Bure Fase Mahadev' (vsNormal 19.06, 3.4M views) and 'Kailash Par Bawal' (vsNormal 3.96).",
+      "topic": "Seasonal Festival Vrat Kathas bundled with step-by-step Puja Vidhi",
+      "evidence": "FaKT Dharmik Katha's Karwa Chauth (8.24x), Tulsi Vivah (5.33x), and Amla Navami (4.96x) far out-performed their regular channel baseline.",
       "strength": 8
     }
   ],
   "gaps": [
-    "Deep-dive Puranic stories behind lesser-known Vishnu avatars (like Hayagriva) backed by authentic scriptural context rather than superficial summaries.",
-    "Warm, emotionally resonant stories showing Mahadev's tender and playful interactions (Lilas) with ordinary, rural devotees."
+    "Authentic historical and traditional depiction of how ancient vrats/festivals were celebrated 50-100 years ago compared to modern rituals",
+    "Dramatized moral kathas for less-celebrated monthly Purnimas and Amavasyas highlighting divine intervention in poor households"
   ],
   "saturated": [
-    "Generic Ganesha birth stories and basic Ganesha short clips",
-    "Standard Ramayana battle scenes (e.g., Ram vs. Ravan face-offs)",
-    "Repetitive, high-level festival summaries (Govardhan Puja, Bhai Dooj) lacking specific Vrat Vidhi or rare Puranic insights",
-    "Generic romanticized modern bhajan covers"
+    "Standard daily Kartik Mahatmya adhyay readings without visual or narrative drama",
+    "Generic weekly Vrat Kathas (e.g., standard Tuesday/Hanuman Vrat Katha)",
+    "Short generic extracts of Garud Puran without strong curiosity hooks"
   ],
   "title_patterns": [
-    "Shocking Divine Twist: 'जब [Character/Devotee]... तो स्वयं [Deity]... देख रह गया दंग!😱'",
-    "Cosmic Mystery Question: '🔱 [Deity 1], [Deity 2] और [Deity 3] की उत्पत्ति कैसे हुई? असली माता-पिता कौन हैं?'",
-    "Deity in Dilemma Hook: '[Deity] के साथ हुआ बड़ा बवाल / बुरे फँसे [Deity]! 😱'",
-    "Full Ritual & Scripture Anchor: '[Festival Name] Vrat Katha ~ [Year] ~ सम्पूर्ण कथा और पूजा विधि नियम'"
+    "100 साल पहले [Festival/Vrat Name] कैसी होती थी? / पुराने जमाने में [Vrat] कैसे रखते थे?",
+    "[Festival Name] कथा: आखिर क्यों [Deity Name] ने [Dramatic Action/Miracle]?",
+    "[Festival Name] 2026 | [Story Twist], सम्पूर्ण कथा एवं पूजा विधि!"
   ]
 }
