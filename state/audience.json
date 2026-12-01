@@ -1,41 +1,48 @@
 {
-  "at": "2026-12-01T08:32:45.364Z",
+  "at": "2026-12-01T15:58:20.472Z",
   "channels": [
-    "FaKT Dharmik Katha",
-    "GK Hindi Stories 1m",
-    "The Divine Journey",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$"
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "KATHA SAGAR",
+    "Rasiya Films",
+    "Mystery of the World"
   ],
   "wants": [
     {
-      "topic": "Historical & Nostalgic perspective of Hindu Festivals ('100 साल पहले' angle)",
-      "evidence": "The Divine Journey's video '100 साल पहले Chhath Puja कैसी होती थी?' got 71.54x normal views, and 'पुराने जमाने में एकादशी कैसे रखते थे?' got 12.8x normal views.",
-      "strength": 10
-    },
-    {
-      "topic": "Emotional Vrat Kathas contrasting piety/poverty with divine grace (Rich vs Poor / Lakshmi vs Daridrata)",
-      "evidence": "18 Puranas video on Diwali Laxmi & Daridrata test got 34.95x normal views; Kojagiri Purnima (Rich Jethani vs Poor Bahu) got 3.08x normal views.",
+      "topic": "Lesser-known interpersonal conflicts or 'secrets' of deities",
+      "evidence": "FaKT MAHADEV's 'Ratanvali and Tulsidas' (1.1M views) and 'Mandodari and Vibhishan' (275k views) show high engagement with human-like drama in mythological figures.",
       "strength": 9
     },
     {
-      "topic": "Seasonal Festival Vrat Kathas bundled with step-by-step Puja Vidhi",
-      "evidence": "FaKT Dharmik Katha's Karwa Chauth (8.24x), Tulsi Vivah (5.33x), and Amla Navami (4.96x) far out-performed their regular channel baseline.",
+      "topic": "Seasonal/Festival-specific Vrat Kathas (Fast stories)",
+      "evidence": "Gyan Adhyatmik Katha's Diwali and Dhanteras videos consistently hit 5x-7x their normal performance during the festive window.",
+      "strength": 10
+    },
+    {
+      "topic": "Moral-based 3D animation stories",
+      "evidence": "Rasiya Films' high vsNormal (11-20x) shows a strong preference for visual storytelling over static or stock-image slideshows.",
       "strength": 8
+    },
+    {
+      "topic": "Deep dives into Puranic characters (Markandeya, Satyavati)",
+      "evidence": "Mystery of the World's massive 55x vsNormal on the Markandeya story indicates a hunger for niche, scholarly-lite mythological biographies.",
+      "strength": 9
     }
   ],
   "gaps": [
-    "Authentic historical and traditional depiction of how ancient vrats/festivals were celebrated 50-100 years ago compared to modern rituals",
-    "Dramatized moral kathas for less-celebrated monthly Purnimas and Amavasyas highlighting divine intervention in poor households"
+    "Viewers frequently express frustration with 'clickbait' titles that promise a specific answer but provide generic summaries.",
+    "There is a lack of content covering the 'why' behind controversial mythological decisions (e.g., why Mandodari married Vibhishan), leading to questions in the comments.",
+    "Consistent demand for 'Part 2' or 'Next Episode' in long-form series that are often left unfinished by creators."
   ],
   "saturated": [
-    "Standard daily Kartik Mahatmya adhyay readings without visual or narrative drama",
-    "Generic weekly Vrat Kathas (e.g., standard Tuesday/Hanuman Vrat Katha)",
-    "Short generic extracts of Garud Puran without strong curiosity hooks"
+    "Basic 'Mahishasur Vadh' (Durga story) retellings - these are now low-performing commodities.",
+    "Generic 'Krishna Janmashtami' song/story compilations that lack a unique narrative angle.",
+    "Standard 'Hanuman eating the sun' retellings without a new perspective or visual hook."
   ],
   "title_patterns": [
-    "100 साल पहले [Festival/Vrat Name] कैसी होती थी? / पुराने जमाने में [Vrat] कैसे रखते थे?",
-    "[Festival Name] कथा: आखिर क्यों [Deity Name] ने [Dramatic Action/Miracle]?",
-    "[Festival Name] 2026 | [Story Twist], सम्पूर्ण कथा एवं पूजा विधि!"
+    "Using 'Ansuna Rahasya' (Unheard Mystery) or 'Adhbut Katha' (Amazing Story) in the title.",
+    "Incorporating '😱' or '🚩' emojis to signal high-stakes drama or religious reverence.",
+    "Framing titles as questions (e.g., 'Why did X do Y?') to trigger curiosity-based clicks.",
+    "Including the specific festival or Vrat name prominently for search-driven traffic."
   ]
 }
