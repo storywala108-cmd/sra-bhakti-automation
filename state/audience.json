@@ -1,48 +1,40 @@
 {
-  "at": "2026-12-02T10:47:37.257Z",
+  "at": "2026-12-02T15:07:15.653Z",
   "channels": [
-    "Anant Gatha",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Jagannath Toons",
-    "Shri Leela Charitam"
+    "FaKT Dharmik Katha",
+    "GK Hindi Stories 1m",
+    "The Divine Journey",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$"
   ],
   "wants": [
     {
-      "topic": "Humanized/Relatable Interactions with Deities",
-      "evidence": "Shri Leela Charitam's top videos feature gods doing mundane chores (sweeping, working in shops) or being scolded by humans.",
+      "topic": "Historical & Nostalgic Framing of Festivals ('100 years ago' angle)",
+      "evidence": "'100 साल पहले Chhath Puja कैसी होती थी?' (71.87x vsNormal) and 'पुराने जमाने में एकादशी कैसे रखते थे?' (12.98x vsNormal) on The Divine Journey channel",
       "strength": 10
     },
     {
-      "topic": "Origin Stories of Avatars and Deities",
-      "evidence": "Kalyug Rahasya's high performance on Hayagriva and the origin of the Trinity (Brahma, Vishnu, Mahesh).",
+      "topic": "Divine Intervention in Domestic/Family Conflicts (Rich vs. Poor, Jethani vs. Bahu)",
+      "evidence": "'माँ लक्ष्मी ने अमीर जेठानी का महल छोड़ गरीब बहू के घर बनाई खीर' and 'दीवाली की रात माता लक्ष्मी और दरिद्रता की परीक्षा' on ⑱ƥѱȓãήȃ$ (up to 24.44x vsNormal)",
       "strength": 9
     },
     {
-      "topic": "Vrat Katha and Ritual Significance",
-      "evidence": "FaKT Pauranik Katha's massive spike (88x) on Devuthani Ekadashi content.",
-      "strength": 9
-    },
-    {
-      "topic": "Neem Karoli Baba and Modern Saint Miracles",
-      "evidence": "Anant Gatha's 39x performance on Neem Karoli Baba content.",
+      "topic": "Complete Seasonal Vrat Kathas with Specific Story Hooks & Puja Vidhi",
+      "evidence": "'करवा चौथ व्रत कथा | 7 भाइयों ने तुड़वाया बहन का व्रत' (6.74x vsNormal), 'तुलसी विवाह की संपूर्ण कथा' (4.07x vsNormal) on FaKT Dharmik Katha",
       "strength": 8
     }
   ],
   "gaps": [
-    "Deep dives into specific, less-common Puranic characters rather than just the main Trinity.",
-    "Clearer, non-clickbait explanations of ritual procedures for Vrat Kathas (viewers often ask for step-by-step guides).",
-    "Historical context linking mythological events to specific geographic locations in India."
+    "Deep-dive nostalgic visual documentaries on how ancient/100-year-old Vrat rituals and festivals were actually performed by ancestors",
+    "Stories highlighting divine grace solving specific domestic issues like childlessness or joint-family oppression paired with practical Vrat Vidhi"
   ],
   "saturated": [
-    "General Ramayana retellings without a unique narrative hook.",
-    "Generic Ganesha birth stories (low performance indicated by Kalyug Rahasya).",
-    "Overly dramatic, generic 'Mahadev' shorts that lack a specific, engaging story hook."
+    "Dry chapter-by-chapter episodic recitations (e.g., Kartik Mahatmya Adhyay series without emotional narrative context)",
+    "Generic short myth-facts like 'Why Vishnu became stone' or basic Garud Puran afterlife explanations lacking a human story hook"
   ],
   "title_patterns": [
-    "Shock/Inquiry: 'अरे.. [Person] ने भगवान [Name] को ही डांटकर क्यों निकाल दिया😱'",
-    "The 'Untold/Secret' hook: 'असली रहस्य', 'अनकही कहानी', 'संपूर्ण कथा'",
-    "The 'Miracle/Epic' hook: '4K Full Movie', 'The Epic Journey', 'अद्भुत कथा'",
-    "Urgency/Emotional: 'बुरे फसे महादेव', 'भगवान शिव को झाड़ू लगाते देख रह गया दंग'"
+    "[Festival/Vrat] 100 साल पहले कैसे होता था? | [Year] का [Festival]",
+    "आखिर क्यों [Deity] ने [Rich Relative] को छोड़ [Poor Relative/Bahu] पर कृपा बरसाई?",
+    "[Vrat Name] Vrat Katha 2026 | [Specific Story Hook], सम्पूर्ण कथा एवं पूजा विधि"
   ]
 }
