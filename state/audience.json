@@ -1,48 +1,48 @@
 {
-  "at": "2026-12-01T15:58:20.472Z",
+  "at": "2026-12-02T10:47:37.257Z",
   "channels": [
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "KATHA SAGAR",
-    "Rasiya Films",
-    "Mystery of the World"
+    "Anant Gatha",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Jagannath Toons",
+    "Shri Leela Charitam"
   ],
   "wants": [
     {
-      "topic": "Lesser-known interpersonal conflicts or 'secrets' of deities",
-      "evidence": "FaKT MAHADEV's 'Ratanvali and Tulsidas' (1.1M views) and 'Mandodari and Vibhishan' (275k views) show high engagement with human-like drama in mythological figures.",
-      "strength": 9
-    },
-    {
-      "topic": "Seasonal/Festival-specific Vrat Kathas (Fast stories)",
-      "evidence": "Gyan Adhyatmik Katha's Diwali and Dhanteras videos consistently hit 5x-7x their normal performance during the festive window.",
+      "topic": "Humanized/Relatable Interactions with Deities",
+      "evidence": "Shri Leela Charitam's top videos feature gods doing mundane chores (sweeping, working in shops) or being scolded by humans.",
       "strength": 10
     },
     {
-      "topic": "Moral-based 3D animation stories",
-      "evidence": "Rasiya Films' high vsNormal (11-20x) shows a strong preference for visual storytelling over static or stock-image slideshows.",
-      "strength": 8
+      "topic": "Origin Stories of Avatars and Deities",
+      "evidence": "Kalyug Rahasya's high performance on Hayagriva and the origin of the Trinity (Brahma, Vishnu, Mahesh).",
+      "strength": 9
     },
     {
-      "topic": "Deep dives into Puranic characters (Markandeya, Satyavati)",
-      "evidence": "Mystery of the World's massive 55x vsNormal on the Markandeya story indicates a hunger for niche, scholarly-lite mythological biographies.",
+      "topic": "Vrat Katha and Ritual Significance",
+      "evidence": "FaKT Pauranik Katha's massive spike (88x) on Devuthani Ekadashi content.",
       "strength": 9
+    },
+    {
+      "topic": "Neem Karoli Baba and Modern Saint Miracles",
+      "evidence": "Anant Gatha's 39x performance on Neem Karoli Baba content.",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Viewers frequently express frustration with 'clickbait' titles that promise a specific answer but provide generic summaries.",
-    "There is a lack of content covering the 'why' behind controversial mythological decisions (e.g., why Mandodari married Vibhishan), leading to questions in the comments.",
-    "Consistent demand for 'Part 2' or 'Next Episode' in long-form series that are often left unfinished by creators."
+    "Deep dives into specific, less-common Puranic characters rather than just the main Trinity.",
+    "Clearer, non-clickbait explanations of ritual procedures for Vrat Kathas (viewers often ask for step-by-step guides).",
+    "Historical context linking mythological events to specific geographic locations in India."
   ],
   "saturated": [
-    "Basic 'Mahishasur Vadh' (Durga story) retellings - these are now low-performing commodities.",
-    "Generic 'Krishna Janmashtami' song/story compilations that lack a unique narrative angle.",
-    "Standard 'Hanuman eating the sun' retellings without a new perspective or visual hook."
+    "General Ramayana retellings without a unique narrative hook.",
+    "Generic Ganesha birth stories (low performance indicated by Kalyug Rahasya).",
+    "Overly dramatic, generic 'Mahadev' shorts that lack a specific, engaging story hook."
   ],
   "title_patterns": [
-    "Using 'Ansuna Rahasya' (Unheard Mystery) or 'Adhbut Katha' (Amazing Story) in the title.",
-    "Incorporating '😱' or '🚩' emojis to signal high-stakes drama or religious reverence.",
-    "Framing titles as questions (e.g., 'Why did X do Y?') to trigger curiosity-based clicks.",
-    "Including the specific festival or Vrat name prominently for search-driven traffic."
+    "Shock/Inquiry: 'अरे.. [Person] ने भगवान [Name] को ही डांटकर क्यों निकाल दिया😱'",
+    "The 'Untold/Secret' hook: 'असली रहस्य', 'अनकही कहानी', 'संपूर्ण कथा'",
+    "The 'Miracle/Epic' hook: '4K Full Movie', 'The Epic Journey', 'अद्भुत कथा'",
+    "Urgency/Emotional: 'बुरे फसे महादेव', 'भगवान शिव को झाड़ू लगाते देख रह गया दंग'"
   ]
 }
