@@ -1,40 +1,49 @@
 {
-  "at": "2026-12-02T15:07:15.653Z",
+  "at": "2026-12-03T15:02:48.938Z",
   "channels": [
-    "FaKT Dharmik Katha",
-    "GK Hindi Stories 1m",
-    "The Divine Journey",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$"
+    "Kahani Samrat",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "KATHA SAGAR",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Historical & Nostalgic Framing of Festivals ('100 years ago' angle)",
-      "evidence": "'100 साल पहले Chhath Puja कैसी होती थी?' (71.87x vsNormal) and 'पुराने जमाने में एकादशी कैसे रखते थे?' (12.98x vsNormal) on The Divine Journey channel",
+      "topic": "Mahadev protecting devotees against Yamraj or testing innocent devotees in unexpected forms",
+      "evidence": "Kahani Samrat's 'यमराज जब वृद्ध के प्राण लेने पहुँचे...' (82.71x normal) and 'अम्मा ने भगवान शिव को ही चोर समझकर रस्सी से बाँध दिया' (16.8x normal)",
       "strength": 10
     },
     {
-      "topic": "Divine Intervention in Domestic/Family Conflicts (Rich vs. Poor, Jethani vs. Bahu)",
-      "evidence": "'माँ लक्ष्मी ने अमीर जेठानी का महल छोड़ गरीब बहू के घर बनाई खीर' and 'दीवाली की रात माता लक्ष्मी और दरिद्रता की परीक्षा' on ⑱ƥѱȓãήȃ$ (up to 24.44x vsNormal)",
+      "topic": "Unheard Ramayan & Mahabharat secrets, ethical paradoxes, and Puranic riddles",
+      "evidence": "FaKT MAHADEV's 'दिन में बहन रात को नारी...' riddle video (23.12x normal) and 'रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?' (3.05x normal)",
       "strength": 9
     },
     {
-      "topic": "Complete Seasonal Vrat Kathas with Specific Story Hooks & Puja Vidhi",
-      "evidence": "'करवा चौथ व्रत कथा | 7 भाइयों ने तुड़वाया बहन का व्रत' (6.74x vsNormal), 'तुलसी विवाह की संपूर्ण कथा' (4.07x vsNormal) on FaKT Dharmik Katha",
+      "topic": "Obscure folk-mythological legends of extraordinary devotees (e.g. Adhaiya Brahmin, Tulsidas turning points)",
+      "evidence": "Rasiya Films' 'अढ़ैया ब्राह्मण कथा' videos (10.46x and 10.15x normal) and FaKT MAHADEV's Tulsidas-Ratnavali story (3.89x normal)",
+      "strength": 8
+    },
+    {
+      "topic": "Full-length complete movie/compilation format for major epics and deity origin stories",
+      "evidence": "KATHA SAGAR's 'गणेश जी के गजानन बनने की अद्भुत कथा' (34.8M views, 5.72x normal) and Rasiya Films' 'Ramayana Full Movie' (19.19x normal)",
       "strength": 8
     }
   ],
   "gaps": [
-    "Deep-dive nostalgic visual documentaries on how ancient/100-year-old Vrat rituals and festivals were actually performed by ancestors",
-    "Stories highlighting divine grace solving specific domestic issues like childlessness or joint-family oppression paired with practical Vrat Vidhi"
+    "Deep contextual explanations for controversial epic events (e.g., Mandodari-Vibhishan remarriage, Sita's exile questions) backed by Puranic sources rather than surface clickbait",
+    "Lesser-known regional folk kathas of North India (like Adhaiya Brahmin) adapted into high-quality narrative storytelling",
+    "Story-driven breakdowns of ancient Puranic riddles that deliver full satisfying answers rather than rushed conclusions"
   ],
   "saturated": [
-    "Dry chapter-by-chapter episodic recitations (e.g., Kartik Mahatmya Adhyay series without emotional narrative context)",
-    "Generic short myth-facts like 'Why Vishnu became stone' or basic Garud Puran afterlife explanations lacking a human story hook"
+    "Generic day-by-day Navratri and Diwali vrat katha recitations without unique visual or narrative spin",
+    "Audio bhajans and music videos uploaded on story-focused channels",
+    "English-titled videos targeting Hindi mythological audiences",
+    "Generic saint summary videos (e.g., Neem Karoli Baba overview stories without specific dramatic incidents)"
   ],
   "title_patterns": [
-    "[Festival/Vrat] 100 साल पहले कैसे होता था? | [Year] का [Festival]",
-    "आखिर क्यों [Deity] ने [Rich Relative] को छोड़ [Poor Relative/Bahu] पर कृपा बरसाई?",
-    "[Vrat Name] Vrat Katha 2026 | [Specific Story Hook], सम्पूर्ण कथा एवं पूजा विधि"
+    "[Shocking Riddle/Paradox] + वह कौन सा रहस्य/स्त्री है? (e.g., 'महाभारत। दिन में बहन रात को नारी... वह कौन सी स्त्री है')",
+    "[Deity/Entity] जब [Situation], तो स्वयं [Deity] देख दंग रह गए! 😱 (e.g., 'यमराज जब वृद्ध के प्राण लेने पहुँचे...')",
+    "आखिर [Event] के बाद [Character] ने [Shocking Decision] क्यों किया? [Epic] का अनसुना रहस्य (e.g., 'आखिर रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?')",
+    "[Devotee] ने [Deity] को ही [Misunderstanding], फिर जो हुआ! 😱 (e.g., 'अम्मा ने भगवान शिव को ही चोर समझकर रस्सी से बाँध दिया!')"
   ]
 }
