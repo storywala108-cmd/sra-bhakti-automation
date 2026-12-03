@@ -1,49 +1,70 @@
 {
-  "at": "2026-12-03T15:02:48.938Z",
+  "at": "2026-12-03T19:33:47.750Z",
   "channels": [
-    "Kahani Samrat",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "KATHA SAGAR",
-    "Rasiya Films"
+    "Mystery of the World",
+    "Anant Gatha",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Jagannath Toons"
   ],
   "wants": [
     {
-      "topic": "Mahadev protecting devotees against Yamraj or testing innocent devotees in unexpected forms",
-      "evidence": "Kahani Samrat's 'यमराज जब वृद्ध के प्राण लेने पहुँचे...' (82.71x normal) and 'अम्मा ने भगवान शिव को ही चोर समझकर रस्सी से बाँध दिया' (16.8x normal)",
-      "strength": 10
-    },
-    {
-      "topic": "Unheard Ramayan & Mahabharat secrets, ethical paradoxes, and Puranic riddles",
-      "evidence": "FaKT MAHADEV's 'दिन में बहन रात को नारी...' riddle video (23.12x normal) and 'रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?' (3.05x normal)",
+      "topic": "Obscure Puranic characters (e.g., Markandeya, Hayagriva, lesser‑known sages)",
+      "evidence": "Mystery of the World videos on Markandeya (vsNormal 48.43, 40.39) and Kalyug Rahasya Hayagriva (vsNormal 29.53) attracted huge spikes",
       "strength": 9
     },
     {
-      "topic": "Obscure folk-mythological legends of extraordinary devotees (e.g. Adhaiya Brahmin, Tulsidas turning points)",
-      "evidence": "Rasiya Films' 'अढ़ैया ब्राह्मण कथा' videos (10.46x and 10.15x normal) and FaKT MAHADEV's Tulsidas-Ratnavali story (3.89x normal)",
+      "topic": "Full‑length cinematic retellings (full movie/short‑film style)",
+      "evidence": "Anant Gatha full movies – \"HANUMAN ANSH AVTAR\" (vsNormal 39.44) and \"RAMAYAN: THE EPIC JOURNEY\" (vsNormal 25.59)",
       "strength": 8
     },
     {
-      "topic": "Full-length complete movie/compilation format for major epics and deity origin stories",
-      "evidence": "KATHA SAGAR's 'गणेश जी के गजानन बनने की अद्भुत कथा' (34.8M views, 5.72x normal) and Rasiya Films' 'Ramayana Full Movie' (19.19x normal)",
+      "topic": "Ritual/vrata specific narratives (Ekadashi, Kartik Purnima, Navratri, etc.)",
+      "evidence": "FaKT Pauranik Katha vrata katha videos – Devuthani Ekadashi (vsNormal 87.22) and Kartik Purnima (vsNormal 39.96)",
       "strength": 8
+    },
+    {
+      "topic": "Series/part format (part 1, part 2, continuation)",
+      "evidence": "Markandeya part 2 (vsNormal 40.39), HANUMAN ANSH AVTAR || part 1 (vsNormal 39.44)",
+      "strength": 7
+    },
+    {
+      "topic": "High‑production‑value titles (4K, 2026, emojis, “🔱”, “||”)",
+      "evidence": "Anant Gatha titles with \"4K Ultra HD\", \"2026\", emojis; Kalyug Rahasya titles with \"🔱\" and caps",
+      "strength": 7
+    },
+    {
+      "topic": "Moral/lesson‑focused storytelling",
+      "evidence": "Titles that add \"moral story\" or \"complete story\" (e.g., FaKT Pauranik Katha \"moral story\", Mystery of the World \"संपूर्ण मार्कंडेय पुराण\")",
+      "strength": 6
     }
   ],
   "gaps": [
-    "Deep contextual explanations for controversial epic events (e.g., Mandodari-Vibhishan remarriage, Sita's exile questions) backed by Puranic sources rather than surface clickbait",
-    "Lesser-known regional folk kathas of North India (like Adhaiya Brahmin) adapted into high-quality narrative storytelling",
-    "Story-driven breakdowns of ancient Puranic riddles that deliver full satisfying answers rather than rushed conclusions"
+    "In‑depth coverage of Goddess Durga’s nine forms and Navratri legends",
+    "Origins and mythic explanations of major festivals such as Diwali, Holi, and Dussehra",
+    "Female deity narratives beyond Parvati – e.g., Saraswati, Lakshmi, Kali in detail",
+    "Comparative analysis of regional variations of the same myth (North vs South versions)",
+    "Myths about lesser‑known sages and physicians (Shukracharya, Dhanvantari, Bhrigu)",
+    "Connections between folk legends and canonical Puranic stories",
+    "Explaining the symbolic meaning of complex rituals (e.g., fire‑sacrifice, fasting rules)"
   ],
   "saturated": [
-    "Generic day-by-day Navratri and Diwali vrat katha recitations without unique visual or narrative spin",
-    "Audio bhajans and music videos uploaded on story-focused channels",
-    "English-titled videos targeting Hindi mythological audiences",
-    "Generic saint summary videos (e.g., Neem Karoli Baba overview stories without specific dramatic incidents)"
+    "Standard Ramayana episodes (birth, exile, war)",
+    "Krishna childhood (Bal Leela) stories",
+    "Ganesh birth and “how he got his head” retellings",
+    "Generic Mahabharata battle summaries",
+    "Basic creation myths (Sarga, Pralaya)",
+    "Common Shiva‑Tandava or Shiva‑Parvati marriage narratives"
   ],
   "title_patterns": [
-    "[Shocking Riddle/Paradox] + वह कौन सा रहस्य/स्त्री है? (e.g., 'महाभारत। दिन में बहन रात को नारी... वह कौन सी स्त्री है')",
-    "[Deity/Entity] जब [Situation], तो स्वयं [Deity] देख दंग रह गए! 😱 (e.g., 'यमराज जब वृद्ध के प्राण लेने पहुँचे...')",
-    "आखिर [Event] के बाद [Character] ने [Shocking Decision] क्यों किया? [Epic] का अनसुना रहस्य (e.g., 'आखिर रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?')",
-    "[Devotee] ने [Deity] को ही [Misunderstanding], फिर जो हुआ! 😱 (e.g., 'अम्मा ने भगवान शिव को ही चोर समझकर रस्सी से बाँध दिया!')"
+    "संपूर्ण <topic> कथा",
+    "Full Movie | <topic> || 2026",
+    "🔱<topic> : Real Story of …",
+    "<DEITY> ANSH AVTAR || Part X || Full Story",
+    "<topic> व्रत कथा 2026",
+    "<topic> कथा | Full Story",
+    "<topic> || 4K Ultra HD",
+    "<topic> – Moral Story",
+    "<topic> – Full Story | Hindi"
   ]
 }
