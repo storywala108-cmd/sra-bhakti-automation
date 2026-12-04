@@ -1,70 +1,48 @@
 {
-  "at": "2026-12-03T19:33:47.750Z",
+  "at": "2026-12-04T20:44:47.123Z",
   "channels": [
-    "Mystery of the World",
-    "Anant Gatha",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Jagannath Toons"
+    "Shri Leela Charitam",
+    "FaKT Dharmik Katha",
+    "GK Hindi Stories 1m",
+    "The Divine Journey",
+    "Hubba Bubba"
   ],
   "wants": [
     {
-      "topic": "Obscure Puranic characters (e.g., Markandeya, Hayagriva, lesser‑known sages)",
-      "evidence": "Mystery of the World videos on Markandeya (vsNormal 48.43, 40.39) and Kalyug Rahasya Hayagriva (vsNormal 29.53) attracted huge spikes",
+      "topic": "Mahadev disguised in modern/commoner settings interacting with unsuspecting devotees",
+      "evidence": "Shri Leela Charitam videos like 'बुढी अम्मा भगवान शिव को झाड़ू लेकर क्यों भगाने लगी' (vsNormal: 13.86) and 'दुकान वाले ने भगवान शिव को ही डांटकर...' (vsNormal: 3.36)",
       "strength": 9
     },
     {
-      "topic": "Full‑length cinematic retellings (full movie/short‑film style)",
-      "evidence": "Anant Gatha full movies – \"HANUMAN ANSH AVTAR\" (vsNormal 39.44) and \"RAMAYAN: THE EPIC JOURNEY\" (vsNormal 25.59)",
+      "topic": "Historical and nostalgic retrospective on ancient Hindu yatras and traditional festival celebrations ('100 साल पहले')",
+      "evidence": "The Divine Journey videos '100 साल पहले Chhath Puja कैसी होती थी?' (vsNormal: 72.7) and '100 साल पहले Kedarnath Yatra...' (vsNormal: 9.99)",
+      "strength": 9
+    },
+    {
+      "topic": "Confrontations between Yamraj, devotees, and Mahadev with dramatic life-and-death twists",
+      "evidence": "Shri Leela Charitam video 'जब वृद्ध के प्राण लेने पहुँचे यमराज, तो स्वयं महादेव को झाड़ू लगाते देख रह गया दंग!' (vsNormal: 20.87)",
       "strength": 8
     },
     {
-      "topic": "Ritual/vrata specific narratives (Ekadashi, Kartik Purnima, Navratri, etc.)",
-      "evidence": "FaKT Pauranik Katha vrata katha videos – Devuthani Ekadashi (vsNormal 87.22) and Kartik Purnima (vsNormal 39.96)",
+      "topic": "Timely, event-specific complete Vrat Kathas paired with exact Puja Vidhi ahead of major festivals",
+      "evidence": "FaKT Dharmik Katha videos for Karwa Chauth (vsNormal: 8.44), Tulsi Vivah (vsNormal: 4.62), and Amla Navami (vsNormal: 4.49)",
       "strength": 8
-    },
-    {
-      "topic": "Series/part format (part 1, part 2, continuation)",
-      "evidence": "Markandeya part 2 (vsNormal 40.39), HANUMAN ANSH AVTAR || part 1 (vsNormal 39.44)",
-      "strength": 7
-    },
-    {
-      "topic": "High‑production‑value titles (4K, 2026, emojis, “🔱”, “||”)",
-      "evidence": "Anant Gatha titles with \"4K Ultra HD\", \"2026\", emojis; Kalyug Rahasya titles with \"🔱\" and caps",
-      "strength": 7
-    },
-    {
-      "topic": "Moral/lesson‑focused storytelling",
-      "evidence": "Titles that add \"moral story\" or \"complete story\" (e.g., FaKT Pauranik Katha \"moral story\", Mystery of the World \"संपूर्ण मार्कंडेय पुराण\")",
-      "strength": 6
     }
   ],
   "gaps": [
-    "In‑depth coverage of Goddess Durga’s nine forms and Navratri legends",
-    "Origins and mythic explanations of major festivals such as Diwali, Holi, and Dussehra",
-    "Female deity narratives beyond Parvati – e.g., Saraswati, Lakshmi, Kali in detail",
-    "Comparative analysis of regional variations of the same myth (North vs South versions)",
-    "Myths about lesser‑known sages and physicians (Shukracharya, Dhanvantari, Bhrigu)",
-    "Connections between folk legends and canonical Puranic stories",
-    "Explaining the symbolic meaning of complex rituals (e.g., fire‑sacrifice, fasting rules)"
+    "Deep historic visual storytelling of how ancient temples, pilgrimages, and festivals were conducted 100+ years ago",
+    "Emotional, story-driven explanations of Mahadev's leelas rather than plain text readings of scriptures",
+    "Unanswered questions regarding proper ritual procedures (Puja Vidhi) embedded directly inside legendary Vrat stories"
   ],
   "saturated": [
-    "Standard Ramayana episodes (birth, exile, war)",
-    "Krishna childhood (Bal Leela) stories",
-    "Ganesh birth and “how he got his head” retellings",
-    "Generic Mahabharata battle summaries",
-    "Basic creation myths (Sarga, Pralaya)",
-    "Common Shiva‑Tandava or Shiva‑Parvati marriage narratives"
+    "Routine chapter-by-chapter recitations without dramatic storytelling hooks (e.g., generic 'Kartik Mahatmya Adhyay' videos getting 0.01 vsNormal)",
+    "Standard, low-effort Ekadashi and Ahoi Ashtami Kathas posted without unique visual presentation or strong narrative angles (vsNormal 0.06 - 0.07)",
+    "Repetitive 'Mahadev as a laborer/farmer' stories lacking strong high-stakes emotional twist (vsNormal 0.33 - 0.39)"
   ],
   "title_patterns": [
-    "संपूर्ण <topic> कथा",
-    "Full Movie | <topic> || 2026",
-    "🔱<topic> : Real Story of …",
-    "<DEITY> ANSH AVTAR || Part X || Full Story",
-    "<topic> व्रत कथा 2026",
-    "<topic> कथा | Full Story",
-    "<topic> || 4K Ultra HD",
-    "<topic> – Moral Story",
-    "<topic> – Full Story | Hindi"
+    "जब [Character/Yamraj] [Action], तो स्वयं [Deity] को देख रह गए दंग!😱फिर जो हुआ...",
+    "100 साल पहले [Yatra/Festival] कैसी होती थी? | [Year] का [Event]",
+    "अरे.. [Common Person] ने [Deity] को ही [Shocking Action] 😱आखिर [Deity] ने ऐसा क्या कर दिया",
+    "[Festival Name] 2026 | [Key Twist] | सम्पूर्ण कथा एवं पूजा विधि!"
   ]
 }
