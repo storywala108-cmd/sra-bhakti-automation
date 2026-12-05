@@ -1,48 +1,49 @@
 {
-  "at": "2026-12-04T20:44:47.123Z",
+  "at": "2026-12-05T20:24:17.451Z",
   "channels": [
-    "Shri Leela Charitam",
-    "FaKT Dharmik Katha",
-    "GK Hindi Stories 1m",
-    "The Divine Journey",
-    "Hubba Bubba"
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "KATHA SAGAR",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Mahadev disguised in modern/commoner settings interacting with unsuspecting devotees",
-      "evidence": "Shri Leela Charitam videos like 'बुढी अम्मा भगवान शिव को झाड़ू लेकर क्यों भगाने लगी' (vsNormal: 13.86) and 'दुकान वाले ने भगवान शिव को ही डांटकर...' (vsNormal: 3.36)",
+      "topic": "Diwali/Lakshmi moral test stories (Rich vs. Poor, Lakshmi vs. Daridrata)",
+      "evidence": "'दीपालवी कथा। दिवाली की रात माता लक्ष्मी और दरिद्रता की परीक्षा!' (vsNormal 27.83) and 'कोजागिरी पौर्णिमा कथा: आखिर क्यों माँ लक्ष्मी ने अमीर जेठानी का महल छोड़ गरीब बहू के घर बनाई खीर?' (vsNormal 2.56)",
+      "strength": 10
+    },
+    {
+      "topic": "Mysterious riddles and shock-value unheard backstories from Ramayan & Mahabharat",
+      "evidence": "'महाभारत। दिन में बहन रात को नारी...' (vsNormal 23.33) and 'आखिर रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?' (vsNormal 3.22)",
       "strength": 9
     },
     {
-      "topic": "Historical and nostalgic retrospective on ancient Hindu yatras and traditional festival celebrations ('100 साल पहले')",
-      "evidence": "The Divine Journey videos '100 साल पहले Chhath Puja कैसी होती थी?' (vsNormal: 72.7) and '100 साल पहले Kedarnath Yatra...' (vsNormal: 9.99)",
-      "strength": 9
-    },
-    {
-      "topic": "Confrontations between Yamraj, devotees, and Mahadev with dramatic life-and-death twists",
-      "evidence": "Shri Leela Charitam video 'जब वृद्ध के प्राण लेने पहुँचे यमराज, तो स्वयं महादेव को झाड़ू लगाते देख रह गया दंग!' (vsNormal: 20.87)",
+      "topic": "Adhaiya Brahman folk legends & tailored festival interventions",
+      "evidence": "'माँ दुर्गा से आखिर क्यों अढ़ैया ने कराया खूब काम?' (vsNormal 10.42) and 'अढ़ैया की दिवाली हुई अद्भुत...' (vsNormal 9.9)",
       "strength": 8
     },
     {
-      "topic": "Timely, event-specific complete Vrat Kathas paired with exact Puja Vidhi ahead of major festivals",
-      "evidence": "FaKT Dharmik Katha videos for Karwa Chauth (vsNormal: 8.44), Tulsi Vivah (vsNormal: 4.62), and Amla Navami (vsNormal: 4.49)",
+      "topic": "Full epic cinematic narratives / long-format 3D animated Kathas",
+      "evidence": "'Ramayana Full Movie | रामायण की पूरी कहानी एक ही फिल्म में' (vsNormal 19.1) and 'गणेश जी के गजानन बनने की अद्भुत कथा' (35M views, vsNormal 5.65)",
       "strength": 8
     }
   ],
   "gaps": [
-    "Deep historic visual storytelling of how ancient temples, pilgrimages, and festivals were conducted 100+ years ago",
-    "Emotional, story-driven explanations of Mahadev's leelas rather than plain text readings of scriptures",
-    "Unanswered questions regarding proper ritual procedures (Puja Vidhi) embedded directly inside legendary Vrat stories"
+    "Deep character studies explaining controversial socio-moral decisions in epics (e.g., Mandodari marrying Vibhishan, Tulsidas leaving Ratnavali) beyond high-level summaries",
+    "Lesser-known regional folk legends (like Adhaiya Brahman) integrated into major national festivals like Diwali/Navratri",
+    "High-quality Hindi animated visual storytelling focused on specific deity transformation moments (e.g. Mahishasur Vadh, Ganesha head replacement) without switching to English titles"
   ],
   "saturated": [
-    "Routine chapter-by-chapter recitations without dramatic storytelling hooks (e.g., generic 'Kartik Mahatmya Adhyay' videos getting 0.01 vsNormal)",
-    "Standard, low-effort Ekadashi and Ahoi Ashtami Kathas posted without unique visual presentation or strong narrative angles (vsNormal 0.06 - 0.07)",
-    "Repetitive 'Mahadev as a laborer/farmer' stories lacking strong high-stakes emotional twist (vsNormal 0.33 - 0.39)"
+    "Generic day-by-day Navratri vrat kathas (e.g. Siddhidatri, Kalaratri standard stories)",
+    "Generic Pitru Paksha rule explanations and death rituals",
+    "Single devotional songs/bhajans mixed into Katha channels",
+    "English-titled videos targeting Hindi audience (e.g., 'When Hanuman Ate the Sun')"
   ],
   "title_patterns": [
-    "जब [Character/Yamraj] [Action], तो स्वयं [Deity] को देख रह गए दंग!😱फिर जो हुआ...",
-    "100 साल पहले [Yatra/Festival] कैसी होती थी? | [Year] का [Event]",
-    "अरे.. [Common Person] ने [Deity] को ही [Shocking Action] 😱आखिर [Deity] ने ऐसा क्या कर दिया",
-    "[Festival Name] 2026 | [Key Twist] | सम्पूर्ण कथा एवं पूजा विधि!"
+    "Mysterious Riddle Format: [Shlok/Riddle] + वह कौन सी स्त्री/रहस्य है? 😱",
+    "Curiosity/Moral Contrast: आखिर क्यों [Deity] ने [Rich/Arrogant] को छोड़ [Poor/Devoted] के घर [Action]किया?",
+    "Shocking Unheard Mystery: [Character A] ने [Character B] को क्या कहा/क्यों शादी की? लंका/महाभारत का अनसुना रहस्य 😱",
+    "Full Epic Compilation: [Topic] की पूरी कहानी एक ही फिल्म में 🚩 | Epic Katha"
   ]
 }
