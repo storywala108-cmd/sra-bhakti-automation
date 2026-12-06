@@ -1,49 +1,55 @@
 {
-  "at": "2026-12-05T20:24:17.451Z",
+  "at": "2026-12-06T00:00:31.092Z",
   "channels": [
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "KATHA SAGAR",
-    "Rasiya Films"
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Anant Gatha",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha"
   ],
   "wants": [
     {
-      "topic": "Diwali/Lakshmi moral test stories (Rich vs. Poor, Lakshmi vs. Daridrata)",
-      "evidence": "'दीपालवी कथा। दिवाली की रात माता लक्ष्मी और दरिद्रता की परीक्षा!' (vsNormal 27.83) and 'कोजागिरी पौर्णिमा कथा: आखिर क्यों माँ लक्ष्मी ने अमीर जेठानी का महल छोड़ गरीब बहू के घर बनाई खीर?' (vsNormal 2.56)",
-      "strength": 10
-    },
-    {
-      "topic": "Mysterious riddles and shock-value unheard backstories from Ramayan & Mahabharat",
-      "evidence": "'महाभारत। दिन में बहन रात को नारी...' (vsNormal 23.33) and 'आखिर रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?' (vsNormal 3.22)",
+      "topic": "Rare Puranic stories and lesser-known Rishi/Deity encounters",
+      "evidence": "Mystery of the World's top videos on Rishi Markandeya (48.87x vsNormal) and Durvasa with Apsara Vapu (31.36x vsNormal); Kalyug Rahasya's Hayagriva Avatar story (25.34x vsNormal).",
       "strength": 9
     },
     {
-      "topic": "Adhaiya Brahman folk legends & tailored festival interventions",
-      "evidence": "'माँ दुर्गा से आखिर क्यों अढ़ैया ने कराया खूब काम?' (vsNormal 10.42) and 'अढ़ैया की दिवाली हुई अद्भुत...' (vsNormal 9.9)",
-      "strength": 8
+      "topic": "Mahadev (Lord Shiva) emotional leelas & unexpected human/divine encounters",
+      "evidence": "Kahani Samrat's video on Yamraj encountering Mahadev (74.42x vsNormal) and Amma tying Mahadev thinking he is a thief (18.2x vsNormal).",
+      "strength": 9
     },
     {
-      "topic": "Full epic cinematic narratives / long-format 3D animated Kathas",
-      "evidence": "'Ramayana Full Movie | रामायण की पूरी कहानी एक ही फिल्म में' (vsNormal 19.1) and 'गणेश जी के गजानन बनने की अद्भुत कथा' (35M views, vsNormal 5.65)",
+      "topic": "Seasonal Vrat Kathas with step-by-step Puja Vidhi during specific Ekadashis/Purnimas",
+      "evidence": "FaKT Pauranik Katha's Utpanna Ekadashi (154.55x vsNormal) and Devuthani Ekadashi (85.05x vsNormal).",
+      "strength": 10
+    },
+    {
+      "topic": "Modern saints linked to divine avatars (Cinematic / Full Movie format)",
+      "evidence": "Anant Gatha's Neem Karoli Baba short film and full movie videos (38.88x and 20.32x vsNormal).",
+      "strength": 9
+    },
+    {
+      "topic": "Cosmic origins and birth mysteries of major deities (Tridev origin, Lanka origin)",
+      "evidence": "Kalyug Rahasya's video on the origin/parents of Brahma, Vishnu, Mahesh (20.57x vsNormal) and Swarna Lanka's curse (23.4x vsNormal).",
       "strength": 8
     }
   ],
   "gaps": [
-    "Deep character studies explaining controversial socio-moral decisions in epics (e.g., Mandodari marrying Vibhishan, Tulsidas leaving Ratnavali) beyond high-level summaries",
-    "Lesser-known regional folk legends (like Adhaiya Brahman) integrated into major national festivals like Diwali/Navratri",
-    "High-quality Hindi animated visual storytelling focused on specific deity transformation moments (e.g. Mahishasur Vadh, Ganesha head replacement) without switching to English titles"
+    "Serialized, chapter-by-chapter deep dives into specific Puranas (e.g., Markandeya Purana, Devi Bhagavata Purana) rather than isolated clips.",
+    "High-production cinematic stories focused on modern miracle saints like Neem Karoli Baba with accurate historical context.",
+    "Unanswered cosmic origins based strictly on authentic Puranic scriptures rather than speculative fiction."
   ],
   "saturated": [
-    "Generic day-by-day Navratri vrat kathas (e.g. Siddhidatri, Kalaratri standard stories)",
-    "Generic Pitru Paksha rule explanations and death rituals",
-    "Single devotional songs/bhajans mixed into Katha channels",
-    "English-titled videos targeting Hindi audience (e.g., 'When Hanuman Ate the Sun')"
+    "Standard, over-told Ramayana episodes (e.g., Sita Agni Pariksha, Sita entering the earth).",
+    "Basic Krishna birth stories (Devaki in dungeon).",
+    "Common Ganesh birth and Ganesh Visarjan stories.",
+    "Generic, fictional village moral stories involving anonymous sadhus and poor devotees."
   ],
   "title_patterns": [
-    "Mysterious Riddle Format: [Shlok/Riddle] + वह कौन सी स्त्री/रहस्य है? 😱",
-    "Curiosity/Moral Contrast: आखिर क्यों [Deity] ने [Rich/Arrogant] को छोड़ [Poor/Devoted] के घर [Action]किया?",
-    "Shocking Unheard Mystery: [Character A] ने [Character B] को क्या कहा/क्यों शादी की? लंका/महाभारत का अनसुना रहस्य 😱",
-    "Full Epic Compilation: [Topic] की पूरी कहानी एक ही फिल्म में 🚩 | Epic Katha"
+    "[Dramatic Action/Encounter] 😱 फिर जो हुआ... [Hook / Mahadev Ki Leela]",
+    "[Deity/Rishi] ने [Unusual Action] क्यों किया | संपूर्ण [Purana Name] | [Topic] की कथा",
+    "[Cosmic Secret/Question]? [Deity 1, Deity 2] के असली माता-पिता कौन हैं? [Key Topic]",
+    "[Festival/Vrat Name] Vrat Katha ~ [Year] ~ संपूर्ण कथा पूजा विधि 🙏",
+    "[DEITY] ANSH AVTAR : Full Movie : The Miracles Of [Saint Name] || [Channel/Brand Name] ||"
   ]
 }
