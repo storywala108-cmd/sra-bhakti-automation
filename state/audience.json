@@ -1,42 +1,46 @@
 {
-  "at": "2026-12-07T00:11:35.921Z",
+  "at": "2026-12-07T07:57:14.376Z",
   "channels": [
-    "Jagannath Toons",
-    "Shri Leela Charitam",
-    "GK Hindi Stories 1m",
-    "The Divine Journey",
-    "Hubba Bubba"
+    "Mooli Toons TV",
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "KATHA SAGAR"
   ],
   "wants": [
     {
-      "topic": "Mahadev (Lord Shiva) disguised as a humble worker/human in surprising domestic situations",
-      "evidence": "Shri Leela Charitam's top videos (Yamraj finding Shiva sweeping floors: vsNormal 21.06; Old lady chasing Shiva with a broom: vsNormal 14.18) and Jagannath Toons (Seth making God wash dishes: vsNormal 5.08)",
+      "topic": "Lakshmi Vrat Kathas featuring poor vs. rich family dynamics and overnight transformation of fortune",
+      "evidence": "⑱ƥѱȓãήȃ$ Diwali Katha beat normal by 31.39x (8.3M views); Mooli Toons TV Lakshmi/poor potter story beat normal by 8.64x",
       "strength": 10
     },
     {
-      "topic": "Historical nostalgia documentaries exploring how rituals/festivals were celebrated 50-100 years ago",
-      "evidence": "The Divine Journey's top videos (100 years ago Chhath Puja: vsNormal 73.51; 40 years ago Village wedding food: vsNormal 38.99)",
+      "topic": "Mind-bending mythological riddles, paradoxical relationships, and Taboo/Secret stories from Ramayan and Mahabharat",
+      "evidence": "FaKT MAHADEV video 'दिन में बहन रात को नारी... वह कौन सी स्त्री है' beat channel normal by 24.02x (3.8M views); Mandodari-Vibhishan marriage mystery beat normal by 3.45x",
       "strength": 9
     },
     {
-      "topic": "Playful divine rivalries and deities getting caught in relatable human pickles",
-      "evidence": "Jagannath Toons ('बुरे फसे महादेव': vsNormal 15.63; 'जगन्नाथ जी ठिठुरे, महादेव हारे शर्त!': vsNormal 7.0)",
+      "topic": "Deity origin stories and classic visual battle Leelas (Ganesh Gajanan origin, Maa Durga vs Mahishasur)",
+      "evidence": "KATHA SAGAR Ganesha origin video garnered 35M views with 5.61x vsNormal; Mahishasur Vadh beat normal by 1.63x",
       "strength": 8
+    },
+    {
+      "topic": "Life-altering devotion turning points of great saints (e.g., Tulsidas & Ratnavali)",
+      "evidence": "FaKT MAHADEV Tulsidas story achieved 4.29x vsNormal with high engagement (1,063 comments)",
+      "strength": 7
     }
   ],
   "gaps": [
-    "High-quality historical documentary-style kathas showing vintage lifestyle/rituals (1900s-1970s India) blended with authentic scripture history.",
-    "Clever comedy-drama Kathas where unsuspecting modern/simple villagers scold or interact with hidden deities without realizing their divine identity."
+    "In-depth explanation of Puranic riddles backed by authentic scriptural context rather than unresolved clickbait hooks",
+    "Emotional character studies on post-war Ramayan figures (Mandodari, Urmila, Sulochana) that go beyond standard surface-level summaries"
   ],
   "saturated": [
-    "Generic epic battle scenes (e.g., Ram vs. Ravan face-off flopped at 0.03 vsNormal on Jagannath Toons)",
-    "Standard repetitive Vrat Kathas / ritual fasting stories (e.g., Ahoi Ashtami kahani flopped at 0.07 vsNormal on The Divine Journey)",
-    "Generic Aghori horror stories"
+    "Generic day-wise Navratri kathas (e.g., Maa Siddhidatri) uploaded outside active festival dates",
+    "Generic Pitru Paksha / Garud Puran death ritual summaries without a compelling human story hook",
+    "Audio bhajan/song tracks posted on story-driven animated/narrative channels"
   ],
   "title_patterns": [
-    "जब [Character/Deity] [Unexpected/Shocking Action], फिर जो हुआ... 😱 (e.g., 'जब वृद्ध के प्राण लेने पहुँचे यमराज, तो स्वयं महादेव को...')",
-    "[Number] साल पहले [Festival/Tradition/Event] कैसी होती थी? (e.g., '100 साल पहले Chhath Puja कैसी होती थी?')",
-    "अरे.. [Common Person] ने [Deity] को ही [Misunderstanding Action]! 😱 (e.g., 'अरे.. दुकान वाले ने भगवान शिव को ही डांटकर...')",
-    "[Deity] फँसे/हारे + Relatable emotion emoji (e.g., 'बुरे फसे महादेव 😢')"
+    "Paradox Riddle Hook: '[Paradoxical Riddle/Rhyme] । वह कौन सी स्त्री/रहस्य है ।'",
+    "Shocking Question Hook: 'आखिर क्यों [Deity/Character] ने [Unusual Action]? 😱 | [Story Name]'",
+    "Poor Devotee Grace Hook: 'गरीब [Character] की कुटिया में आईं [Deity]! रातों रात बदल गई किस्मत 😱'"
   ]
 }
