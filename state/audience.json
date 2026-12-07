@@ -1,55 +1,42 @@
 {
-  "at": "2026-12-06T00:00:31.092Z",
+  "at": "2026-12-07T00:11:35.921Z",
   "channels": [
-    "Kahani Samrat",
-    "Mystery of the World",
-    "Anant Gatha",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha"
+    "Jagannath Toons",
+    "Shri Leela Charitam",
+    "GK Hindi Stories 1m",
+    "The Divine Journey",
+    "Hubba Bubba"
   ],
   "wants": [
     {
-      "topic": "Rare Puranic stories and lesser-known Rishi/Deity encounters",
-      "evidence": "Mystery of the World's top videos on Rishi Markandeya (48.87x vsNormal) and Durvasa with Apsara Vapu (31.36x vsNormal); Kalyug Rahasya's Hayagriva Avatar story (25.34x vsNormal).",
-      "strength": 9
-    },
-    {
-      "topic": "Mahadev (Lord Shiva) emotional leelas & unexpected human/divine encounters",
-      "evidence": "Kahani Samrat's video on Yamraj encountering Mahadev (74.42x vsNormal) and Amma tying Mahadev thinking he is a thief (18.2x vsNormal).",
-      "strength": 9
-    },
-    {
-      "topic": "Seasonal Vrat Kathas with step-by-step Puja Vidhi during specific Ekadashis/Purnimas",
-      "evidence": "FaKT Pauranik Katha's Utpanna Ekadashi (154.55x vsNormal) and Devuthani Ekadashi (85.05x vsNormal).",
+      "topic": "Mahadev (Lord Shiva) disguised as a humble worker/human in surprising domestic situations",
+      "evidence": "Shri Leela Charitam's top videos (Yamraj finding Shiva sweeping floors: vsNormal 21.06; Old lady chasing Shiva with a broom: vsNormal 14.18) and Jagannath Toons (Seth making God wash dishes: vsNormal 5.08)",
       "strength": 10
     },
     {
-      "topic": "Modern saints linked to divine avatars (Cinematic / Full Movie format)",
-      "evidence": "Anant Gatha's Neem Karoli Baba short film and full movie videos (38.88x and 20.32x vsNormal).",
+      "topic": "Historical nostalgia documentaries exploring how rituals/festivals were celebrated 50-100 years ago",
+      "evidence": "The Divine Journey's top videos (100 years ago Chhath Puja: vsNormal 73.51; 40 years ago Village wedding food: vsNormal 38.99)",
       "strength": 9
     },
     {
-      "topic": "Cosmic origins and birth mysteries of major deities (Tridev origin, Lanka origin)",
-      "evidence": "Kalyug Rahasya's video on the origin/parents of Brahma, Vishnu, Mahesh (20.57x vsNormal) and Swarna Lanka's curse (23.4x vsNormal).",
+      "topic": "Playful divine rivalries and deities getting caught in relatable human pickles",
+      "evidence": "Jagannath Toons ('बुरे फसे महादेव': vsNormal 15.63; 'जगन्नाथ जी ठिठुरे, महादेव हारे शर्त!': vsNormal 7.0)",
       "strength": 8
     }
   ],
   "gaps": [
-    "Serialized, chapter-by-chapter deep dives into specific Puranas (e.g., Markandeya Purana, Devi Bhagavata Purana) rather than isolated clips.",
-    "High-production cinematic stories focused on modern miracle saints like Neem Karoli Baba with accurate historical context.",
-    "Unanswered cosmic origins based strictly on authentic Puranic scriptures rather than speculative fiction."
+    "High-quality historical documentary-style kathas showing vintage lifestyle/rituals (1900s-1970s India) blended with authentic scripture history.",
+    "Clever comedy-drama Kathas where unsuspecting modern/simple villagers scold or interact with hidden deities without realizing their divine identity."
   ],
   "saturated": [
-    "Standard, over-told Ramayana episodes (e.g., Sita Agni Pariksha, Sita entering the earth).",
-    "Basic Krishna birth stories (Devaki in dungeon).",
-    "Common Ganesh birth and Ganesh Visarjan stories.",
-    "Generic, fictional village moral stories involving anonymous sadhus and poor devotees."
+    "Generic epic battle scenes (e.g., Ram vs. Ravan face-off flopped at 0.03 vsNormal on Jagannath Toons)",
+    "Standard repetitive Vrat Kathas / ritual fasting stories (e.g., Ahoi Ashtami kahani flopped at 0.07 vsNormal on The Divine Journey)",
+    "Generic Aghori horror stories"
   ],
   "title_patterns": [
-    "[Dramatic Action/Encounter] 😱 फिर जो हुआ... [Hook / Mahadev Ki Leela]",
-    "[Deity/Rishi] ने [Unusual Action] क्यों किया | संपूर्ण [Purana Name] | [Topic] की कथा",
-    "[Cosmic Secret/Question]? [Deity 1, Deity 2] के असली माता-पिता कौन हैं? [Key Topic]",
-    "[Festival/Vrat Name] Vrat Katha ~ [Year] ~ संपूर्ण कथा पूजा विधि 🙏",
-    "[DEITY] ANSH AVTAR : Full Movie : The Miracles Of [Saint Name] || [Channel/Brand Name] ||"
+    "जब [Character/Deity] [Unexpected/Shocking Action], फिर जो हुआ... 😱 (e.g., 'जब वृद्ध के प्राण लेने पहुँचे यमराज, तो स्वयं महादेव को...')",
+    "[Number] साल पहले [Festival/Tradition/Event] कैसी होती थी? (e.g., '100 साल पहले Chhath Puja कैसी होती थी?')",
+    "अरे.. [Common Person] ने [Deity] को ही [Misunderstanding Action]! 😱 (e.g., 'अरे.. दुकान वाले ने भगवान शिव को ही डांटकर...')",
+    "[Deity] फँसे/हारे + Relatable emotion emoji (e.g., 'बुरे फसे महादेव 😢')"
   ]
 }
