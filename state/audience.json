@@ -1,46 +1,54 @@
 {
-  "at": "2026-12-07T07:57:14.376Z",
+  "at": "2026-12-08T06:06:21.603Z",
   "channels": [
-    "Mooli Toons TV",
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "KATHA SAGAR"
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films",
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Anant Gatha"
   ],
   "wants": [
     {
-      "topic": "Lakshmi Vrat Kathas featuring poor vs. rich family dynamics and overnight transformation of fortune",
-      "evidence": "⑱ƥѱȓãήȃ$ Diwali Katha beat normal by 31.39x (8.3M views); Mooli Toons TV Lakshmi/poor potter story beat normal by 8.64x",
+      "topic": "Neem Karoli Baba & Modern Saint Miracles (Hanuman Avatar narrative)",
+      "evidence": "Anant Gatha's videos 'HANUMAN ANSH AVTAR : The Story Of Neem Karoli BaBa' generated over 11.4M views (vsNormal 38.23) and 4.4M views (vsNormal 20.06).",
       "strength": 10
     },
     {
-      "topic": "Mind-bending mythological riddles, paradoxical relationships, and Taboo/Secret stories from Ramayan and Mahabharat",
-      "evidence": "FaKT MAHADEV video 'दिन में बहन रात को नारी... वह कौन सी स्त्री है' beat channel normal by 24.02x (3.8M views); Mandodari-Vibhishan marriage mystery beat normal by 3.45x",
+      "topic": "Lesser-known Purana Kathas (e.g., Markandeya Puran, Rishi Durvasa, Sati & Ganga Sagar)",
+      "evidence": "Mystery of the World achieved vsNormal 51.45 on Markandeya Puran Rishi story (915k views) and 26.52 on Part 2.",
       "strength": 9
     },
     {
-      "topic": "Deity origin stories and classic visual battle Leelas (Ganesh Gajanan origin, Maa Durga vs Mahishasur)",
-      "evidence": "KATHA SAGAR Ganesha origin video garnered 35M views with 5.61x vsNormal; Mahishasur Vadh beat normal by 1.63x",
+      "topic": "Full Movie / Epic Compilation format for core epics (Ramayana 4K / Complete Katha)",
+      "evidence": "Rasiya Films Ramayana Full Movie hit vsNormal 19.17 and Anant Gatha RAMAYAN Full Movie hit vsNormal 22.52.",
+      "strength": 9
+    },
+    {
+      "topic": "Mahadev Leela with Dramatic Twist / Yamraj Encounters",
+      "evidence": "Kahani Samrat hit vsNormal 20.25 when Yamraj meets Mahadev (2.4M views) and 5.75 when Amma tied Mahadev with a rope (1.3M views).",
       "strength": 8
     },
     {
-      "topic": "Life-altering devotion turning points of great saints (e.g., Tulsidas & Ratnavali)",
-      "evidence": "FaKT MAHADEV Tulsidas story achieved 4.29x vsNormal with high engagement (1,063 comments)",
+      "topic": "Unheard Regional / Folk Vrat Kathas (Adhaiya Brahmin, Santoshi Mata Leela)",
+      "evidence": "Rasiya Films achieved vsNormal 10.43 on Maa Durga & Adhaiya Brahmin Katha and vsNormal 9.83 on Santoshi Mata Katha.",
       "strength": 7
     }
   ],
   "gaps": [
-    "In-depth explanation of Puranic riddles backed by authentic scriptural context rather than unresolved clickbait hooks",
-    "Emotional character studies on post-war Ramayan figures (Mandodari, Urmila, Sulochana) that go beyond standard surface-level summaries"
+    "Complete, continuous chapter-by-chapter narrations of major Puranas (like Markandeya Puran Part 3+) that maintain narrative dramatic hooks.",
+    "Cinematic short-film style storytelling (4K aesthetic) applied to lesser-known avatars and modern Hindu saints.",
+    "Deep-dive moral kathas explaining exact Vedic/Puranic background behind traditional fasts and rituals."
   ],
   "saturated": [
-    "Generic day-wise Navratri kathas (e.g., Maa Siddhidatri) uploaded outside active festival dates",
-    "Generic Pitru Paksha / Garud Puran death ritual summaries without a compelling human story hook",
-    "Audio bhajan/song tracks posted on story-driven animated/narrative channels"
+    "Generic Krishna Janma in prison (e.g., Devaki in Kaal Kothari vsNormal 0.04).",
+    "Standard Sita Agni Pariksha without unique visual presentation or fresh perspective (vsNormal 0.05).",
+    "Generic Chanakya Neeti / Historical documentaries presented without devotional framing (vsNormal 0.18).",
+    "Unedited repetitive Live Shiv Mahapuran streams without specific curated story hooks (vsNormal drops to 0.02-0.08)."
   ],
   "title_patterns": [
-    "Paradox Riddle Hook: '[Paradoxical Riddle/Rhyme] । वह कौन सी स्त्री/रहस्य है ।'",
-    "Shocking Question Hook: 'आखिर क्यों [Deity/Character] ने [Unusual Action]? 😱 | [Story Name]'",
-    "Poor Devotee Grace Hook: 'गरीब [Character] की कुटिया में आईं [Deity]! रातों रात बदल गई किस्मत 😱'"
+    "[Character/Saint] ANSH AVTAR : Full Movie / The Story Of [Name] || 4K",
+    "[Rishi/Deva] ने [Apsara/Devi] के साथ ऐसा क्यों किया | संपूर्ण [पुराण नाम] कथा",
+    "जब [Character] के प्राण लेने पहुँचे, तो स्वयं [God] को देख दंग रह गए! 😱 फिर क्या हुआ...",
+    "[Epic Name] Full Movie | संपूर्ण कहानी एक ही फिल्म में 🚩 | Moral Story Hindi"
   ]
 }
