@@ -1,54 +1,48 @@
 {
-  "at": "2026-12-08T06:06:21.603Z",
+  "at": "2026-12-08T10:52:43.116Z",
   "channels": [
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films",
-    "Kahani Samrat",
-    "Mystery of the World",
-    "Anant Gatha"
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Shri Leela Charitam",
+    "GK Hindi Stories 1m",
+    "The Divine Journey"
   ],
   "wants": [
     {
-      "topic": "Neem Karoli Baba & Modern Saint Miracles (Hanuman Avatar narrative)",
-      "evidence": "Anant Gatha's videos 'HANUMAN ANSH AVTAR : The Story Of Neem Karoli BaBa' generated over 11.4M views (vsNormal 38.23) and 4.4M views (vsNormal 20.06).",
+      "topic": "Cosmic origins and scriptural secrets (Tridev birth, Devi Bhagwat Rahasya)",
+      "evidence": "Kalyug Rahasya videos on Tridev birth ('तीनों देवताओं की उत्पत्ति कैसे हुई?') achieved 17x to 22x normal views.",
+      "strength": 9
+    },
+    {
+      "topic": "Humorous and emotional everyday human interactions with Lord Shiva (Bholenath Leela)",
+      "evidence": "Shri Leela Charitam videos featuring Shiva in bizarre everyday scenarios (sweeping floors, getting chased with a broom) hit up to 8.9M views and 18.7x normal views.",
       "strength": 10
     },
     {
-      "topic": "Lesser-known Purana Kathas (e.g., Markandeya Puran, Rishi Durvasa, Sati & Ganga Sagar)",
-      "evidence": "Mystery of the World achieved vsNormal 51.45 on Markandeya Puran Rishi story (915k views) and 26.52 on Part 2.",
+      "topic": "Time-sensitive Ekadashi Vrat Kathas with complete Puja Vidhi and Niyam",
+      "evidence": "FaKT Pauranik Katha's Utpanna and Devuthani Ekadashi kathas scored massive vsNormal scores of 93.66 and 83.77.",
       "strength": 9
     },
     {
-      "topic": "Full Movie / Epic Compilation format for core epics (Ramayana 4K / Complete Katha)",
-      "evidence": "Rasiya Films Ramayana Full Movie hit vsNormal 19.17 and Anant Gatha RAMAYAN Full Movie hit vsNormal 22.52.",
-      "strength": 9
-    },
-    {
-      "topic": "Mahadev Leela with Dramatic Twist / Yamraj Encounters",
-      "evidence": "Kahani Samrat hit vsNormal 20.25 when Yamraj meets Mahadev (2.4M views) and 5.75 when Amma tied Mahadev with a rope (1.3M views).",
-      "strength": 8
-    },
-    {
-      "topic": "Unheard Regional / Folk Vrat Kathas (Adhaiya Brahmin, Santoshi Mata Leela)",
-      "evidence": "Rasiya Films achieved vsNormal 10.43 on Maa Durga & Adhaiya Brahmin Katha and vsNormal 9.83 on Santoshi Mata Katha.",
+      "topic": "Historical documentary-style origins of traditional Hindu rituals and cultural practices",
+      "evidence": "The Divine Journey's 'सोलह श्रृंगार' and '1925 Tulsi Vivah' documentary-style videos significantly outperformed standard channel baselines.",
       "strength": 7
     }
   ],
   "gaps": [
-    "Complete, continuous chapter-by-chapter narrations of major Puranas (like Markandeya Puran Part 3+) that maintain narrative dramatic hooks.",
-    "Cinematic short-film style storytelling (4K aesthetic) applied to lesser-known avatars and modern Hindu saints.",
-    "Deep-dive moral kathas explaining exact Vedic/Puranic background behind traditional fasts and rituals."
+    "Engaging, story-driven narratives of lesser-known Puranic avatars (like Hayagriva) backed by authentic scripture rather than quick summaries.",
+    "Deep historical and symbolic explanations behind traditional Hindu rituals (e.g., 16 Shringar) told via documentary storytelling.",
+    "Resolving complex cosmic origin mysteries from the Devi Bhagwat Purana and Shiva Purana in easy-to-understand conversational Hindi."
   ],
   "saturated": [
-    "Generic Krishna Janma in prison (e.g., Devaki in Kaal Kothari vsNormal 0.04).",
-    "Standard Sita Agni Pariksha without unique visual presentation or fresh perspective (vsNormal 0.05).",
-    "Generic Chanakya Neeti / Historical documentaries presented without devotional framing (vsNormal 0.18).",
-    "Unedited repetitive Live Shiv Mahapuran streams without specific curated story hooks (vsNormal drops to 0.02-0.08)."
+    "Generic Ganesha birth stories and short-form festival content",
+    "Basic, surface-level Bhai Dooj and Govardhan Puja kathas without a unique angle",
+    "Overused Aghori horror clickbait detached from genuine Hindu scripture"
   ],
   "title_patterns": [
-    "[Character/Saint] ANSH AVTAR : Full Movie / The Story Of [Name] || 4K",
-    "[Rishi/Deva] ने [Apsara/Devi] के साथ ऐसा क्यों किया | संपूर्ण [पुराण नाम] कथा",
-    "जब [Character] के प्राण लेने पहुँचे, तो स्वयं [God] को देख दंग रह गए! 😱 फिर क्या हुआ...",
-    "[Epic Name] Full Movie | संपूर्ण कहानी एक ही फिल्म में 🚩 | Moral Story Hindi"
+    "Shock/Curiosity Hook with Deity Leela: 'अरे.. [Bizarre Situation] 😱 आखिर [Deity] ने ऐसा क्या कर दिया!'",
+    "Cosmic Origin Question: '[Deity/Tridev] की उत्पत्ति कैसे हुई? [Scripture] का अद्भुत रहस्य!'",
+    "Complete Event Vrat Katha with Year Stamp: '[Ekadashi/Vrat Name] Vrat Katha [Year] ~ संपूर्ण कथा पूजा विधि'",
+    "Nostalgic Documentary Format: '[Ritual/Tradition] की पूरी कहानी | [Year/Era] में कैसे होता था?'"
   ]
 }
