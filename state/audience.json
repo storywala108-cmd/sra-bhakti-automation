@@ -1,41 +1,54 @@
 {
-  "at": "2026-12-09T11:09:42.177Z",
+  "at": "2026-12-09T20:50:06.081Z",
   "channels": [
-    "har sam katha ",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV"
+    "FaKT Dharmik Katha",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films",
+    "Kahani Samrat",
+    "Mystery of the World"
   ],
   "wants": [
     {
-      "topic": "Mahabharat and Ramayan riddles, mystery questions, and unheard secrets",
-      "evidence": "FaKT MAHADEV video 'दिन में बहन रात को नारी...' achieved 24.6x normal views and 'रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?' achieved 3.56x normal views.",
+      "topic": "Yamraj vs Deities / Devotee Divine Intervention",
+      "evidence": "Kahani Samrat's top videos where Yamraj comes for a poor devotee/elder's soul and gets shocked seeing Mahadev or Shri Krishna hit 18.86x and 13.39x vs normal.",
       "strength": 10
     },
     {
-      "topic": "Mata Lakshmi test stories highlighting rich vs poor and devotion over greed",
-      "evidence": "⑱ƥѱȓãήȃ$ video 'माता लक्ष्मी और दरिद्रता की परीक्षा' achieved 34.18x normal views and 'अमीर जेठानी का महल छोड़ गरीब बहू के घर बनाई खीर' reached 3.25x normal views.",
+      "topic": "Rare Puranic Deep-Dives & Rishi Mysteries (e.g., Markandeya Purana)",
+      "evidence": "Mystery of the World achieved massive 48.88x and 45.29x vs normal with Markandeya Purana episodes and Rishi Durvasa/Markandeya stories.",
+      "strength": 10
+    },
+    {
+      "topic": "Full Epic Movies / Complete Story in One Video",
+      "evidence": "Rasiya Films got 19.17x vs normal by framing Ramayana as a 'Full Movie | Puri Kahani Ek Hi Film Mein'.",
       "strength": 9
     },
     {
-      "topic": "Timed specific festival Vrat Kathas with explicit promises of household prosperity",
-      "evidence": "har sam katha achieved 13.19x vsNormal on Vaikuntha Chaturdashi and 12.14x on Kalashtami Katha; Gyan Adhyatmik Katha achieved 6.66x on Diwali and 5.69x on Dhanteras.",
+      "topic": "Seasonal Vrat Kathas with Emotional Twists + Puja Vidhi",
+      "evidence": "FaKT Dharmik Katha scored 8.68x vs normal on Karwa Chauth Katha emphasizing the emotional twist of 7 brothers breaking the sister's fast alongside Puja Vidhi.",
+      "strength": 8
+    },
+    {
+      "topic": "Lesser-Known Folklore/Sub-Stories of Main Deities",
+      "evidence": "Rasiya Films achieved 10.43x vs normal with 'Maa Durga & Adhaiya Brahmin Story'.",
       "strength": 8
     }
   ],
   "gaps": [
-    "Engaging narrative breakdowns of lesser-known scriptural interactions (e.g., Saint Tulsidas & Ratnavali) presented as dramatic life lessons rather than dry biographies.",
-    "Mahabharata and Puranic character riddles framed as engaging story-based puzzles."
+    "Unexplored Puranas (Markandeya, Brahma Vaivarta, Linga Purana) told as dramatic narrative sagas rather than dry ritual readings.",
+    "Detailed backstories of legendary Maharishis (Durvasa, Markandeya, Agastya) and their specific divine encounters.",
+    "High-production 'Full Story/Full Movie' single-video compilations of complete mythological arcs."
   ],
   "saturated": [
-    "Generic weekly vrat kathas (e.g., 16 Ravivar Vrat Katha, standard Sunday Pradosh Vrat Katha) without a unique festival hook or storytelling angle.",
-    "Standard day-by-day procedural Navratri or Pitru Paksha kathas lacking strong emotional or mysterious hooks."
+    "Standard overdone Ramayana scenes like Sita Agni Pariksha and Earth immersion (flopped at 0.05x vs normal).",
+    "Basic Krishna Janma / Devaki in prison birth story without a new mystery angle (flopped at 0.04x vs normal).",
+    "Generic non-mythological social drama / modern saint stories on mythological channels (flopped at 0.00x-0.05x).",
+    "Unedited live stream re-uploads without unique episodic hooks or tight editing."
   ],
   "title_patterns": [
-    "Riddle/Mystery Hook: '[Epics/God] | [Cryptic Riddle or Question] | वह कौन सी स्त्री/रहस्य है?'",
-    "Unheard Secret Hook: 'आखिर क्यों [Character] ने [Shocking Action]? [Topic] का अनसुना रहस्य'",
-    "Moral/Devotional Contrast: '[Festival/Goddess]: आखिर क्यों माँ [Goddess] ने अमीर [Relative] को छोड़ गरीब [Relative] के घर...?'",
-    "Festival Benefit Hook: '[Festival Name] स्पेशल व्रत कथा | सुनने से आएगी घर में सुख-समृद्धि'"
+    "यमराज जब [Devotee/Rishi] के प्राण लेने पहुँचे, तो स्वयं [Mahadev/Shri Krishna] को देख दंग रह गए! 😱 फिर क्या हुआ...",
+    "ऋषि [Name] ने [Character] के साथ ऐसा क्यों किया | संपूर्ण [Purana Name]",
+    "[Epic Name] Full Movie | [Epic Name] की पूरी कहानी एक ही फिल्म में 🚩 | Epic Moral Story",
+    "[Festival Name] व्रत कथा | [Dramatic Twist] , सम्पूर्ण कथा एवं पूजा विधि !"
   ]
 }
