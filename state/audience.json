@@ -1,54 +1,55 @@
 {
-  "at": "2026-12-09T20:50:06.081Z",
+  "at": "2026-12-10T22:33:59.923Z",
   "channels": [
-    "FaKT Dharmik Katha",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films",
-    "Kahani Samrat",
-    "Mystery of the World"
+    "Anant Gatha",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Shri Leela Charitam",
+    "The Divine Journey"
   ],
   "wants": [
     {
-      "topic": "Yamraj vs Deities / Devotee Divine Intervention",
-      "evidence": "Kahani Samrat's top videos where Yamraj comes for a poor devotee/elder's soul and gets shocked seeing Mahadev or Shri Krishna hit 18.86x and 13.39x vs normal.",
+      "topic": "Neem Karoli Baba and Modern Saints as Avtars",
+      "evidence": "Anant Gatha's videos on Neem Karoli Baba as Hanuman Avtar achieved 38.82x and 20.54x vsNormal.",
       "strength": 10
     },
     {
-      "topic": "Rare Puranic Deep-Dives & Rishi Mysteries (e.g., Markandeya Purana)",
-      "evidence": "Mystery of the World achieved massive 48.88x and 45.29x vs normal with Markandeya Purana episodes and Rishi Durvasa/Markandeya stories.",
-      "strength": 10
-    },
-    {
-      "topic": "Full Epic Movies / Complete Story in One Video",
-      "evidence": "Rasiya Films got 19.17x vs normal by framing Ramayana as a 'Full Movie | Puri Kahani Ek Hi Film Mein'.",
+      "topic": "Surreal & Emotional Disguise Leelas of Lord Shiva",
+      "evidence": "Shri Leela Charitam scored 18.72x and 13.27x on stories involving Yamraj seeing Shiva sweeping and an old woman chasing Shiva.",
       "strength": 9
     },
     {
-      "topic": "Seasonal Vrat Kathas with Emotional Twists + Puja Vidhi",
-      "evidence": "FaKT Dharmik Katha scored 8.68x vs normal on Karwa Chauth Katha emphasizing the emotional twist of 7 brothers breaking the sister's fast alongside Puja Vidhi.",
+      "topic": "Origins of Trideva (Brahma, Vishnu, Mahesh) via Devi Bhagavata Puran",
+      "evidence": "Kalyug Rahasya reached 4.62x and 4.55x vsNormal explaining Trinity origins and Hayagriva Avtar.",
       "strength": 8
     },
     {
-      "topic": "Lesser-Known Folklore/Sub-Stories of Main Deities",
-      "evidence": "Rasiya Films achieved 10.43x vs normal with 'Maa Durga & Adhaiya Brahmin Story'.",
-      "strength": 8
+      "topic": "Timely Ekadashi & Festive Vrat Kathas with Vidhi",
+      "evidence": "FaKT Pauranik Katha scored 3.3x on Devuthani Ekadashi and 2.84x on Utpanna Ekadashi Vrat Katha.",
+      "strength": 7
+    },
+    {
+      "topic": "Vintage Cultural Documentaries & Traditional Ritual Origins",
+      "evidence": "The Divine Journey gained 55.19x vsNormal on 40-year-old village wedding food documentary and 7.43x on Solah Shringar history.",
+      "strength": 9
     }
   ],
   "gaps": [
-    "Unexplored Puranas (Markandeya, Brahma Vaivarta, Linga Purana) told as dramatic narrative sagas rather than dry ritual readings.",
-    "Detailed backstories of legendary Maharishis (Durvasa, Markandeya, Agastya) and their specific divine encounters.",
-    "High-production 'Full Story/Full Movie' single-video compilations of complete mythological arcs."
+    "High-quality 4K cinematic storytelling of lesser-known Puranic avatars like Hayagriva with authentic scriptural references",
+    "Emotional storytelling showing direct divine interventions in everyday village/devotee lives without academic jargon",
+    "Deep cultural heritage stories of pre-1950s Hindu wedding and festival traditions presented in a nostalgic documentary format"
   ],
   "saturated": [
-    "Standard overdone Ramayana scenes like Sita Agni Pariksha and Earth immersion (flopped at 0.05x vs normal).",
-    "Basic Krishna Janma / Devaki in prison birth story without a new mystery angle (flopped at 0.04x vs normal).",
-    "Generic non-mythological social drama / modern saint stories on mythological channels (flopped at 0.00x-0.05x).",
-    "Unedited live stream re-uploads without unique episodic hooks or tight editing."
+    "Generic political history like Chanakya and Chandragupta documentaries (performed poorly at 0.19x)",
+    "Repetitive Ganesh birth/revenge stories without a strong narrative hook (flopped at 0.01x)",
+    "Standard non-seasonal festival stories like generic Govardhan Puja and Bhai Dooj without fresh angles",
+    "Clickbait snake myths like Nagmani reality stories (underperformed at 0.16x)"
   ],
   "title_patterns": [
-    "यमराज जब [Devotee/Rishi] के प्राण लेने पहुँचे, तो स्वयं [Mahadev/Shri Krishna] को देख दंग रह गए! 😱 फिर क्या हुआ...",
-    "ऋषि [Name] ने [Character] के साथ ऐसा क्यों किया | संपूर्ण [Purana Name]",
-    "[Epic Name] Full Movie | [Epic Name] की पूरी कहानी एक ही फिल्म में 🚩 | Epic Moral Story",
-    "[Festival Name] व्रत कथा | [Dramatic Twist] , सम्पूर्ण कथा एवं पूजा विधि !"
+    "Shock/Curiosity Hooks: 'जब... तो स्वयं [God] को... देख रह गया दंग!😱 फिर जो हुआ...'",
+    "Disguise & Conflict Dramas: 'अरे.. [Person] ने [God] को ही... क्यों कर दिया? 😱'",
+    "Origin Secrets: '[Topic] के असली माता-पिता कौन हैं? [Scripture] का अद्भुत रहस्य!'",
+    "Vintage Nostalgia Framing: '[Topic] 40 साल पहले / 1925 | [Intriguing detail]? | Full Documentary'",
+    "Cinematic Scope: '[GOD/EPIC] : Full Movie || 4K ULTRA HD || Full Story'"
   ]
 }
