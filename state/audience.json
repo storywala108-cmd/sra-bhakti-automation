@@ -1,46 +1,46 @@
 {
-  "at": "2026-12-11T05:49:56.653Z",
+  "at": "2026-12-11T14:57:47.990Z",
   "channels": [
-    "har sam katha ",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV"
+    "FaKT Dharmik Katha",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films",
+    "Kahani Samrat",
+    "Mystery of the World"
   ],
   "wants": [
     {
-      "topic": "Mysterious Ramayan/Mahabharat Riddles & Untold Taboo Relationships",
-      "evidence": "'Din mein bahan raat ko nari' (24.91x vsNormal, 4M views) and Mandodari marrying Vibhishana (3.59x vsNormal) on FaKT MAHADEV",
-      "strength": 10
-    },
-    {
-      "topic": "Divine Intervention in Household Drama (Rich vs. Poor / Jethani vs. Bahu)",
-      "evidence": "Mata Laxmi testing Daridrata (34.06x vsNormal, 8.3M views) and Laxmi choosing poor Bahu over rich Jethani (3.43x vsNormal) on 18 Puranas",
+      "topic": "Yamraj encountering supreme deities (Mahadev/Krishna) while taking souls",
+      "evidence": "Kahani Samrat's Yamraj vs Mahadev video (vsNormal 17.35) and Yamraj vs Krishna video (vsNormal 8.28) both heavily over-performed using shock-value hooks.",
       "strength": 9
     },
     {
-      "topic": "Emotional Kathas of Deities Fulfilling Desperate Prayers (e.g., Childlessness/Poverty)",
-      "evidence": "Mahadev & Parvati saving a poor sister's empty womb (3.8x vsNormal) on 18 Puranas",
+      "topic": "Obscure Markandeya Purana tales and Rishi encounters",
+      "evidence": "Mystery of the World gained massive traction with Rishi Markandeya stories (vsNormal 48.65 and 31.48) and Rishi Durvasa & Apsara Vapu (vsNormal 20.16).",
+      "strength": 10
+    },
+    {
+      "topic": "Seasonal Vrat Kathas with complete puja vidhi",
+      "evidence": "FaKT Dharmik Katha achieved strong numbers on Karwa Chauth (vsNormal 8.75), Amla Navami (vsNormal 3.97), and Tulsi Vivah (vsNormal 3.89).",
       "strength": 8
     },
     {
-      "topic": "Tithi & Festival-Specific Vrat Kathas (Kartik Purnima, Vaikuntha Chaturdashi, Dhanteras)",
-      "evidence": "Vaikuntha Chaturdashi (13.47x vsNormal) on har sam katha and Dhanteras/Diwali kathas (5.6x-6.5x vsNormal) on Gyan Adhyatmik Katha",
-      "strength": 8
+      "topic": "Lesser-known Durga & Brahmin regional mythological legends",
+      "evidence": "Rasiya Films scored vsNormal 10.43 on 'Maa Durga & Adhaiya Brahmin Story'.",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Deeply narrated moral fables connecting divine blessings to everyday domestic struggles (e.g. mother-in-law/daughter-in-law dynamics solved by divine grace)",
-    "Detailed, non-sensationalized context behind shocking Pauranik events (e.g. life of Tulsidas & Ratnavali, post-war Lanka administration)"
+    "Detailed chapter-wise breakdown of Markandeya Purana secrets beyond brief summaries",
+    "Deep-dive Kathas into lesser-known Rishis (Durvasa, Markandeya) focusing on unexplained actions and divine tests"
   ],
   "saturated": [
-    "Generic weekly Vrat Kathas without storytelling hooks (e.g., standard 16 Ravivar Vrat Katha, standard Pradosh Vrat Katha)",
-    "Standard repetitive Pitru Paksha & Garuda Puran death sequences",
-    "Basic Navratri daily Mata kathas without unique narrative angles"
+    "Standard Ramayana baseline events like Sita Agni Pariksha and Krishna Janma in prison (Mystery of the World's weakest videos, vsNormal 0.04-0.05)",
+    "Generic Mahabharat Part 1 / Ganga Putra Bhishma stories without novel AI visuals or narrative twists (Rasiya Films vsNormal 0.12)",
+    "Basic Neem Karoli Baba biographical stories (Rasiya Films vsNormal 0.05)"
   ],
   "title_patterns": [
-    "Riddle/Mystery Hook + Question + Emoji: 'आखिर क्यों [Deity/Character] ने [Shocking Action]? 😱🔱'",
-    "Household Contrast Hook: 'आखिर क्यों माँ लक्ष्मी ने [Rich Character] का महल छोड़ [Poor Character] के घर बनाई खीर?'",
-    "Direct Benefit + Event Tag: '[Festival/Tithi] की संपूर्ण कथा | सुनने से आएगी घर में सुख-समृद्धि'"
+    "यमराज जब [पात्र] के प्राण लेने पहुँचे, तो स्वयं [देवता] को देख दंग रह गए! 😱 फिर क्या हुआ...",
+    "ऋषि [नाम] ने [पात्र] के साथ ऐसा क्यों किया | संपूर्ण [पुराण] भाग [X] | [पुराण] कथा",
+    "[त्योहार] व्रत कथा 2026 | [मुख्य मोड़/कहानी] , सम्पूर्ण कथा एवं पूजा विधि !"
   ]
 }
