@@ -1,55 +1,46 @@
 {
-  "at": "2026-12-10T22:33:59.923Z",
+  "at": "2026-12-11T05:49:56.653Z",
   "channels": [
-    "Anant Gatha",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Shri Leela Charitam",
-    "The Divine Journey"
+    "har sam katha ",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV"
   ],
   "wants": [
     {
-      "topic": "Neem Karoli Baba and Modern Saints as Avtars",
-      "evidence": "Anant Gatha's videos on Neem Karoli Baba as Hanuman Avtar achieved 38.82x and 20.54x vsNormal.",
+      "topic": "Mysterious Ramayan/Mahabharat Riddles & Untold Taboo Relationships",
+      "evidence": "'Din mein bahan raat ko nari' (24.91x vsNormal, 4M views) and Mandodari marrying Vibhishana (3.59x vsNormal) on FaKT MAHADEV",
       "strength": 10
     },
     {
-      "topic": "Surreal & Emotional Disguise Leelas of Lord Shiva",
-      "evidence": "Shri Leela Charitam scored 18.72x and 13.27x on stories involving Yamraj seeing Shiva sweeping and an old woman chasing Shiva.",
+      "topic": "Divine Intervention in Household Drama (Rich vs. Poor / Jethani vs. Bahu)",
+      "evidence": "Mata Laxmi testing Daridrata (34.06x vsNormal, 8.3M views) and Laxmi choosing poor Bahu over rich Jethani (3.43x vsNormal) on 18 Puranas",
       "strength": 9
     },
     {
-      "topic": "Origins of Trideva (Brahma, Vishnu, Mahesh) via Devi Bhagavata Puran",
-      "evidence": "Kalyug Rahasya reached 4.62x and 4.55x vsNormal explaining Trinity origins and Hayagriva Avtar.",
+      "topic": "Emotional Kathas of Deities Fulfilling Desperate Prayers (e.g., Childlessness/Poverty)",
+      "evidence": "Mahadev & Parvati saving a poor sister's empty womb (3.8x vsNormal) on 18 Puranas",
       "strength": 8
     },
     {
-      "topic": "Timely Ekadashi & Festive Vrat Kathas with Vidhi",
-      "evidence": "FaKT Pauranik Katha scored 3.3x on Devuthani Ekadashi and 2.84x on Utpanna Ekadashi Vrat Katha.",
-      "strength": 7
-    },
-    {
-      "topic": "Vintage Cultural Documentaries & Traditional Ritual Origins",
-      "evidence": "The Divine Journey gained 55.19x vsNormal on 40-year-old village wedding food documentary and 7.43x on Solah Shringar history.",
-      "strength": 9
+      "topic": "Tithi & Festival-Specific Vrat Kathas (Kartik Purnima, Vaikuntha Chaturdashi, Dhanteras)",
+      "evidence": "Vaikuntha Chaturdashi (13.47x vsNormal) on har sam katha and Dhanteras/Diwali kathas (5.6x-6.5x vsNormal) on Gyan Adhyatmik Katha",
+      "strength": 8
     }
   ],
   "gaps": [
-    "High-quality 4K cinematic storytelling of lesser-known Puranic avatars like Hayagriva with authentic scriptural references",
-    "Emotional storytelling showing direct divine interventions in everyday village/devotee lives without academic jargon",
-    "Deep cultural heritage stories of pre-1950s Hindu wedding and festival traditions presented in a nostalgic documentary format"
+    "Deeply narrated moral fables connecting divine blessings to everyday domestic struggles (e.g. mother-in-law/daughter-in-law dynamics solved by divine grace)",
+    "Detailed, non-sensationalized context behind shocking Pauranik events (e.g. life of Tulsidas & Ratnavali, post-war Lanka administration)"
   ],
   "saturated": [
-    "Generic political history like Chanakya and Chandragupta documentaries (performed poorly at 0.19x)",
-    "Repetitive Ganesh birth/revenge stories without a strong narrative hook (flopped at 0.01x)",
-    "Standard non-seasonal festival stories like generic Govardhan Puja and Bhai Dooj without fresh angles",
-    "Clickbait snake myths like Nagmani reality stories (underperformed at 0.16x)"
+    "Generic weekly Vrat Kathas without storytelling hooks (e.g., standard 16 Ravivar Vrat Katha, standard Pradosh Vrat Katha)",
+    "Standard repetitive Pitru Paksha & Garuda Puran death sequences",
+    "Basic Navratri daily Mata kathas without unique narrative angles"
   ],
   "title_patterns": [
-    "Shock/Curiosity Hooks: 'जब... तो स्वयं [God] को... देख रह गया दंग!😱 फिर जो हुआ...'",
-    "Disguise & Conflict Dramas: 'अरे.. [Person] ने [God] को ही... क्यों कर दिया? 😱'",
-    "Origin Secrets: '[Topic] के असली माता-पिता कौन हैं? [Scripture] का अद्भुत रहस्य!'",
-    "Vintage Nostalgia Framing: '[Topic] 40 साल पहले / 1925 | [Intriguing detail]? | Full Documentary'",
-    "Cinematic Scope: '[GOD/EPIC] : Full Movie || 4K ULTRA HD || Full Story'"
+    "Riddle/Mystery Hook + Question + Emoji: 'आखिर क्यों [Deity/Character] ने [Shocking Action]? 😱🔱'",
+    "Household Contrast Hook: 'आखिर क्यों माँ लक्ष्मी ने [Rich Character] का महल छोड़ [Poor Character] के घर बनाई खीर?'",
+    "Direct Benefit + Event Tag: '[Festival/Tithi] की संपूर्ण कथा | सुनने से आएगी घर में सुख-समृद्धि'"
   ]
 }
