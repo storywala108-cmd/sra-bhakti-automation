@@ -1,53 +1,45 @@
 {
-  "at": "2026-12-12T05:49:46.552Z",
+  "at": "2026-12-12T22:04:35.649Z",
   "channels": [
-    "Anant Gatha",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Shri Leela Charitam",
-    "The Divine Journey"
+    "har sam katha ",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV"
   ],
   "wants": [
     {
-      "topic": "Neem Karoli Baba & Modern Saint Avatar Miracles",
-      "evidence": "Anant Gatha's Neem Karoli Baba short film and full story videos achieved 37.15x and 19.69x vs normal views.",
-      "strength": 10
-    },
-    {
-      "topic": "Emotional & Unexpected Shiv-Leela (Mahadev interacting with devotees/Yamraj in disguise)",
-      "evidence": "Shri Leela Charitam's videos about Mahadev sweeping brooms and saving devotees from Yamraj scored 18.68x and 13.43x vs normal views.",
+      "topic": "Unusual mysteries and riddles from Mahabharata and Ramayana",
+      "evidence": "FaKT MAHADEV video 'दिन में बहन रात को नारी...' (vsNormal 25.53) and 'आखिर रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?' (vsNormal 3.74) dramatically outperformed standard kathas.",
       "strength": 9
     },
     {
-      "topic": "Cosmic Origin Mysteries of the Trinity (Brahma, Vishnu, Mahesh per Devi Bhagwat Puran)",
-      "evidence": "Kalyug Rahasya's videos on Trinity origin and Hayagriva avatar generated 9.17x, 8.94x, and 8.67x performance ratios.",
+      "topic": "Festival-linked seasonal Vrat Kathas featuring Lakshmi vs Daridrata / Rich vs Poor dynamics",
+      "evidence": "⑱ƥѱȓãήȃ$ video 'दीपालवी कथा। दिवाली की रात माता लक्ष्मी और दरिद्रता की परीक्षा!' (vsNormal 34.18) and Kojagiri Purnima rich Jethani vs poor Bahu (vsNormal 3.75).",
       "strength": 9
     },
     {
-      "topic": "Ekadashi Vrat Kathas with Complete Ritual Rules (Puja Vidhi & Niyam)",
-      "evidence": "FaKT Pauranik Katha saw Devuthani Ekadashi (4.23x) and Utpanna Ekadashi (3.3x) outperforming standard festival stories.",
+      "topic": "Mahadev & Parvati intervention stories for poor devotees (barren lap / hardship relief)",
+      "evidence": "⑱ƥѱȓãήȃ$ video 'आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब बहन की सूनी गोद?' (vsNormal 4.35).",
       "strength": 8
     },
     {
-      "topic": "Symbolism Behind Traditional Hindu Rituals & Sacred Traditions (e.g., Tulsi Vivah, Solah Shringar)",
-      "evidence": "The Divine Journey's Solah Shringar and Tulsi Vivah documentaries got 8.56x and 6.44x vs normal views.",
-      "strength": 7
+      "topic": "Specific day/tithi Vrat Kathas aligned with calendar dates (Kartik Purnima, Kalashtami, Budhwar Vrat)",
+      "evidence": "har sam katha videos on Kartik Purnima (vsNormal 11.74), Kalashtami (vsNormal 11.1), and Budhwar Vrat (vsNormal 6.4).",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Authentic scriptural citations (Devi Bhagwat / Shiv Puran chapters) integrated into dramatic story narration.",
-    "Cinematic short-film style storytelling for modern Siddha saints linked with ancient Vedic avatars.",
-    "Comprehensive guide combining fast rules (Vrat Niyam), authentic Puranic origin, and emotional moral story in one video."
+    "Deep contextual explanations of controversial decisions in epics (e.g., post-war dilemmas, moral riddles) narrated in an engaging story format rather than simple factual summaries",
+    "Authentic audio-visual storytelling highlighting interpersonal relations of lesser-known Puranic figures"
   ],
   "saturated": [
-    "Generic Ganesh Chaturthi / Ganesh birth stories and short clips (flopped at 0.01x vs normal).",
-    "Standard Govardhan Puja and Bhai Dooj routine folk stories without unique angles (flopped at 0.00x - 0.01x).",
-    "Overdone generic temple secrets like Nagmani myths or standard Jagannath Puri mystery rundowns (underperformed at 0.14x - 0.19x)."
+    "Generic weekly Vrat Kathas out of context (e.g. standard 21 Shanivar Vrat or 16 Ravivar Vrat without high-stakes storytelling)",
+    "Repetitive Pitru Paksha ritual guides and standard Navratri daily Devi recaps without novel story angles"
   ],
   "title_patterns": [
-    "Dramatic Encounter Hooks: 'जब [पात्र/यमराज]... तो स्वयं [भगवान] को [अजीब काम] करते देख रह गया दंग!😱 फिर जो हुआ...'",
-    "Cosmic Question Hooks: '🔱 [त्रिमूर्ति/भगवान] की उत्पत्ति कैसे हुई? [पुराण] का अद्भुत रहस्य!'",
-    "Avtar & Saint Framing: '[भगवान] ANSH AVTAR : Full Story Of [संत नाम] || 4K Short Film'",
-    "Complete Vrat & Vidhi Framing: '[एकादशी/पर्व] Vrat Katha ~ [त्योहार] की कहानी ~ संपूर्ण कथा पूजा विधि नियम [वर्ष]'"
+    "[Riddle/Hook Question] + [Epic Name] + 'आखिर क्यों...?' (e.g. आखिर रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?)",
+    "[Festival Name] + 'की संपूर्ण पौराणिक कथा | जरूर सुनें यह दिव्य कथा'",
+    "[Moral Contrast Hook] + 'अमीर [Relation] छोड़ गरीब [Relation] के घर...'"
   ]
 }
