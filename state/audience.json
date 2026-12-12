@@ -1,46 +1,53 @@
 {
-  "at": "2026-12-11T14:57:47.990Z",
+  "at": "2026-12-12T05:49:46.552Z",
   "channels": [
-    "FaKT Dharmik Katha",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films",
-    "Kahani Samrat",
-    "Mystery of the World"
+    "Anant Gatha",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Shri Leela Charitam",
+    "The Divine Journey"
   ],
   "wants": [
     {
-      "topic": "Yamraj encountering supreme deities (Mahadev/Krishna) while taking souls",
-      "evidence": "Kahani Samrat's Yamraj vs Mahadev video (vsNormal 17.35) and Yamraj vs Krishna video (vsNormal 8.28) both heavily over-performed using shock-value hooks.",
-      "strength": 9
-    },
-    {
-      "topic": "Obscure Markandeya Purana tales and Rishi encounters",
-      "evidence": "Mystery of the World gained massive traction with Rishi Markandeya stories (vsNormal 48.65 and 31.48) and Rishi Durvasa & Apsara Vapu (vsNormal 20.16).",
+      "topic": "Neem Karoli Baba & Modern Saint Avatar Miracles",
+      "evidence": "Anant Gatha's Neem Karoli Baba short film and full story videos achieved 37.15x and 19.69x vs normal views.",
       "strength": 10
     },
     {
-      "topic": "Seasonal Vrat Kathas with complete puja vidhi",
-      "evidence": "FaKT Dharmik Katha achieved strong numbers on Karwa Chauth (vsNormal 8.75), Amla Navami (vsNormal 3.97), and Tulsi Vivah (vsNormal 3.89).",
+      "topic": "Emotional & Unexpected Shiv-Leela (Mahadev interacting with devotees/Yamraj in disguise)",
+      "evidence": "Shri Leela Charitam's videos about Mahadev sweeping brooms and saving devotees from Yamraj scored 18.68x and 13.43x vs normal views.",
+      "strength": 9
+    },
+    {
+      "topic": "Cosmic Origin Mysteries of the Trinity (Brahma, Vishnu, Mahesh per Devi Bhagwat Puran)",
+      "evidence": "Kalyug Rahasya's videos on Trinity origin and Hayagriva avatar generated 9.17x, 8.94x, and 8.67x performance ratios.",
+      "strength": 9
+    },
+    {
+      "topic": "Ekadashi Vrat Kathas with Complete Ritual Rules (Puja Vidhi & Niyam)",
+      "evidence": "FaKT Pauranik Katha saw Devuthani Ekadashi (4.23x) and Utpanna Ekadashi (3.3x) outperforming standard festival stories.",
       "strength": 8
     },
     {
-      "topic": "Lesser-known Durga & Brahmin regional mythological legends",
-      "evidence": "Rasiya Films scored vsNormal 10.43 on 'Maa Durga & Adhaiya Brahmin Story'.",
+      "topic": "Symbolism Behind Traditional Hindu Rituals & Sacred Traditions (e.g., Tulsi Vivah, Solah Shringar)",
+      "evidence": "The Divine Journey's Solah Shringar and Tulsi Vivah documentaries got 8.56x and 6.44x vs normal views.",
       "strength": 7
     }
   ],
   "gaps": [
-    "Detailed chapter-wise breakdown of Markandeya Purana secrets beyond brief summaries",
-    "Deep-dive Kathas into lesser-known Rishis (Durvasa, Markandeya) focusing on unexplained actions and divine tests"
+    "Authentic scriptural citations (Devi Bhagwat / Shiv Puran chapters) integrated into dramatic story narration.",
+    "Cinematic short-film style storytelling for modern Siddha saints linked with ancient Vedic avatars.",
+    "Comprehensive guide combining fast rules (Vrat Niyam), authentic Puranic origin, and emotional moral story in one video."
   ],
   "saturated": [
-    "Standard Ramayana baseline events like Sita Agni Pariksha and Krishna Janma in prison (Mystery of the World's weakest videos, vsNormal 0.04-0.05)",
-    "Generic Mahabharat Part 1 / Ganga Putra Bhishma stories without novel AI visuals or narrative twists (Rasiya Films vsNormal 0.12)",
-    "Basic Neem Karoli Baba biographical stories (Rasiya Films vsNormal 0.05)"
+    "Generic Ganesh Chaturthi / Ganesh birth stories and short clips (flopped at 0.01x vs normal).",
+    "Standard Govardhan Puja and Bhai Dooj routine folk stories without unique angles (flopped at 0.00x - 0.01x).",
+    "Overdone generic temple secrets like Nagmani myths or standard Jagannath Puri mystery rundowns (underperformed at 0.14x - 0.19x)."
   ],
   "title_patterns": [
-    "यमराज जब [पात्र] के प्राण लेने पहुँचे, तो स्वयं [देवता] को देख दंग रह गए! 😱 फिर क्या हुआ...",
-    "ऋषि [नाम] ने [पात्र] के साथ ऐसा क्यों किया | संपूर्ण [पुराण] भाग [X] | [पुराण] कथा",
-    "[त्योहार] व्रत कथा 2026 | [मुख्य मोड़/कहानी] , सम्पूर्ण कथा एवं पूजा विधि !"
+    "Dramatic Encounter Hooks: 'जब [पात्र/यमराज]... तो स्वयं [भगवान] को [अजीब काम] करते देख रह गया दंग!😱 फिर जो हुआ...'",
+    "Cosmic Question Hooks: '🔱 [त्रिमूर्ति/भगवान] की उत्पत्ति कैसे हुई? [पुराण] का अद्भुत रहस्य!'",
+    "Avtar & Saint Framing: '[भगवान] ANSH AVTAR : Full Story Of [संत नाम] || 4K Short Film'",
+    "Complete Vrat & Vidhi Framing: '[एकादशी/पर्व] Vrat Katha ~ [त्योहार] की कहानी ~ संपूर्ण कथा पूजा विधि नियम [वर्ष]'"
   ]
 }
