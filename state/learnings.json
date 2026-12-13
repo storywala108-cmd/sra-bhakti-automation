@@ -1,13 +1,12 @@
 {
-  "at": "2026-12-06T07:22:15.855Z",
+  "at": "2026-12-13T13:17:46.382Z",
   "medViewsPerDay": 0,
   "summary": [
-    "Prioritize topics involving supernatural miracles (e.g., Markandeya, Peepal Tree, Dhruva) as these consistently outperform general mythological biographies.",
-    "Keep video duration tight; retention significantly drops after 90 seconds, suggesting a 2-3 minute sweet spot.",
-    "Use high-stakes emotional hooks in titles (e.g., 'Miracle', 'Mystery', 'Secret') rather than just 'Story of'.",
-    "Focus on 'Why' questions in titles (e.g., 'Why do we light a lamp...') to drive curiosity-based clicks.",
-    "Avoid generic titles like 'Story of X'; use active, conflict-driven phrasing.",
-    "Leverage cultural/seasonal relevance (e.g., Chhath, Dhanteras) to capture search traffic.",
-    "Ensure the first 10 seconds of the script immediately address the 'miracle' or 'mystery' promised in the title."
+    "Focus on unresolved mysteries and rituals with 'क्यों' (Why) hooks, which yield the highest retention (e.g., Peepal tree, 37% retention).",
+    "Prioritize emotional devotee-centric stories (Dhruva, Sita's pindan) over generic demon-slaying battle narratives.",
+    "Target 6-8 minute video lengths; content retaining viewers past 120-180 seconds performs best in YouTube distribution.",
+    "Avoid immediate topic repetition; covering Markandeya three times caused views to decay from 261 to 42.",
+    "Eliminate vague titles like 'Divine Service' or generic declarations; use specific curiosity-driven questions under 60 characters.",
+    "Slash upload frequency from 1.5 videos/day to 2-3 polished videos per week to stop algorithm cannibalization and zero-view deadlocks."
   ]
 }
