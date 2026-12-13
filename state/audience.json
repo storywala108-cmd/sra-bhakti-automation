@@ -1,45 +1,51 @@
 {
-  "at": "2026-12-12T22:04:35.649Z",
+  "at": "2026-12-13T07:34:08.189Z",
   "channels": [
-    "har sam katha ",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV"
+    "FaKT Dharmik Katha",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films",
+    "Kahani Samrat",
+    "Mystery of the World"
   ],
   "wants": [
     {
-      "topic": "Unusual mysteries and riddles from Mahabharata and Ramayana",
-      "evidence": "FaKT MAHADEV video 'दिन में बहन रात को नारी...' (vsNormal 25.53) and 'आखिर रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?' (vsNormal 3.74) dramatically outperformed standard kathas.",
+      "topic": "Yamraj vs Supreme Deities (Shiva/Krishna) soul-taking dramatic encounters",
+      "evidence": "Kahani Samrat's Yamraj stories reached 16.26x and 6.19x vsNormal (2.4M and 290k views).",
+      "strength": 10
+    },
+    {
+      "topic": "Lesser-known Markandeya Puran secrets and Rishi stories",
+      "evidence": "Mystery of the World achieved 47.93x vsNormal (1M+ views) on Rishi Markandeya & Indra's wife, and 24.08x on Markandeya Mahabharat secrets.",
       "strength": 9
     },
     {
-      "topic": "Festival-linked seasonal Vrat Kathas featuring Lakshmi vs Daridrata / Rich vs Poor dynamics",
-      "evidence": "⑱ƥѱȓãήȃ$ video 'दीपालवी कथा। दिवाली की रात माता लक्ष्मी और दरिद्रता की परीक्षा!' (vsNormal 34.18) and Kojagiri Purnima rich Jethani vs poor Bahu (vsNormal 3.75).",
-      "strength": 9
-    },
-    {
-      "topic": "Mahadev & Parvati intervention stories for poor devotees (barren lap / hardship relief)",
-      "evidence": "⑱ƥѱȓãήȃ$ video 'आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब बहन की सूनी गोद?' (vsNormal 4.35).",
+      "topic": "Timed specific Vrat Kathas with Vidhi (Amla Navami, Tulsi Vivah, Gopashtami)",
+      "evidence": "FaKT Dharmik Katha averaged 4.5x to 5.08x vsNormal across Amla Navami, Tulsi Vivah, and Gopashtami Kathas.",
       "strength": 8
     },
     {
-      "topic": "Specific day/tithi Vrat Kathas aligned with calendar dates (Kartik Purnima, Kalashtami, Budhwar Vrat)",
-      "evidence": "har sam katha videos on Kartik Purnima (vsNormal 11.74), Kalashtami (vsNormal 11.1), and Budhwar Vrat (vsNormal 6.4).",
+      "topic": "Rare Puranic curse/boon origins (e.g., Maa Durga & Adhaiya Brahmin)",
+      "evidence": "Rasiya Films got 10.44x vsNormal (361k views) on Maa Durga and Adhaiya Brahmin story.",
+      "strength": 7
+    },
+    {
+      "topic": "Full AI Cinematic Mythological Feature Movies",
+      "evidence": "Rasiya Films scored 18.89x vsNormal on Epic Ramayana Full AI Movie (444k views).",
       "strength": 8
     }
   ],
   "gaps": [
-    "Deep contextual explanations of controversial decisions in epics (e.g., post-war dilemmas, moral riddles) narrated in an engaging story format rather than simple factual summaries",
-    "Authentic audio-visual storytelling highlighting interpersonal relations of lesser-known Puranic figures"
+    "Episodic deep dives into obscure Purans (Markandeya Puran, Shiv Puran obscure chapters) with exact textual explanations rather than generic overviews.",
+    "Dramatic karmic explanations during Yamraj soul-taking stories where supreme deities intervene."
   ],
   "saturated": [
-    "Generic weekly Vrat Kathas out of context (e.g. standard 21 Shanivar Vrat or 16 Ravivar Vrat without high-stakes storytelling)",
-    "Repetitive Pitru Paksha ritual guides and standard Navratri daily Devi recaps without novel story angles"
+    "Basic repetitive Ramayana & Mahabharata intro scenes (Sita Agni Pariksha, Devaki in Kal Kothari, Bhishma Part 1) perform poorly (0.04 - 0.11 vsNormal).",
+    "Generic fake morality tales ('Sadhu turns out to be Bajrangbali/Lakshmi in a hut') which score near 0.00 vsNormal."
   ],
   "title_patterns": [
-    "[Riddle/Hook Question] + [Epic Name] + 'आखिर क्यों...?' (e.g. आखिर रावण की मौत के बाद मंदोदरी ने विभीषण से विवाह क्यों किया?)",
-    "[Festival Name] + 'की संपूर्ण पौराणिक कथा | जरूर सुनें यह दिव्य कथा'",
-    "[Moral Contrast Hook] + 'अमीर [Relation] छोड़ गरीब [Relation] के घर...'"
+    "[Deity/Yamraj] जब [Person] के प्राण लेने पहुँचे, तो स्वयं [Mahadev/Krishna] को देखकर दंग रह गए! 😱 फिर क्या हुआ...",
+    "[Rishi Name] ने [Apsara/Goddess] के साथ ऐसा क्यों किया | [Puran Name] | संपूर्ण [Puran] कथा",
+    "[Festival Name] Vrat Katha | [Festival Name] की संपूर्ण कथा और पूजा विधि",
+    "[Epic Name] Full Movie | [Topic] की पूरी कहानी एक ही फिल्म में 🚩 | AI Moral Story"
   ]
 }
