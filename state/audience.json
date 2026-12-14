@@ -1,54 +1,48 @@
 {
-  "at": "2026-12-14T03:45:49.760Z",
+  "at": "2026-12-14T13:56:54.885Z",
   "channels": [
-    "Anant Gatha",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Shri Leela Charitam",
-    "The Divine Journey"
+    "har sam katha ",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV"
   ],
   "wants": [
     {
-      "topic": "Cinematic Short Films/Full Movies on Modern Siddha Saints & Avatars (e.g., Neem Karoli Baba)",
-      "evidence": "Anant Gatha's Neem Karoli Baba 4K short films beat normal views by 36.65x (11.5M views) and 19.58x (4.6M views).",
+      "topic": "Vrat Katha (Fasting Stories) linked to specific dates",
+      "evidence": "High vsNormal performance for Kalaashtami, Budhwar Vrat, and Diwali/Dhanteras specific kathas across multiple channels.",
       "strength": 10
     },
     {
-      "topic": "Dramatic & Emotional Leelas of Lord Shiva featuring unexpected human interactions (e.g., Boodhi Amma, Yamraj, Thieves)",
-      "evidence": "Shri Leela Charitam's Mahadev sweeping/Boodhi Amma and Yamraj videos generated 18.54x and 13.59x normal views (up to 8.9M views).",
+      "topic": "Moral/Life-Lesson oriented mythological riddles",
+      "evidence": "FaKT MAHADEV's massive success with 'Mahabharat' riddles and specific character-focused moral dilemmas (e.g., Tulsidas/Ratnavali).",
       "strength": 9
     },
     {
-      "topic": "Historical Documentary & Nostalgic Traditions (e.g., Tulsi Vivah 1925, Solah Shringar history, 40-year-old village traditions)",
-      "evidence": "The Divine Journey's Tulsi Vivah 1925 achieved 10.02x normal and Solah Shringar achieved 13.4x normal views.",
-      "strength": 9
-    },
-    {
-      "topic": "Cosmic Origin Mysteries & Purana Deep-Dives (Who created Brahma, Vishnu, Mahesh according to Devi Bhagwat Purana)",
-      "evidence": "Kalyug Rahasya's top 3 performing videos all focus on Trimurti origins and Devi Bhagwat secrets (4.24x to 4.62x normal views).",
+      "topic": "Unheard secrets/hidden mysteries of deities",
+      "evidence": "High engagement on videos exploring 'Ansuna Rahasya' (unheard secrets) of Ravana, Mandodari, and Mahadev.",
       "strength": 8
     },
     {
-      "topic": "Upcoming Calendar Vrat Kathas with Complete Puja Vidhi (especially Ekadashi Kathas)",
-      "evidence": "FaKT Pauranik Katha's Devuthani Ekadashi (5.4x) and Utpanna Ekadashi (3.77x) heavily outperformed their baseline.",
-      "strength": 7
+      "topic": "Poverty-to-Prosperity transformation narratives",
+      "evidence": "Titles focusing on 'Garib se Garib bhakt' (the poorest devotee) or 'Suni god' (barren womb) consistently outperform.",
+      "strength": 8
     }
   ],
   "gaps": [
-    "High-production cinematic 4K short films covering modern Hindu saints and avatars (most channels only use low-effort slideshows).",
-    "Deep contextual documentary-style breakdowns connecting ancient rituals to actual historical practices (e.g., 100-year-old traditional celebrations).",
-    "Lesser-known avatars from Purana texts (like Vishnu's Hayagriva avatar or specific Devi Bhagwat stories) presented with narrative suspense."
+    "Clear, concise explanations of why certain deities took specific actions that seem contradictory (e.g., why Mandodari married Vibhishana).",
+    "Practical integration of ancient katha wisdom into modern-day household problems (financial, marital).",
+    "Detailed 'Puja Vidhi' (worship procedures) paired with the katha, as viewers often search for both simultaneously."
   ],
   "saturated": [
-    "Generic short-form content on Ganesh Chaturthi, Ganesh Avatars, and Ganesh Visarjan shorts.",
-    "Repeated Chanakya Neeti & Chandragupta Maurya historical documentaries.",
-    "Standard Jagannath Puri temple mystery overviews without new research.",
-    "Late or routine updates of smaller festival kathas like Bhai Dooj and Govardhan Puja."
+    "General Ramayana summaries that lack a specific 'hook' or 'mystery' angle.",
+    "Basic Pitru Paksha explanations which have become highly repetitive across the niche.",
+    "Standard Diwali/Navratri stories without a unique narrative perspective."
   ],
   "title_patterns": [
-    "जब [Unexpected Character] + [Lord Shiva/Vishnu] + [Dramatic Event/Shocking Reaction]! 😱",
-    "[GOD/SAINT NAME] ANSH AVTAR : Full Movie || The Miracles / Story Of [Name] || 4K Short Film",
-    "तीनों देवताओं की उत्पत्ति कैसे हुई? [Question about parents/origins] || [Purana Name] का रहस्य!",
-    "[Topic/Festival Name] [Year in Past, e.g., 1925] | [Intriguing Mystery Question]? | Full Documentary"
+    "Question-based titles (e.g., 'आखिर क्यों...' - Why on earth did...)",
+    "Urgency/Benefit-driven titles (e.g., '...कृपा से चमक उठेगा भाग्य' - Luck will shine with the grace of...)",
+    "Shock/Mystery triggers (e.g., using emojis like 😱 or 🔱 with words like 'रहस्य' - Mystery or 'अनसुना' - Unheard)",
+    "Date-specific SEO (e.g., '11 बुधवार व्रत' - 11th Wednesday Fast)"
   ]
 }
