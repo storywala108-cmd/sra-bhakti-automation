@@ -1,48 +1,47 @@
 {
-  "at": "2026-12-14T13:56:54.885Z",
+  "at": "2026-12-15T10:01:37.614Z",
   "channels": [
-    "har sam katha ",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV"
+    "FaKT Dharmik Katha",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films",
+    "Kahani Samrat",
+    "Mystery of the World"
   ],
   "wants": [
     {
-      "topic": "Vrat Katha (Fasting Stories) linked to specific dates",
-      "evidence": "High vsNormal performance for Kalaashtami, Budhwar Vrat, and Diwali/Dhanteras specific kathas across multiple channels.",
+      "topic": "Lesser-Known Stories & Rahasya from Specific Puranas (e.g., Markandeya Purana, Rishi & Apsara tales)",
+      "evidence": "'Mystery of the World' achieved massive outperformance with Markandeya Purana episodes like Rishi Markandeya & Indra's wife (vsNormal 46.94) and Rishi Durvasa & Apsara Vapu (vsNormal 17.12).",
       "strength": 10
     },
     {
-      "topic": "Moral/Life-Lesson oriented mythological riddles",
-      "evidence": "FaKT MAHADEV's massive success with 'Mahabharat' riddles and specific character-focused moral dilemmas (e.g., Tulsidas/Ratnavali).",
+      "topic": "Dramatic & Intriguing Mahadev Leela Kathas with Unique Hooks",
+      "evidence": "'Kahani Samrat' hit 15.27 vsNormal with 'Yamraj and Mahadev encounter' (2.4M views) and 6.08 vsNormal with 'Amma tying Lord Shiva thinking he is a thief'.",
       "strength": 9
     },
     {
-      "topic": "Unheard secrets/hidden mysteries of deities",
-      "evidence": "High engagement on videos exploring 'Ansuna Rahasya' (unheard secrets) of Ravana, Mandodari, and Mahadev.",
+      "topic": "Timed Seasonal Vrat Kathas with Complete Puja Vidhi",
+      "evidence": "'FaKT Dharmik Katha' consistently beat channel median by 4.5x to 5x with upcoming seasonal fast kathas like Amla Navami (vsNormal 4.99), Tulsi Vivah (vsNormal 4.82), and Gopashtami (vsNormal 4.49).",
       "strength": 8
     },
     {
-      "topic": "Poverty-to-Prosperity transformation narratives",
-      "evidence": "Titles focusing on 'Garib se Garib bhakt' (the poorest devotee) or 'Suni god' (barren womb) consistently outperform.",
-      "strength": 8
+      "topic": "Full Epic Storylines & AI Visual Storytelling",
+      "evidence": "'Rasiya Films' saw 14.2 vsNormal on 'Ramayana Full Movie | Epic Ramayana Full Movie in one video'.",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Clear, concise explanations of why certain deities took specific actions that seem contradictory (e.g., why Mandodari married Vibhishana).",
-    "Practical integration of ancient katha wisdom into modern-day household problems (financial, marital).",
-    "Detailed 'Puja Vidhi' (worship procedures) paired with the katha, as viewers often search for both simultaneously."
+    "Deep, chapter-by-chapter mythological deep-dives into lesser-covered Puranas (Markandeya, Linga, Agni Puran) narrated with high mystery and drama rather than generic recitations.",
+    "Unusual, high-emotion comedic or surprising interactions between human devotees and deities (e.g., mistaking a deity for an ordinary human/thief)."
   ],
   "saturated": [
-    "General Ramayana summaries that lack a specific 'hook' or 'mystery' angle.",
-    "Basic Pitru Paksha explanations which have become highly repetitive across the niche.",
-    "Standard Diwali/Navratri stories without a unique narrative perspective."
+    "Standard, overdone Ramayana/Mahabharata snippets without a mystery hook (e.g., Sita Agni Pariksha, Devki giving birth to Krishna in prison).",
+    "Generic daily live stream titles without specific topic hooks or unique katha highlights.",
+    "Formulaic modern daily moral stories unlinked to divine Puranic mythology."
   ],
   "title_patterns": [
-    "Question-based titles (e.g., 'आखिर क्यों...' - Why on earth did...)",
-    "Urgency/Benefit-driven titles (e.g., '...कृपा से चमक उठेगा भाग्य' - Luck will shine with the grace of...)",
-    "Shock/Mystery triggers (e.g., using emojis like 😱 or 🔱 with words like 'रहस्य' - Mystery or 'अनसुना' - Unheard)",
-    "Date-specific SEO (e.g., '11 बुधवार व्रत' - 11th Wednesday Fast)"
+    "[Rishi/Character] ने [Deity/Character] के साथ ऐसा क्यों किया? | [Purana Name] | [Topic]",
+    "[Deity] जब [Situation] पहुंचे, तो स्वयं [Other Deity] को देख दंग रह गए! 😱 | [Katha Name]",
+    "[Festival Name] Vrat Katha | [Festival] की संपूर्ण कथा और पूजा विधि | [Year]",
+    "[Epic/Purana] के महारहस्य | [Part Number] | सम्पूर्ण [Purana] कथा"
   ]
 }
