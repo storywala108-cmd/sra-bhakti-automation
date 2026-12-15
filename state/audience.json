@@ -1,47 +1,48 @@
 {
-  "at": "2026-12-15T10:01:37.614Z",
+  "at": "2026-12-15T13:53:53.178Z",
   "channels": [
-    "FaKT Dharmik Katha",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films",
-    "Kahani Samrat",
-    "Mystery of the World"
+    "Anant Gatha",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Shri Leela Charitam",
+    "The Divine Journey"
   ],
   "wants": [
     {
-      "topic": "Lesser-Known Stories & Rahasya from Specific Puranas (e.g., Markandeya Purana, Rishi & Apsara tales)",
-      "evidence": "'Mystery of the World' achieved massive outperformance with Markandeya Purana episodes like Rishi Markandeya & Indra's wife (vsNormal 46.94) and Rishi Durvasa & Apsara Vapu (vsNormal 17.12).",
+      "topic": "Miracles of modern Hindu saints and avatars (specifically Neem Karoli Baba)",
+      "evidence": "Anant Gatha's videos on Neem Karoli Baba achieved massive vsNormal scores (36.25x and 19.4x) with millions of views.",
       "strength": 10
     },
     {
-      "topic": "Dramatic & Intriguing Mahadev Leela Kathas with Unique Hooks",
-      "evidence": "'Kahani Samrat' hit 15.27 vsNormal with 'Yamraj and Mahadev encounter' (2.4M views) and 6.08 vsNormal with 'Amma tying Lord Shiva thinking he is a thief'.",
+      "topic": "Emotional and dramatic Mahadev Leela stories featuring ordinary humans or twist endings",
+      "evidence": "Shri Leela Charitam scored high vsNormal (18.39x and 13.77x) with videos depicting Lord Shiva interacting with an old woman (Budhi Amma) and Yamraj.",
       "strength": 9
     },
     {
-      "topic": "Timed Seasonal Vrat Kathas with Complete Puja Vidhi",
-      "evidence": "'FaKT Dharmik Katha' consistently beat channel median by 4.5x to 5x with upcoming seasonal fast kathas like Amla Navami (vsNormal 4.99), Tulsi Vivah (vsNormal 4.82), and Gopashtami (vsNormal 4.49).",
+      "topic": "Cosmological origins and Purana secrets (e.g., origin of Tridev - Brahma, Vishnu, Mahesh according to Devi Bhagwat Purana)",
+      "evidence": "Kalyug Rahasya's top performing videos all center around the origins of Tridev and Vishnu's Hayagriva avatar (4.1x - 4.59x vsNormal).",
       "strength": 8
     },
     {
-      "topic": "Full Epic Storylines & AI Visual Storytelling",
-      "evidence": "'Rasiya Films' saw 14.2 vsNormal on 'Ramayana Full Movie | Epic Ramayana Full Movie in one video'.",
-      "strength": 7
+      "topic": "Nostalgic documentary-style deep dives into traditional Hindu customs and historical rituals",
+      "evidence": "The Divine Journey gained 115.21x vsNormal on village wedding traditions documentary and 14.59x on Solah Shringar history.",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Deep, chapter-by-chapter mythological deep-dives into lesser-covered Puranas (Markandeya, Linga, Agni Puran) narrated with high mystery and drama rather than generic recitations.",
-    "Unusual, high-emotion comedic or surprising interactions between human devotees and deities (e.g., mistaking a deity for an ordinary human/thief)."
+    "High-budget 4K cinematic storytelling/short films for post-vedic saints and avatar stories.",
+    "Detailed Purana-backed explanations of complex cosmic queries (like Tridev origin) made simple and visually engaging.",
+    "Cultural evolution of traditional Hindu marriage rituals and fasts presented as historical documentaries."
   ],
   "saturated": [
-    "Standard, overdone Ramayana/Mahabharata snippets without a mystery hook (e.g., Sita Agni Pariksha, Devki giving birth to Krishna in prison).",
-    "Generic daily live stream titles without specific topic hooks or unique katha highlights.",
-    "Formulaic modern daily moral stories unlinked to divine Puranic mythology."
+    "Generic festival vrat kathas without unique cinematic presentation (Govardhan Puja, Bhai Dooj).",
+    "Overdone mystery topics without an emotional hook (e.g., standard Nagmani secrets, generic Puri Jagannath mysteries).",
+    "Basic short-form recap videos of standard Ganesha birth stories."
   ],
   "title_patterns": [
-    "[Rishi/Character] ने [Deity/Character] के साथ ऐसा क्यों किया? | [Purana Name] | [Topic]",
-    "[Deity] जब [Situation] पहुंचे, तो स्वयं [Other Deity] को देख दंग रह गए! 😱 | [Katha Name]",
-    "[Festival Name] Vrat Katha | [Festival] की संपूर्ण कथा और पूजा विधि | [Year]",
-    "[Epic/Purana] के महारहस्य | [Part Number] | सम्पूर्ण [Purana] कथा"
+    "Shock & Intrigue Hook: 'जब [Character] [Unusual Action], तो [Deity/Result]...😱 फिर जो हुआ...'",
+    "Cosmic Origin Question: '🔱 [Deities] की उत्पत्ति कैसे हुई? [Deity/Purana] का अद्भुत रहस्य!'",
+    "Cinematic Saint Avtar Title: '[NAME] ANSH AVTAR : || Full Story || 4k Short Film ||'",
+    "Historical Nostalgia Hook: '[Tradition/Festival] [Year/Decade] | [Intriguing Cultural Question]?'"
   ]
 }
