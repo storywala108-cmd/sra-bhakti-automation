@@ -1,48 +1,47 @@
 {
-  "at": "2026-12-15T13:53:53.178Z",
+  "at": "2026-12-15T19:30:15.084Z",
   "channels": [
-    "Anant Gatha",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Shri Leela Charitam",
-    "The Divine Journey"
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha"
   ],
   "wants": [
     {
-      "topic": "Miracles of modern Hindu saints and avatars (specifically Neem Karoli Baba)",
-      "evidence": "Anant Gatha's videos on Neem Karoli Baba achieved massive vsNormal scores (36.25x and 19.4x) with millions of views.",
+      "topic": "Divine Disguise & Miracle for Poor Devotees (Lakshmi / Shiva / Hanuman)",
+      "evidence": "Divya Bhakti Katha's Hanuman laborer story (19.8x normal, 1.6M views); 18 Puranas' Lakshmi leaving rich sister-in-law for poor daughter-in-law (34.6x normal, 8.6M views).",
       "strength": 10
     },
     {
-      "topic": "Emotional and dramatic Mahadev Leela stories featuring ordinary humans or twist endings",
-      "evidence": "Shri Leela Charitam scored high vsNormal (18.39x and 13.77x) with videos depicting Lord Shiva interacting with an old woman (Budhi Amma) and Yamraj.",
+      "topic": "Shiva vs Yamraj / Direct Intervention in Death & Womb Protection",
+      "evidence": "Divya Bhakti Katha's Mahadev stopping Yamraj (10.17x normal); 18 Puranas' Shiva-Parvati saving a poor sister's barren womb (5.68x normal).",
       "strength": 9
     },
     {
-      "topic": "Cosmological origins and Purana secrets (e.g., origin of Tridev - Brahma, Vishnu, Mahesh according to Devi Bhagwat Purana)",
-      "evidence": "Kalyug Rahasya's top performing videos all center around the origins of Tridev and Vishnu's Hayagriva avatar (4.1x - 4.59x vsNormal).",
+      "topic": "Numbered Day Vrat Kathas linked to Poverty Removal (11 Budhwar, 21 Shukravar)",
+      "evidence": "har sam katha's 11 Budhwar Vrat (6.78x normal) and 21 Shukravar Vrat (3.32x normal); Kalashtami Katha (15.76x normal).",
       "strength": 8
     },
     {
-      "topic": "Nostalgic documentary-style deep dives into traditional Hindu customs and historical rituals",
-      "evidence": "The Divine Journey gained 115.21x vsNormal on village wedding traditions documentary and 14.59x on Solah Shringar history.",
+      "topic": "Festivial Secret Legends (Lakshmi vs Daridrata on Diwali night, Kojagari Sharad Purnima)",
+      "evidence": "18 Puranas' Diwali Lakshmi vs Daridrata test (34.6x normal); Gyan Adhyatmik's Dhanteras and Sharad Purnima Vrat Kathas (5.5x to 6.3x normal).",
       "strength": 8
     }
   ],
   "gaps": [
-    "High-budget 4K cinematic storytelling/short films for post-vedic saints and avatar stories.",
-    "Detailed Purana-backed explanations of complex cosmic queries (like Tridev origin) made simple and visually engaging.",
-    "Cultural evolution of traditional Hindu marriage rituals and fasts presented as historical documentaries."
+    "Deeply emotional narrative stories of Yamraj vs Mahadev and Nandi-Shiva bond (viewers prefer dramatic story arcs over dry ritualistic recitations).",
+    "Kathas resolving specific relatable family dynamics (Jethani vs Bahu, childlessness, poverty) through authentic Purana anecdotes rather than generic moral fables."
   ],
   "saturated": [
-    "Generic festival vrat kathas without unique cinematic presentation (Govardhan Puja, Bhai Dooj).",
-    "Overdone mystery topics without an emotional hook (e.g., standard Nagmani secrets, generic Puri Jagannath mysteries).",
-    "Basic short-form recap videos of standard Ganesha birth stories."
+    "Generic day-by-day Navratri routine videos (e.g., Siddhidatri Day 9 Kathas without an emotional story hook).",
+    "Casual comedy or AI-generated cartoon takes on Deities (e.g., 'Ganesh Ji Ki Rasoi' or AI fruit-hammer shorts).",
+    "Standard non-seasonal Garuda Puran/Pitru Paksha death explainers lacking emotional framing."
   ],
   "title_patterns": [
-    "Shock & Intrigue Hook: 'जब [Character] [Unusual Action], तो [Deity/Result]...😱 फिर जो हुआ...'",
-    "Cosmic Origin Question: '🔱 [Deities] की उत्पत्ति कैसे हुई? [Deity/Purana] का अद्भुत रहस्य!'",
-    "Cinematic Saint Avtar Title: '[NAME] ANSH AVTAR : || Full Story || 4k Short Film ||'",
-    "Historical Nostalgia Hook: '[Tradition/Festival] [Year/Decade] | [Intriguing Cultural Question]?'"
+    " आखिर क्यों [Deity] ने [Shocking/Emotional Action]? 😱 | [Vrat/Occasion Name]",
+    "[Deity] बनकर आए [Disguise/Role]! 🙏 [Miracle Performed] | [Deity] Ki Kahani",
+    "[Number] [Day Name] व्रत कथा | [Emotional/Wealth Benefit Promise]",
+    "आधी रात को [Threat/Yamraj] पहुँचा... फिर [Deity] ने जो किया..."
   ]
 }
