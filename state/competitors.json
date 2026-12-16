@@ -58,11 +58,11 @@
     },
     "UCMWGZOfc8d1X8WA8AZMiktQ": {
       "title": "Prem Bhagti Gyan",
-      "hits": 2,
-      "outlierSum": 14.02,
+      "hits": 3,
+      "outlierSum": 14.17,
       "scannedAt": "2026-11-04T13:08:37.917Z",
-      "subs": 787000,
-      "lastSeen": "2026-11-07T12:54:16.893Z"
+      "subs": 790000,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCLDOxCljQCJvTUiAW-AsgGA": {
       "title": "Chetna Bhakti Music",
@@ -164,17 +164,17 @@
       "title": "Shri Leela Charitam",
       "hits": 18,
       "outlierSum": 612.1899999999999,
-      "scannedAt": "2026-12-15T13:53:33.625Z",
+      "scannedAt": "2026-12-16T21:00:40.670Z",
       "subs": 62700,
       "lastSeen": "2026-12-14T13:56:38.102Z"
     },
     "UCgqFezVUukpK1JFwjc7k9_A": {
       "title": "Bhakti Magic ",
-      "hits": 12,
-      "outlierSum": 84.99,
+      "hits": 13,
+      "outlierSum": 85.53999999999999,
       "scannedAt": "2026-11-12T01:14:38.654Z",
-      "subs": 56800,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 57800,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCGkik9DyOOigccK3Z-MUy3g": {
       "title": "प्रदीप मिश्रा live",
@@ -556,7 +556,7 @@
       "title": "Mystery of the World",
       "hits": 29,
       "outlierSum": 855.86,
-      "scannedAt": "2026-12-15T10:00:40.652Z",
+      "scannedAt": "2026-12-16T21:00:39.366Z",
       "subs": 19900,
       "lastSeen": "2026-12-15T19:29:35.871Z"
     },
@@ -724,7 +724,7 @@
       "title": "Anant Gatha",
       "hits": 7,
       "outlierSum": 259.35,
-      "scannedAt": "2026-12-15T13:53:31.020Z",
+      "scannedAt": "2026-12-16T21:00:39.751Z",
       "subs": 67000,
       "lastSeen": "2026-12-03T19:31:49.072Z"
     },
@@ -732,7 +732,7 @@
       "title": "Kalyug Rahasya",
       "hits": 15,
       "outlierSum": 351.3799999999999,
-      "scannedAt": "2026-12-15T13:53:32.951Z",
+      "scannedAt": "2026-12-16T21:00:40.045Z",
       "subs": 14000,
       "lastSeen": "2026-12-16T05:54:14.142Z"
     },
@@ -1338,11 +1338,11 @@
     },
     "UCMA-Jv3rkXgtUKknJ35JMcQ": {
       "title": "Divya Katha",
-      "hits": 45,
-      "outlierSum": 100.16000000000001,
+      "hits": 46,
+      "outlierSum": 102.78000000000002,
       "scannedAt": null,
-      "subs": 516000,
-      "lastSeen": "2026-12-16T05:54:14.142Z"
+      "subs": 517000,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCTFBUQHeHnOWrqGXrIPHe8Q": {
       "title": "SANATANI GYAN GK",
@@ -1538,11 +1538,11 @@
     },
     "UCqVOZjPumYBui4hn6xTmGrQ": {
       "title": "Vedo ki vani",
-      "hits": 19,
-      "outlierSum": 74.55000000000001,
+      "hits": 20,
+      "outlierSum": 78.53000000000002,
       "scannedAt": null,
-      "subs": 31400,
-      "lastSeen": "2026-12-16T05:54:14.142Z"
+      "subs": 31500,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UC-UR1wvy34ZlGGbR01lcrww": {
       "title": "MythBite",
@@ -1572,7 +1572,7 @@
       "title": "FaKT Pauranik Katha",
       "hits": 12,
       "outlierSum": 496.58000000000004,
-      "scannedAt": "2026-12-15T13:53:33.236Z",
+      "scannedAt": "2026-12-16T21:00:40.356Z",
       "subs": 20600,
       "lastSeen": "2026-12-14T03:45:30.833Z"
     },
@@ -1770,11 +1770,11 @@
     },
     "UCkBdwcn_45K5993zMDT-aMQ": {
       "title": "har sam katha ",
-      "hits": 29,
-      "outlierSum": 412.9600000000003,
+      "hits": 30,
+      "outlierSum": 427.87000000000035,
       "scannedAt": "2026-12-15T19:29:36.608Z",
-      "subs": 16700,
-      "lastSeen": "2026-12-16T05:54:14.142Z"
+      "subs": 16600,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCcsJZPuXMR7iorgA6D0ZXaQ": {
       "title": "Kahani Samrat",
@@ -1922,11 +1922,11 @@
     },
     "UCckrfrXUg99uHq1-cYwMPjw": {
       "title": "Bhagtidhrm ",
-      "hits": 30,
-      "outlierSum": 1500,
+      "hits": 31,
+      "outlierSum": 1550,
       "scannedAt": null,
       "subs": 3670,
-      "lastSeen": "2026-12-16T05:54:14.142Z"
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCClVJFJXwNnib681Nk6e8OQ": {
       "title": "ShreyaStudy classHindi",
@@ -1938,11 +1938,11 @@
     },
     "UCCgQq470WalsKXJp0e9O8zw": {
       "title": "Prakrati Ke Fact",
-      "hits": 21,
-      "outlierSum": 20.29,
+      "hits": 22,
+      "outlierSum": 21.369999999999997,
       "scannedAt": null,
       "subs": 1060000,
-      "lastSeen": "2026-12-16T05:54:14.142Z"
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UC2SsiF7Cvu0j7jskR1kA6Sw": {
       "title": "Suno anant",
@@ -1954,11 +1954,11 @@
     },
     "UCzyohlp6ASxtBW74fwFU_Ng": {
       "title": "Scary Dastan",
-      "hits": 1,
-      "outlierSum": 50,
+      "hits": 2,
+      "outlierSum": 100,
       "scannedAt": null,
-      "subs": 3760,
-      "lastSeen": "2026-11-30T08:04:36.187Z"
+      "subs": 5580,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCxTA2KA_waeULUSJHRXB07w": {
       "title": "Dev Kathan Official",
@@ -1970,11 +1970,11 @@
     },
     "UCrks6ZUG6Z46tUZhU8d5aGg": {
       "title": "Haz Tales",
-      "hits": 4,
-      "outlierSum": 2.07,
+      "hits": 5,
+      "outlierSum": 2.6799999999999997,
       "scannedAt": null,
-      "subs": 250000,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 251000,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCeqSbohDTeszGwCdT1nlzOQ": {
       "title": "ziwan toons",
@@ -1994,11 +1994,11 @@
     },
     "UCNwPWlwda-Rlsu-zRhnQAeQ": {
       "title": "Vedic charcha",
-      "hits": 14,
-      "outlierSum": 106.08999999999999,
+      "hits": 15,
+      "outlierSum": 115.74,
       "scannedAt": null,
       "subs": 43300,
-      "lastSeen": "2026-12-16T05:54:14.142Z"
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCg2wa6q5eSqDrGsJ08Olekw": {
       "title": "NEELA DARBAR ",
@@ -2178,11 +2178,11 @@
     },
     "UC5FdLja_DKMd6W4ofFCjkSA": {
       "title": "Chhayavatar | Hindu Mythology in Hindi",
-      "hits": 4,
-      "outlierSum": 196.24,
+      "hits": 5,
+      "outlierSum": 246.24,
       "scannedAt": null,
-      "subs": 1390,
-      "lastSeen": "2026-12-14T03:45:30.833Z"
+      "subs": 1540,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UC_1WnBkGFMMysCGlRmznj9A": {
       "title": "Epic Tale Hub 66",
@@ -2418,11 +2418,11 @@
     },
     "UCWDbaI7a7oBG5kRS9XrKV8Q": {
       "title": "Rahasyamai sansar ",
-      "hits": 2,
-      "outlierSum": 100,
+      "hits": 3,
+      "outlierSum": 150,
       "scannedAt": null,
-      "subs": 515,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 570,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCDz2prVJ2k7wEV-65Ho_kEg": {
       "title": "greenem status",
@@ -2450,19 +2450,19 @@
     },
     "UCXhrB9bQ7CueqsI5sdQoEYQ": {
       "title": "Hanuman Ki Gatha",
-      "hits": 2,
-      "outlierSum": 17.15,
+      "hits": 3,
+      "outlierSum": 27.31,
       "scannedAt": null,
-      "subs": 7240,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 7280,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCIze4-6dE3XWi4-jOD_Biug": {
       "title": "Raaz Bhari Raat",
-      "hits": 2,
-      "outlierSum": 3.91,
+      "hits": 3,
+      "outlierSum": 5.9,
       "scannedAt": null,
-      "subs": 12400,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 12500,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCcsaLzokdXVZBdKEC2iexYA": {
       "title": "Vrisha Toons",
@@ -2474,27 +2474,27 @@
     },
     "UC8me77XFgahmzVFYjS3D8rg": {
       "title": "श्री भानोबा देव कथा",
-      "hits": 4,
-      "outlierSum": 2.12,
+      "hits": 6,
+      "outlierSum": 5.76,
       "scannedAt": null,
-      "subs": 2660,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 2670,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCNqiCbpeOkHVK45bFTL_31w": {
       "title": "Bhakti Sagar",
-      "hits": 2,
-      "outlierSum": 2,
+      "hits": 3,
+      "outlierSum": 3,
       "scannedAt": null,
       "subs": 688000,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCBckLZms0DtWlcgkVQOenTA": {
       "title": "SANDIP KESHARI AI",
-      "hits": 2,
-      "outlierSum": 1.06,
+      "hits": 3,
+      "outlierSum": 1.61,
       "scannedAt": null,
-      "subs": 74,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 75,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCaTXLdZbe5X0i15z7ND0Vtg": {
       "title": "Rk katha Bhandar ",
@@ -2506,11 +2506,11 @@
     },
     "UCxnGk3u078fd3FB1nMinqWg": {
       "title": "TRUE TALK",
-      "hits": 12,
-      "outlierSum": 218.82,
+      "hits": 13,
+      "outlierSum": 239.38,
       "scannedAt": null,
-      "subs": 7620,
-      "lastSeen": "2026-12-16T05:54:14.142Z"
+      "subs": 7630,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCf7rkAPuwSkTViMvOgWJ3iA": {
       "title": "Vastu By PDOL",
@@ -2594,11 +2594,11 @@
     },
     "UC6ANgwMFm4WIq03aqCG1MQw": {
       "title": "Katha Jeevan Studio",
-      "hits": 7,
-      "outlierSum": 35.57,
+      "hits": 8,
+      "outlierSum": 40.6,
       "scannedAt": null,
-      "subs": 19700,
-      "lastSeen": "2026-12-16T05:54:14.142Z"
+      "subs": 19800,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UC99DlBJSwIIXVoZoIhcEc_w": {
       "title": "The Lifestyle Tales!",
@@ -2626,11 +2626,11 @@
     },
     "UCvl7uccwooMX2Py7OueekXg": {
       "title": "भक्ति अमृत धारा ",
-      "hits": 7,
-      "outlierSum": 119.52000000000001,
+      "hits": 8,
+      "outlierSum": 136.71,
       "scannedAt": null,
       "subs": 102,
-      "lastSeen": "2026-12-16T05:54:14.142Z"
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCxrs1qrnXxw5Y9EIz8sfrGw": {
       "title": "Drama World HD",
@@ -2642,43 +2642,43 @@
     },
     "UCO26oNt041ZwJRhSM65oMWA": {
       "title": "कालगाथा",
-      "hits": 1,
-      "outlierSum": 50,
+      "hits": 2,
+      "outlierSum": 100,
       "scannedAt": null,
-      "subs": 676,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 688,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCX6F5m6KK8FBV_Lbab5Cb-g": {
       "title": "Grami Toons",
-      "hits": 1,
-      "outlierSum": 40.65,
+      "hits": 2,
+      "outlierSum": 90.65,
       "scannedAt": null,
-      "subs": 298,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 378,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCMELp1bYFp_JNUvKgvPyYoA": {
       "title": "PURANIC GATHA",
-      "hits": 1,
-      "outlierSum": 50,
+      "hits": 2,
+      "outlierSum": 100,
       "scannedAt": null,
-      "subs": 88,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 124,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCy5dEqY4m2tEBnZLh1U48kA": {
       "title": "SAKSHI SAGAR VLOGS ",
-      "hits": 1,
-      "outlierSum": 6.59,
+      "hits": 2,
+      "outlierSum": 15.62,
       "scannedAt": null,
-      "subs": 208,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "subs": 338,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCgTewd6X-FBkJftWZ6wRTlw": {
       "title": "Yuvraj Chaudhari ",
-      "hits": 1,
-      "outlierSum": 3.48,
+      "hits": 2,
+      "outlierSum": 7.4,
       "scannedAt": null,
       "subs": 2130,
-      "lastSeen": "2026-12-13T07:32:32.444Z"
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCb7Oyb-4XCPGUpFb2xAGJOw": {
       "title": "Dabangg TV",
@@ -2722,11 +2722,11 @@
     },
     "UCLihOHJQ4CMp35yR7sj4oxw": {
       "title": "Amazing Katha",
-      "hits": 3,
-      "outlierSum": 150,
+      "hits": 4,
+      "outlierSum": 195.9,
       "scannedAt": null,
-      "subs": 1030,
-      "lastSeen": "2026-12-16T05:54:14.142Z"
+      "subs": 1220,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     },
     "UCZmkKYFGTtMnFk8U8cCu0Sw": {
       "title": "Hindi Islamic Channel",
@@ -2847,6 +2847,46 @@
       "scannedAt": null,
       "subs": 368000,
       "lastSeen": "2026-12-16T05:54:14.142Z"
+    },
+    "UCdWjUGmj2LNhrSw572uznIQ": {
+      "title": "KathaNitiOfficial",
+      "hits": 1,
+      "outlierSum": 50,
+      "scannedAt": null,
+      "subs": 547,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
+    },
+    "UCROaRk_Ins5XzQDY_IQkxBQ": {
+      "title": "Toon Kahani",
+      "hits": 1,
+      "outlierSum": 50,
+      "scannedAt": null,
+      "subs": 235,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
+    },
+    "UCor019WTVhcZltxMZN9wStQ": {
+      "title": "Horror Katha",
+      "hits": 1,
+      "outlierSum": 17.9,
+      "scannedAt": null,
+      "subs": 3390,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
+    },
+    "UCDt7-ZvbJOeIisoZTvtBzYg": {
+      "title": "RANGA WORLD",
+      "hits": 1,
+      "outlierSum": 1.95,
+      "scannedAt": null,
+      "subs": 17400,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
+    },
+    "UCt7SKlmfCjS-5rQCvBLzzbA": {
+      "title": "RK Guru Creation ",
+      "hits": 1,
+      "outlierSum": 0.17,
+      "scannedAt": null,
+      "subs": 694000,
+      "lastSeen": "2026-12-16T21:00:38.961Z"
     }
   }
 }

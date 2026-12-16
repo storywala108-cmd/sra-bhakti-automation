@@ -1,53 +1,54 @@
 {
-  "at": "2026-12-16T05:54:36.848Z",
+  "at": "2026-12-16T21:01:10.694Z",
   "channels": [
-    "FaKT MAHADEV",
-    "FaKT Dharmik Katha",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films",
-    "Kahani Samrat"
+    "Mystery of the World",
+    "Anant Gatha",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Shri Leela Charitam"
   ],
   "wants": [
     {
-      "topic": "पौराणिक पहेलियां और रहस्यमयी नारी चरित्र (Riddles & Enigmatic Characters of Mahabharata/Ramayana)",
-      "evidence": "FaKT MAHADEV's 'दिन में बहन रात को नारी... वह कौन सी स्त्री है' achieved 26.2x normal views with 4.1M+ views.",
+      "topic": "Lesser-known Markandeya Puran stories and Rishi secrets",
+      "evidence": "Mystery of the World's Markandeya Puran videos (Rishi Markandeya & Indra's wife, Rishi Durvasa & Apsara Vapu) hit up to 47.58x vs normal views.",
       "strength": 10
     },
     {
-      "topic": "महादेव बनाम यमराज / मृत्यु पर प्रभु का सीधा हस्तक्षेप (Mahadev intervening against Yamraj)",
-      "evidence": "Kahani Samrat's 'यमराज जब वृद्ध के प्राण लेने पहुँचे, तो स्वयं महादेव को देख दंग रह गए' hit 14.87x normal views (2.4M+ views).",
+      "topic": "Neem Karoli Baba miracles and modern Hanuman Avtar kathas",
+      "evidence": "Anant Gatha's Neem Karoli Baba short films achieved over 11.5M views (35.82x vs normal).",
+      "strength": 10
+    },
+    {
+      "topic": "Origins of the Trinity (Brahma, Vishnu, Mahesh) and Devi Bhagavat secrets",
+      "evidence": "Kalyug Rahasya's videos on the parents of the Trinity and Mahavirat Swaroop performed 4.3x to 6.0x vs normal views.",
+      "strength": 8
+    },
+    {
+      "topic": "Emotional/surreal Shiv-Bhakti folk tales featuring humble devotees",
+      "evidence": "Shri Leela Charitam's videos about Mahadev disguised with a broom or getting robbed hit 14.28x to 18.49x vs normal views.",
       "strength": 9
     },
     {
-      "topic": "युद्ध उपरांत अनसुने रहस्य और विवादास्पद निर्णय (Post-war aftermath and untold secrets)",
-      "evidence": "FaKT MAHADEV's 'मंदोदरी ने विभीषण से विवाह क्यों किया?' did 3.94x normal views.",
-      "strength": 8
-    },
-    {
-      "topic": "भक्त की निश्छल भक्ति और प्रभु की अनोखी लीला (Innocent devotee outsmarting or binding God playfully)",
-      "evidence": "Kahani Samrat's 'अम्मा ने भगवान शिव को ही चोर समझकर रस्सी से बाँध दिया' reached 6.1x normal views (1.6M+ views).",
-      "strength": 8
-    },
-    {
-      "topic": "महाकाव्य की संपूर्ण गाथा एक ही वीडियो में (Complete epic narratives in single movie format)",
-      "evidence": "Rasiya Films' Ramayana Full Movie hit 14.67x normal, while multi-part episodic Mahabharata crashed at 0.08x normal.",
-      "strength": 7
+      "topic": "High-intent seasonal Ekadashi Vrat Kathas with full ritual guides",
+      "evidence": "FaKT Pauranik Katha gained 36.66x and 22.73x normal views on Devuthani and Utpanna Ekadashi kathas.",
+      "strength": 9
     }
   ],
   "gaps": [
-    "रामायण और महाभारत के उपेक्षित पात्रों (मंदोदरी, उर्मिला, सुलोचना, कृपाचार्य) के जीवन के अनकहे पक्ष और प्रामाणिक संदर्भ",
-    "पौराणिक पहेलियों और गूढ़ श्लोकों की गहन दार्शनिक व्याख्या जिसे केवल सनसनीखेज न बनाकर ज्ञानवर्धक बनाया जाए",
-    "पूरी कथा को खंडित (Part 1, Part 2) करने के बजाय एक ही लंबी, निर्बाध और सिनेमाई ऑडियो-विजुअल प्रस्तुति में प्रस्तुत करना"
+    "Deep-dive episodic Markandeya Puran chapter breakdowns beyond high-level summaries",
+    "Cinematic storytelling connecting modern saints (Neem Karoli Baba, Deoraha Baba) with Pauranik avatars",
+    "Cosmic origin mysteries of Trideva based specifically on Devi Bhagavat Puran and Shiva Puran texts"
   ],
   "saturated": [
-    "गरीब भक्त की झोपड़ी में साधु रूप में भगवान का आना और चमत्कार करना (Generic poor bhakt miracle stories)",
-    "सामान्य व्रत कथाएं जिनका कोई सामयिक पर्व संदर्भ न हो (जैसे सामान्य धनतेरस या पितृपक्ष पिंड दान कथा)",
-    "बिना किसी स्पष्ट विषय वस्तु के दोहराव वाले सामान्य शिव महापुराण लाइव क्लिप्स"
+    "Standard Sita Agni Pariksha and Earth immersion (Dharti Me Vilin) stories",
+    "Generic Krishna Janam in Karkotari without unique mystery angles",
+    "Chanakya and Chandragupta political historical documentaries on purely devotional channels",
+    "Basic Ganesh Janam and Ganesh Chaturthi shorts lacking unique secrets"
   ],
   "title_patterns": [
-    "[ग्रंथ]। [रोचक पहेली / अंतर्विरोध]। वह कौन सा पात्र/स्त्री है?",
-    "[यमराज/काल] जब [भक्त] के प्राण लेने पहुँचे, तो स्वयं [इष्ट देव] को देख दंग रह गए! 😱 फिर क्या हुआ...",
-    "आखिर [बड़ी घटना] के बाद [पात्र] ने [असामान्य निर्णय] क्यों लिया? अनसुना रहस्य",
-    "[पात्र A] ने [पात्र B] से ऐसा क्या कहा कि तुरंत [कठोर संकल्प] ले लिया? 😱"
+    "[Rishi/Deity] ने [Character] के साथ ऐसा क्यों किया | संपूर्ण [Puran Name] कथा",
+    "[DEITY] ANSH AVTAR : The Story Of [Modern Sant] || Full Story / Miracles",
+    "तीनों देवताओं की उत्पत्ति कैसे हुई? [Brahma/Vishnu/Mahesh] के असली माता-पिता कौन हैं?",
+    "जब [Unexpected Event / Devotee Action], तो स्वयं [Deity] [Dramatic Outcome]!😱 फिर जो हुआ..."
   ]
 }
