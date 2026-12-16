@@ -1,47 +1,53 @@
 {
-  "at": "2026-12-15T19:30:15.084Z",
+  "at": "2026-12-16T05:54:36.848Z",
   "channels": [
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha"
+    "FaKT MAHADEV",
+    "FaKT Dharmik Katha",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films",
+    "Kahani Samrat"
   ],
   "wants": [
     {
-      "topic": "Divine Disguise & Miracle for Poor Devotees (Lakshmi / Shiva / Hanuman)",
-      "evidence": "Divya Bhakti Katha's Hanuman laborer story (19.8x normal, 1.6M views); 18 Puranas' Lakshmi leaving rich sister-in-law for poor daughter-in-law (34.6x normal, 8.6M views).",
+      "topic": "पौराणिक पहेलियां और रहस्यमयी नारी चरित्र (Riddles & Enigmatic Characters of Mahabharata/Ramayana)",
+      "evidence": "FaKT MAHADEV's 'दिन में बहन रात को नारी... वह कौन सी स्त्री है' achieved 26.2x normal views with 4.1M+ views.",
       "strength": 10
     },
     {
-      "topic": "Shiva vs Yamraj / Direct Intervention in Death & Womb Protection",
-      "evidence": "Divya Bhakti Katha's Mahadev stopping Yamraj (10.17x normal); 18 Puranas' Shiva-Parvati saving a poor sister's barren womb (5.68x normal).",
+      "topic": "महादेव बनाम यमराज / मृत्यु पर प्रभु का सीधा हस्तक्षेप (Mahadev intervening against Yamraj)",
+      "evidence": "Kahani Samrat's 'यमराज जब वृद्ध के प्राण लेने पहुँचे, तो स्वयं महादेव को देख दंग रह गए' hit 14.87x normal views (2.4M+ views).",
       "strength": 9
     },
     {
-      "topic": "Numbered Day Vrat Kathas linked to Poverty Removal (11 Budhwar, 21 Shukravar)",
-      "evidence": "har sam katha's 11 Budhwar Vrat (6.78x normal) and 21 Shukravar Vrat (3.32x normal); Kalashtami Katha (15.76x normal).",
+      "topic": "युद्ध उपरांत अनसुने रहस्य और विवादास्पद निर्णय (Post-war aftermath and untold secrets)",
+      "evidence": "FaKT MAHADEV's 'मंदोदरी ने विभीषण से विवाह क्यों किया?' did 3.94x normal views.",
       "strength": 8
     },
     {
-      "topic": "Festivial Secret Legends (Lakshmi vs Daridrata on Diwali night, Kojagari Sharad Purnima)",
-      "evidence": "18 Puranas' Diwali Lakshmi vs Daridrata test (34.6x normal); Gyan Adhyatmik's Dhanteras and Sharad Purnima Vrat Kathas (5.5x to 6.3x normal).",
+      "topic": "भक्त की निश्छल भक्ति और प्रभु की अनोखी लीला (Innocent devotee outsmarting or binding God playfully)",
+      "evidence": "Kahani Samrat's 'अम्मा ने भगवान शिव को ही चोर समझकर रस्सी से बाँध दिया' reached 6.1x normal views (1.6M+ views).",
       "strength": 8
+    },
+    {
+      "topic": "महाकाव्य की संपूर्ण गाथा एक ही वीडियो में (Complete epic narratives in single movie format)",
+      "evidence": "Rasiya Films' Ramayana Full Movie hit 14.67x normal, while multi-part episodic Mahabharata crashed at 0.08x normal.",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Deeply emotional narrative stories of Yamraj vs Mahadev and Nandi-Shiva bond (viewers prefer dramatic story arcs over dry ritualistic recitations).",
-    "Kathas resolving specific relatable family dynamics (Jethani vs Bahu, childlessness, poverty) through authentic Purana anecdotes rather than generic moral fables."
+    "रामायण और महाभारत के उपेक्षित पात्रों (मंदोदरी, उर्मिला, सुलोचना, कृपाचार्य) के जीवन के अनकहे पक्ष और प्रामाणिक संदर्भ",
+    "पौराणिक पहेलियों और गूढ़ श्लोकों की गहन दार्शनिक व्याख्या जिसे केवल सनसनीखेज न बनाकर ज्ञानवर्धक बनाया जाए",
+    "पूरी कथा को खंडित (Part 1, Part 2) करने के बजाय एक ही लंबी, निर्बाध और सिनेमाई ऑडियो-विजुअल प्रस्तुति में प्रस्तुत करना"
   ],
   "saturated": [
-    "Generic day-by-day Navratri routine videos (e.g., Siddhidatri Day 9 Kathas without an emotional story hook).",
-    "Casual comedy or AI-generated cartoon takes on Deities (e.g., 'Ganesh Ji Ki Rasoi' or AI fruit-hammer shorts).",
-    "Standard non-seasonal Garuda Puran/Pitru Paksha death explainers lacking emotional framing."
+    "गरीब भक्त की झोपड़ी में साधु रूप में भगवान का आना और चमत्कार करना (Generic poor bhakt miracle stories)",
+    "सामान्य व्रत कथाएं जिनका कोई सामयिक पर्व संदर्भ न हो (जैसे सामान्य धनतेरस या पितृपक्ष पिंड दान कथा)",
+    "बिना किसी स्पष्ट विषय वस्तु के दोहराव वाले सामान्य शिव महापुराण लाइव क्लिप्स"
   ],
   "title_patterns": [
-    " आखिर क्यों [Deity] ने [Shocking/Emotional Action]? 😱 | [Vrat/Occasion Name]",
-    "[Deity] बनकर आए [Disguise/Role]! 🙏 [Miracle Performed] | [Deity] Ki Kahani",
-    "[Number] [Day Name] व्रत कथा | [Emotional/Wealth Benefit Promise]",
-    "आधी रात को [Threat/Yamraj] पहुँचा... फिर [Deity] ने जो किया..."
+    "[ग्रंथ]। [रोचक पहेली / अंतर्विरोध]। वह कौन सा पात्र/स्त्री है?",
+    "[यमराज/काल] जब [भक्त] के प्राण लेने पहुँचे, तो स्वयं [इष्ट देव] को देख दंग रह गए! 😱 फिर क्या हुआ...",
+    "आखिर [बड़ी घटना] के बाद [पात्र] ने [असामान्य निर्णय] क्यों लिया? अनसुना रहस्य",
+    "[पात्र A] ने [पात्र B] से ऐसा क्या कहा कि तुरंत [कठोर संकल्प] ले लिया? 😱"
   ]
 }
