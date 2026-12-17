@@ -1,54 +1,48 @@
 {
-  "at": "2026-12-16T21:01:10.694Z",
+  "at": "2026-12-17T12:58:57.897Z",
   "channels": [
-    "Mystery of the World",
-    "Anant Gatha",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Shri Leela Charitam"
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha"
   ],
   "wants": [
     {
-      "topic": "Lesser-known Markandeya Puran stories and Rishi secrets",
-      "evidence": "Mystery of the World's Markandeya Puran videos (Rishi Markandeya & Indra's wife, Rishi Durvasa & Apsara Vapu) hit up to 47.58x vs normal views.",
+      "topic": "Miraculous intervention in poverty",
+      "evidence": "High performance of stories where gods (Hanuman, Mahadev, Lakshmi) transform the lives of the poor or suffering.",
       "strength": 10
     },
     {
-      "topic": "Neem Karoli Baba miracles and modern Hanuman Avtar kathas",
-      "evidence": "Anant Gatha's Neem Karoli Baba short films achieved over 11.5M views (35.82x vs normal).",
-      "strength": 10
+      "topic": "Vrat Katha (Ritual Fasting Stories)",
+      "evidence": "Consistency of high views on specific Vrat stories like Kalashtami, Dhanteras, and Diwali Katha.",
+      "strength": 9
     },
     {
-      "topic": "Origins of the Trinity (Brahma, Vishnu, Mahesh) and Devi Bhagavat secrets",
-      "evidence": "Kalyug Rahasya's videos on the parents of the Trinity and Mahavirat Swaroop performed 4.3x to 6.0x vs normal views.",
+      "topic": "Divine emotional moments (Tears of Gods)",
+      "evidence": "Titles mentioning Mahadev's tears or emotional encounters with Nandi/Parvati significantly outperform.",
       "strength": 8
     },
     {
-      "topic": "Emotional/surreal Shiv-Bhakti folk tales featuring humble devotees",
-      "evidence": "Shri Leela Charitam's videos about Mahadev disguised with a broom or getting robbed hit 14.28x to 18.49x vs normal views.",
-      "strength": 9
-    },
-    {
-      "topic": "High-intent seasonal Ekadashi Vrat Kathas with full ritual guides",
-      "evidence": "FaKT Pauranik Katha gained 36.66x and 22.73x normal views on Devuthani and Utpanna Ekadashi kathas.",
-      "strength": 9
+      "topic": "Yamdoot/Afterlife encounters",
+      "evidence": "High engagement on stories involving the moment of death and divine protection from Yamdoot.",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Deep-dive episodic Markandeya Puran chapter breakdowns beyond high-level summaries",
-    "Cinematic storytelling connecting modern saints (Neem Karoli Baba, Deoraha Baba) with Pauranik avatars",
-    "Cosmic origin mysteries of Trideva based specifically on Devi Bhagavat Puran and Shiva Puran texts"
+    "Deep dives into the specific rituals (Vidhi) that accompany the Katha are often requested but rarely explained in detail.",
+    "Clearer distinction between mythological fact and folklore/local legend in the storytelling.",
+    "Lack of 'Part 2' or follow-up content for characters introduced in viral shorts."
   ],
   "saturated": [
-    "Standard Sita Agni Pariksha and Earth immersion (Dharti Me Vilin) stories",
-    "Generic Krishna Janam in Karkotari without unique mystery angles",
-    "Chanakya and Chandragupta political historical documentaries on purely devotional channels",
-    "Basic Ganesh Janam and Ganesh Chaturthi shorts lacking unique secrets"
+    "General Diwali/Navratri stories (highly seasonal and currently over-saturated)",
+    "Generic 'Lord Shiva' shorts with AI-generated imagery",
+    "Basic retellings of popular Puranic stories without a unique emotional hook"
   ],
   "title_patterns": [
-    "[Rishi/Deity] ने [Character] के साथ ऐसा क्यों किया | संपूर्ण [Puran Name] कथा",
-    "[DEITY] ANSH AVTAR : The Story Of [Modern Sant] || Full Story / Miracles",
-    "तीनों देवताओं की उत्पत्ति कैसे हुई? [Brahma/Vishnu/Mahesh] के असली माता-पिता कौन हैं?",
-    "जब [Unexpected Event / Devotee Action], तो स्वयं [Deity] [Dramatic Outcome]!😱 फिर जो हुआ..."
+    "The 'Divine Intervention' Hook (e.g., 'God arrived to save X... then this happened')",
+    "The 'Emotional Contrast' Hook (e.g., 'Gods crying' or 'Rich vs Poor' scenarios)",
+    "The 'Urgency/Deadline' Hook (e.g., 'At midnight, the Yamdoot came...')",
+    "The 'Miracle/Secret' Hook (e.g., 'The secret of X that no one knows')"
   ]
 }
