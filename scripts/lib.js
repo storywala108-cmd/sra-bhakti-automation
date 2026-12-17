@@ -203,6 +203,15 @@ export const INK_STYLE = 'North Indian Hindu devotional calendar art as in Hindi
   'soft divine glow, highly detailed faces and jewellery, sharp focus, beautiful composition, ancient India, ' +
   'no text, no letters, no words, no numbers, no watermark';
 
+// NEW LOOK (owner OK 2026-12-17, sample dhruv_tara_v2): dark 2D cel-shaded cartoon, gold rim light, navy shadows.
+export const TOON_STYLE = '2D animated feature film still, cel-shaded cartoon, clean confident outlines, flat painterly shading, ' +
+  'dramatic cinematic lighting, strong golden rim light, deep navy blue and black shadows, warm gold and crimson accents, ancient India, ' +
+  'no text, no letters, no words, no watermark';
+export const TOON_FRAME = {
+  wide: 'wide 16:9 composition, main subject in the middle, bottom quarter darker and simple',
+  tall: 'vertical composition, subject in the upper two thirds, lower third fading into dark empty shadow',
+};
+
 // Fixed looks as North Indian belief/devotional art shows them (owner's rules 2026-11-02): gods exactly as in common devotional art, devtas never bearded, men dressed
 // as men (devtas: dhoti + angavastram + crown + jewellery; asuras: fearsome, per common belief).
 const LOOKS = [
@@ -234,14 +243,14 @@ const softPrompt = p => p.replace(/\b(blood\w*|dead|death|die\w*|kill\w*|corpse|
 
 // Cloudflare Workers AI: FLUX.2 klein 4B (Apache-2.0, multipart), FLUX.1 schnell as fallback → JPG/PNG file.
 // 1024x576 (owner wants 2 long videos/day on the free 10k neurons: ~75 images/day instead of ~44 at 1344x768)
-export async function fluxImage(prompt, outPath, { width = 1024, height = 576 } = {}) {
+export async function fluxImage(prompt, outPath, { width = 1024, height = 576, style = INK_STYLE } = {}) {
   const base = stripStyle(prompt);
   const tries = [base, softPrompt(base), 'an ancient Indian temple on a river bank at sunrise with oil lamps floating on the water'];
   let last;
   for (const [i, p] of tries.entries()) {
     try {
       const fd = new FormData();
-      fd.append('prompt', `${p}. ${looksFor(p)}. ${INK_STYLE}`); fd.append('width', String(width)); fd.append('height', String(height));
+      fd.append('prompt', `${p}. ${looksFor(p)}. ${style}`); fd.append('width', String(width)); fd.append('height', String(height));
       const d = await httpJson(`https://api.cloudflare.com/client/v4/accounts/${env.CF_ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-2-klein-4b`,
         { method: 'POST', headers: { authorization: `Bearer ${env.CF_API_TOKEN}` }, body: fd }, { tries: 2, timeoutMs: 180000 });
       if (!d.result?.image) throw new Error('no image');
@@ -251,7 +260,7 @@ export async function fluxImage(prompt, outPath, { width = 1024, height = 576 } 
   }
   const d = await httpJson(`https://api.cloudflare.com/client/v4/accounts/${env.CF_ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell`, {
     method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${env.CF_API_TOKEN}` },
-    body: JSON.stringify({ prompt: `${softPrompt(base)}. ${looksFor(base)}. ${INK_STYLE}`, steps: 6 }),
+    body: JSON.stringify({ prompt: `${softPrompt(base)}. ${looksFor(base)}. ${style}`, steps: 6 }),
   }, { tries: 2, timeoutMs: 90000 }).catch(e => { throw new Error(`klein: ${last?.message} | schnell: ${e.message}`); });
   fs.writeFileSync(outPath, Buffer.from(d.result.image, 'base64'));
   return { model: 'flux-1-schnell', attempt: 4 };

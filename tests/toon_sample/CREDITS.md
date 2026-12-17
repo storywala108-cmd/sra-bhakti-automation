@@ -1,0 +1,6 @@
+- bell: "Indian Temple Bell.WAV" by ganiket, CC0, https://freesound.org/s/466652/
+- conch: "Shankh  Sound" by rsn267, CC0, https://freesound.org/s/746592/
+- boom: "ELECTRIC LONG BOOMY PUNCH" by ROHHSADOTCOM, CC0, https://freesound.org/s/826215/
+- bell: "Indian Temple Bell.WAV" by ganiket, CC0, https://freesound.org/s/466652/
+- conch: "Shankh  Sound" by rsn267, CC0, https://freesound.org/s/746592/
+- boom: "ELECTRIC LONG BOOMY PUNCH" by ROHHSADOTCOM, CC0, https://freesound.org/s/826215/

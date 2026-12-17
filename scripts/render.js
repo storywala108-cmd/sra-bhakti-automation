@@ -138,12 +138,12 @@ export function renderVideo(scenes, dir, { musicFiles = [], vcodec = ['libx264',
 }
 
 // Never upload a broken file: length, streams, loudness, no static bursts.
-export function preflight(file, expectSec) {
+export function preflight(file, expectSec, [w, h] = [W, H]) {
   const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', file]).toString());
   const v = probe.streams.find(s => s.codec_type === 'video'), a = probe.streams.find(s => s.codec_type === 'audio');
   const d = Number(probe.format.duration);
   const problems = [];
-  if (!v || v.width !== W || v.height !== H) problems.push('video stream/size');
+  if (!v || v.width !== w || v.height !== h) problems.push('video stream/size');
   if (!a) problems.push('no audio');
   if (Math.abs(d - expectSec) > 3) problems.push(`duration ${d.toFixed(1)} vs ${expectSec.toFixed(1)}`);
   const lufs = spawnSync('ffmpeg', ['-hide_banner', '-i', file, '-af', 'ebur128', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;

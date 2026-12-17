@@ -1,8 +1,9 @@
 // Narrator persona + banned phrases for SRA Bhakti (Hindi devotional stories). Checked in code, not just in prompts.
 
+// "क्या आप जानते हैं" is WANTED as the opening question on this channel (owner's story style, 2026-12-17).
 // Stock phrases that make Hindi YouTube scripts sound machine-made / templated.
 export const BANNED = [
-  'आइए जानते हैं', 'क्या आप जानते हैं', 'दोस्तों आज हम', 'इस वीडियो में हम', 'तो चलिए शुरू करते हैं',
+  'आइए जानते हैं', 'दोस्तों आज हम', 'इस वीडियो में हम', 'तो चलिए शुरू करते हैं',
   'अद्भुत और रहस्यमयी', 'रहस्य से पर्दा', 'आज की इस वीडियो', 'वीडियो को अंत तक', 'बने रहिए हमारे साथ',
   'निष्कर्ष', 'अंततः हम कह सकते हैं', 'यह कहानी हमें सिखाती है कि',
 ];
@@ -30,6 +31,17 @@ Style rules:
 - Numbers as Hindi words the way people say them ("सात दिन", "हज़ारों वर्षों").
 - Never use these phrases: ${BANNED.join('; ')}.
 - Vary how scenes open; don't start every scene with "फिर" or "तब".`;
+
+// The owner's story style (2026-12-17, from the Dhruv Tara text they wrote): used for the long video AND the reel.
+export const STORY_STYLE = `How this channel tells every katha (the owner's own model story, follow it):
+1) Open with ONE curiosity question in the form "क्या आप जानते हैं कि … आखिर … कैसे/क्यों …?"
+2) Then the promise: "इसके पीछे … की ऐसी कहानी है, जिसे सुनकर आप भी हैरान रह जाएँगे!"
+3) Then "बहुत समय पहले, …" and the WHOLE katha in easy spoken Hindi, cause after cause: who the hero is, what hurt or
+   tested them, who guided them, the turn ("बस फिर क्या था!"), the struggle / tapasya / battle, the god appears or acts,
+   the boon or the result. Full flowing sentences a grandmother would say, not clipped poetic lines, no lecture.
+4) The link to today: "और तभी से …" (what we still see, celebrate or believe because of it).
+5) The call: "अगर आप भी <god> में विश्वास रखते हैं, तो वीडियो को LIKE करें, और ऐसी ही पौराणिक कहानियों के लिए चैनल को SUBSCRIBE ज़रूर करें।"
+6) End with that god's jaikara, e.g. "जय श्री हरि!", "हर हर महादेव!", "जय माता दी!", "जय श्री राम!".`;
 
 export function bannedHits(text) {
   return BANNED.filter(b => String(text).includes(b));

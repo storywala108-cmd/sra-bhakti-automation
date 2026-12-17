@@ -8,3 +8,5 @@ logs/
 *.cmd
 STATUS.html
 brand/src/_*
+tests/*/out*/
+tests/*/*.mp4

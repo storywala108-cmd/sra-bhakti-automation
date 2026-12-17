@@ -64,7 +64,7 @@ const tmp = path.join(ROOT, 'runs', '_publish');
 fs.mkdirSync(tmp, { recursive: true });
 let videoId = already?.id;
 if (!already) {
-  for (const k of ['final.mp4', 'thumb.jpg', 'meta.json', 'reel.mp4']) if (files[k]) await download(files[k].id, path.join(tmp, k));
+  for (const k of ['final.mp4', 'thumb.jpg', 'meta.json', 'reel.mp4', 'reel_short.mp4']) if (files[k]) await download(files[k].id, path.join(tmp, k));
   const meta = JSON.parse(fs.readFileSync(path.join(tmp, 'meta.json'), 'utf8'));
   // preflight on the downloaded copy
   const d = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path.join(tmp, 'final.mp4')]).toString());
@@ -97,7 +97,13 @@ if (rec && !rec.ig && files['reel.mp4'] && String(env.IG_ENABLED).toLowerCase() 
   try {
     for (const k of ['reel.mp4', 'meta.json']) if (!fs.existsSync(path.join(tmp, k))) await download(files[k].id, path.join(tmp, k));
     const meta = JSON.parse(fs.readFileSync(path.join(tmp, 'meta.json'), 'utf8'));
-    rec.ig = await publishInstagramReel(path.join(tmp, 'reel.mp4'), meta.igCaption || meta.title);
+    try { rec.ig = await publishInstagramReel(path.join(tmp, 'reel.mp4'), meta.igCaption || meta.title); } catch (e) {
+      // standalone reels are ~75 s; IG failed above ~45 s before → post the ≤44 s cut instead
+      if (e.maybePosted || !files['reel_short.mp4']) throw e;
+      log('instagram full reel failed → short cut:', e.message.slice(0, 120));
+      if (!fs.existsSync(path.join(tmp, 'reel_short.mp4'))) await download(files['reel_short.mp4'].id, path.join(tmp, 'reel_short.mp4'));
+      rec.ig = await publishInstagramReel(path.join(tmp, 'reel_short.mp4'), meta.igCaption || meta.title);
+    }
     log('INSTAGRAM', rec.ig);
   } catch (e) { log('instagram failed:', e.message.slice(0, 200)); if (e.maybePosted) rec.ig = 'maybe-posted'; }
   const all = rj(uploadsFile, []); Object.assign(all.find(u => u.run === run), rec); wj(uploadsFile, all);
@@ -106,7 +112,7 @@ if (rec && !rec.ig && files['reel.mp4'] && String(env.IG_ENABLED).toLowerCase() 
 if (rec && files['reel.mp4']) {
   for (const k of ['reel.mp4', 'meta.json']) if (!fs.existsSync(path.join(tmp, k))) await download(files[k].id, path.join(tmp, k));
   const meta = JSON.parse(fs.readFileSync(path.join(tmp, 'meta.json'), 'utf8'));
-  const hook = (meta.igCaption || meta.title).split('\n')[0].replace(/[🙏]/g, '').trim();
+  const hook = (meta.reelTitle || (meta.igCaption || meta.title).split('\n')[0]).replace(/[🙏]/g, '').trim();
   const desc = `${hook}\nपूरी कथा देखें: https://youtu.be/${rec.id}\n\n#shorts #bhakti #katha #hindumythology`;
   if (!rec.ytShort && String(env.YT_ENABLED).toLowerCase() === 'true') {
     try {
@@ -123,13 +129,16 @@ if (rec && files['reel.mp4']) {
   }
 }
 // stories: only after the reel really posted on that platform; each once
+// stories are ≤60 s: a standalone reel (~75 s) sends its ≤44 s cut
+if (files['reel_short.mp4'] && !fs.existsSync(path.join(tmp, 'reel_short.mp4'))) await download(files['reel_short.mp4'].id, path.join(tmp, 'reel_short.mp4')).catch(() => {});
+const storyFile = fs.existsSync(path.join(tmp, 'reel_short.mp4')) ? path.join(tmp, 'reel_short.mp4') : path.join(tmp, 'reel.mp4');
 if (rec && files['reel.mp4'] && fs.existsSync(path.join(tmp, 'reel.mp4'))) {
   if (!rec.fbStory && rec.fbReel && rec.fbReel !== 'maybe-posted') {
-    try { rec.fbStory = await publishFacebookStory(path.join(tmp, 'reel.mp4')); log('FACEBOOK STORY', rec.fbStory); }
+    try { rec.fbStory = await publishFacebookStory(storyFile); log('FACEBOOK STORY', rec.fbStory); }
     catch (e) { log('facebook story failed:', e.message.slice(0, 200)); if (e.maybePosted) rec.fbStory = 'maybe-posted'; }
   }
   if (!rec.igStory && rec.ig && rec.ig !== 'maybe-posted') {
-    try { rec.igStory = await publishInstagramStory(path.join(tmp, 'reel.mp4')); log('INSTAGRAM STORY', rec.igStory); }
+    try { rec.igStory = await publishInstagramStory(storyFile); log('INSTAGRAM STORY', rec.igStory); }
     catch (e) { log('instagram story failed:', e.message.slice(0, 200)); if (e.maybePosted) rec.igStory = 'maybe-posted'; }
   }
   const all = rj(uploadsFile, []); Object.assign(all.find(u => u.run === run), rec); wj(uploadsFile, all);

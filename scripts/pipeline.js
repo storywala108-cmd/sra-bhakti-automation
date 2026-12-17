@@ -4,7 +4,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { ROOT, env, log, tts, TTS_MODELS, fluxImage } from './lib.js';
+import { ROOT, env, log, tts, TTS_MODELS, fluxImage, TOON_STYLE, TOON_FRAME } from './lib.js';
+import { writeReelScript } from './reel_script.js';
 import { makeThumb } from './thumb.js';
 import { makeReel } from './reel.js';
 import { researchTrends, pickTopic, nextFormat } from './trends.js';
@@ -34,6 +35,49 @@ function currentRun() {
 const save = r => wj(path.join(r.dir, 'state.json'), r.s);
 
 const BUFFER = Number(env.BUFFER_TARGET || 4);   // ready videos to keep waiting in Drive
+const pad = i => String(i).padStart(3, '0');
+const WIDE = { width: 1024, height: 576, style: `${TOON_FRAME.wide}, ${TOON_STYLE}` };
+const TALL = { width: 576, height: 1024, style: `${TOON_FRAME.tall}, ${TOON_STYLE}` };
+// scripts written before the new look have no motion effects → guess them from the picture prompt
+const guessFx = p => [[/fire|yagna|lamp|torch|diya|flame/i, 'flicker,embers'], [/night|star|moon/i, 'stars,glow'], [/river|sea|ocean|water|ganga/i, 'water,glow'],
+  [/forest|jungle|mist|cave/i, 'fog,dust'], [/battle|war|fight|earthquake|storm/i, 'shake,embers'], [/lord|god|goddess|divine|halo|shiva|vishnu|devi/i, 'rays,glow']]
+  .find(([re]) => re.test(p || ''))?.[1] || 'dust';
+// cut one narration file into scene clips at the real pauses (pause_align.py; Whisper misreads Hindi)
+function cutVoice(wav, texts, outFiles, dir) {
+  const list = path.join(dir, 'align_texts.json');
+  fs.writeFileSync(list, JSON.stringify(texts));
+  const info = JSON.parse(execFileSync('python', ['-X', 'utf8', '-I', path.join(ROOT, 'scripts', 'pause_align.py'), wav, list]).toString());
+  const cuts = info.starts.map((t, i) => (i ? Math.max(0, t - 0.15) : 0)).concat(info.end);
+  outFiles.forEach((f, i) => execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', wav, '-af', `atrim=${cuts[i].toFixed(3)}:${cuts[i + 1].toFixed(3)},asetpts=N/SR/TB`, f]));
+  return cuts;
+}
+// the toon builder (scripts/toon_build.py) renders into dir from dir/toon.json
+function toonBuild(dir, job) {
+  fs.writeFileSync(path.join(dir, 'toon.json'), JSON.stringify({ fonts: path.join(ROOT, 'fonts'), sfx: path.join(ROOT, 'sfx'),
+    anim: path.join(ROOT, 'scripts', 'toon_anim.py'), ...job }));
+  const out = execFileSync('python', ['-X', 'utf8', '-I', path.join(ROOT, 'scripts', 'toon_build.py'), dir], { stdio: ['ignore', 'pipe', 'inherit'], maxBuffer: 1 << 26 }).toString();
+  return JSON.parse(out.trim().split('\n').pop());
+}
+
+// standalone reel (new look): script written once (a failure falls back to the old cut reel), then its one voice file
+async function ensureReel(r) {
+  const { dir, s } = r;
+  if (s.script.reel === undefined) {
+    try { s.script.reel = await writeReelScript(s.script); } catch (e) { log('reel script failed → cut reel:', e.message.slice(0, 160)); s.script.reel = null; }
+    wj(path.join(dir, 'script.json'), s.script); save(r);
+  }
+  const reelWav = path.join(dir, 'reel_voice.wav');
+  if (s.script.reel && !fs.existsSync(reelWav)) {
+    try {
+      const res = await tts(s.script.reel.scenes.map(x => x.text).join('\n\n'), reelWav, { voice: VOICE, models: s.ttsModel ? [s.ttsModel, ...TTS_MODELS] : TTS_MODELS });
+      log(`reel voice: ${res.seconds.toFixed(0)} s (${res.model})`);
+    } catch (e) {
+      if (e.quota) { log('TTS daily free quota used → reel voice continues next run'); save(r); return 'waiting'; }
+      throw e;
+    }
+  }
+  return 'ok';
+}
 
 async function step(r) {
   const { dir, s } = r;
@@ -47,6 +91,7 @@ async function step(r) {
   }
   if (s.stage === 'voice') {
     const sc = scenes();
+    if (await ensureReel(r) === 'waiting') return 'waiting';
     // chunks of whole scenes, ≤600 words, may span chapters (10 TTS requests/day on the free tier → ~5 per video)
     if (!s.chunks) {
       s.chunks = [];
@@ -71,38 +116,36 @@ async function step(r) {
         throw e;
       }
     }
-    // cut every chunk into scene clips at the silences between scenes (Whisper word timings)
+    // cut every chunk into scene clips at the real pauses between scenes
     for (const [k, ch] of s.chunks.entries()) {
-      const first = path.join(dir, `vo${String(ch.scenes[0]).padStart(3, '0')}.wav`);
-      if (fs.existsSync(first)) continue;
-      const list = path.join(dir, `chunk${k}.json`), tmpPrefix = path.join(dir, `cut${k}_`);
-      fs.writeFileSync(list, JSON.stringify(ch.scenes.map(i => sc[i].text)));
-      const out = execFileSync('python', ['-I', path.join(ROOT, 'scripts', 'align.py'), path.join(dir, `chunk${String(k).padStart(2, '0')}.wav`), list, tmpPrefix]).toString();
-      log(`aligned chunk ${k + 1}: ${out.trim().slice(0, 120)}`);
-      ch.scenes.forEach((i, j) => fs.renameSync(`${tmpPrefix}${String(j).padStart(3, '0')}.wav`, path.join(dir, `vo${String(i).padStart(3, '0')}.wav`)));
+      if (fs.existsSync(path.join(dir, `vo${pad(ch.scenes.at(-1))}.wav`))) continue;
+      cutVoice(path.join(dir, `chunk${String(k).padStart(2, '0')}.wav`), ch.scenes.map(i => sc[i].text), ch.scenes.map(i => path.join(dir, `vo${pad(i)}.wav`)), dir);
+      log(`aligned chunk ${k + 1}/${s.chunks.length}`);
     }
     s.voiceSeconds = sc.reduce((a, _, i) => a + dur(path.join(dir, `vo${String(i).padStart(3, '0')}.wav`)), 0);
     log('voice', (s.voiceSeconds / 60).toFixed(1), 'min');
     s.stage = 'images'; save(r);
   }
   if (s.stage === 'images') {
+    if (await ensureReel(r) === 'waiting') return 'waiting';   // videos started before the new look get their reel here
     const sc = scenes();
+    // new look: long video pictures 16:9, reel pictures 9:16, thumbnail background — all toon style
+    const jobs = sc.map((x, i) => [x.prompt, path.join(dir, `img${pad(i)}.jpg`), WIDE]);
+    (s.script.reel?.scenes || []).forEach((x, k) => jobs.push([x.prompt, path.join(dir, `r${pad(k)}.jpg`), TALL]));
+    jobs.unshift([s.script.pack.thumb_prompt, path.join(dir, 'thumb_bg.jpg'), WIDE]);
+    const todo = jobs.filter(([, f]) => !fs.existsSync(f));
     let made = 0, quotaHit = false;
-    const todo = sc.map((x, i) => [x, i]).filter(([x, i]) => x.visual !== 'map' && !fs.existsSync(path.join(dir, `img${String(i).padStart(3, '0')}.jpg`)));
-    const thumbBg = path.join(dir, 'thumb_bg.jpg');
-    if (!fs.existsSync(thumbBg)) todo.unshift([{ prompt: s.script.pack.thumb_prompt }, 'thumb']);
     for (let k = 0; k < todo.length && made < IMAGES_PER_RUN && !quotaHit; k += 3) {
-      await Promise.all(todo.slice(k, k + 3).map(async ([x, i]) => {
-        const f = i === 'thumb' ? thumbBg : path.join(dir, `img${String(i).padStart(3, '0')}.jpg`);
-        try { await fluxImage(x.prompt, f); made++; } catch (e) {
+      await Promise.all(todo.slice(k, k + 3).map(async ([prompt, f, opt]) => {
+        try { await fluxImage(prompt, f, opt); made++; } catch (e) {
           if (/4006|daily|allocation|quota|429/i.test(e.message)) quotaHit = true;
-          log('image', i, 'failed:', e.message.slice(0, 140));
+          log('image', path.basename(f), 'failed:', e.message.slice(0, 140));
         }
       }));
     }
-    const left = sc.filter((x, i) => x.visual !== 'map' && !fs.existsSync(path.join(dir, `img${String(i).padStart(3, '0')}.jpg`))).length;
+    const left = jobs.filter(([, f]) => !fs.existsSync(f)).length;
     log(`images made ${made}, left ${left}${quotaHit ? ' (free quota used up, continues next run)' : ''}`);
-    if (left || !fs.existsSync(thumbBg)) { save(r); return 'waiting'; }
+    if (left) { save(r); return 'waiting'; }
     s.stage = 'thumb'; save(r);
   }
   if (s.stage === 'thumb') {
@@ -110,13 +153,7 @@ async function step(r) {
     s.stage = 'render'; save(r);
   }
   if (s.stage === 'render') {
-    const sc = scenes().map((x, i) => {
-      const n = String(i).padStart(3, '0');
-      const mapDir = path.join(dir, `map${n}`);
-      const hasMap = fs.existsSync(path.join(mapDir, 'f0149.png'));
-      return { ...x, visual: hasMap ? 'map' : 'ink', mapDir: hasMap ? mapDir : null, img: path.join(dir, `img${n}.jpg`),
-        voFile: path.join(dir, `vo${n}.wav`), vo: dur(path.join(dir, `vo${n}.wav`)) };
-    });
+    const sc = scenes().map((x, i) => ({ ...x, img: path.join(dir, `img${pad(i)}.jpg`), voFile: path.join(dir, `vo${pad(i)}.wav`), vo: dur(path.join(dir, `vo${pad(i)}.wav`)) }));
     // Mixkit tracks are fetched at run time (their licence doesn't allow re-hosting them in a public repo)
     const mdir = path.join(ROOT, 'music');
     fs.mkdirSync(mdir, { recursive: true });
@@ -129,8 +166,15 @@ async function step(r) {
     }
     const music = fs.readdirSync(mdir).filter(f => f.endsWith('.mp3')).map(f => path.join(mdir, f))
       .sort(() => Math.random() - 0.5);
-    log('render', sc.length, 'scenes…');
-    const out = renderVideo(sc, dir, { musicFiles: music.slice(0, 3) });
+    log('render (toon look)', sc.length, 'scenes…');
+    // one voice track: the scene clips back to back; each scene starts where its clip starts
+    fs.writeFileSync(path.join(dir, 'vo_all.txt'), sc.map(x => `file '${path.basename(x.voFile)}'`).join('\n'));
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'vo_all.txt', '-ar', '48000', '-ac', '1', 'voice_all.wav'], { cwd: dir });
+    const cuts = [0];
+    sc.forEach(x => cuts.push(cuts.at(-1) + x.vo));
+    const out = toonBuild(dir, { size: '1920x1080', voice: 'voice_all.wav', out: 'final.mp4', cuts, music: music.slice(0, 3),
+      scenes: sc.map(x => ({ text: x.text, img: x.img, fx: x.fx || guessFx(x.prompt), keys: x.keys || [], rise: !!x.rise, darshan: !!x.darshan, chapter: x.chapterTitle })) });
+    out.final = path.join(dir, 'final.mp4');
     const pf = preflight(out.final, out.total);
     log('preflight', JSON.stringify(pf));
     if (!pf.ok) throw new Error('preflight failed: ' + pf.problems.join(', '));
@@ -144,8 +188,31 @@ async function step(r) {
   }
   // 4 Shorts cut from this video, posted on the days without a new long video (asked 2026-11-01)
   if (s.stage === 'shorts') {
-    // Instagram gets a cut reel of the video (owner 2026-11-03); a failure never blocks the long video
-    try { s.reel = makeReel(dir, s.sceneTimes, s.script.pack.thumb_text); } catch (e) { log('reel failed:', e.message.slice(0, 160)); s.reel = null; }
+    // new look (2026-12-17): the reel is its own complete ~75 s story; the old cut reel only if that is missing or fails
+    s.reel = null;
+    const rs = s.script.reel;
+    if (rs && fs.existsSync(path.join(dir, 'reel_voice.wav'))) {
+      try {
+        const rdir = path.join(dir, 'reel');
+        fs.mkdirSync(rdir, { recursive: true });
+        fs.copyFileSync(path.join(dir, 'reel_voice.wav'), path.join(rdir, 'voice.wav'));
+        const music = fs.readdirSync(path.join(ROOT, 'music')).filter(f => f.endsWith('.mp3')).map(f => path.join(ROOT, 'music', f)).sort(() => Math.random() - 0.5);
+        const ro = toonBuild(rdir, { size: '1080x1920', voice: 'voice.wav', out: 'reel.mp4', cuts: null, music: music.slice(0, 2),
+          scenes: rs.scenes.map((x, k) => ({ ...x, img: path.join(dir, `r${pad(k)}.jpg`) })) });
+        const pf = preflight(path.join(rdir, 'reel.mp4'), ro.total, [1080, 1920]);
+        if (!pf.ok) throw new Error('reel preflight: ' + pf.problems.join(', '));
+        fs.copyFileSync(path.join(rdir, 'reel.mp4'), path.join(dir, 'reel.mp4'));
+        // stories take ≤60 s and IG reels failed above ~45 s before → a ≤44 s cut (at a scene start) as the fallback
+        const fit = ro.starts.filter(t => t >= 20 && t <= 44.5);
+        const end = fit.length ? Math.max(...fit) : Math.min(44, ro.total);
+        execFileSync('ffmpeg', ['-v', 'error', '-y', '-t', end.toFixed(2), '-i', 'reel.mp4', '-vf', `fade=t=out:st=${(end - 0.6).toFixed(2)}:d=0.6`,
+          '-af', `afade=t=out:st=${(end - 0.8).toFixed(2)}:d=0.8`, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-b:a', '192k',
+          '-movflags', '+faststart', 'reel_short.mp4'], { cwd: dir });
+        s.reel = { file: 'reel.mp4', seconds: ro.total, title: rs.title, standalone: true };
+        log(`standalone reel: ${ro.total.toFixed(1)} s, short cut ${end.toFixed(1)} s`);
+      } catch (e) { log('standalone reel failed → cut reel:', e.message.slice(0, 200)); }
+    }
+    if (!s.reel) try { s.reel = makeReel(dir, s.sceneTimes, s.script.pack.thumb_text); } catch (e) { log('reel failed:', e.message.slice(0, 160)); s.reel = null; }
     // YouTube Shorts need a Hindi layout first; default OFF until built and approved
     if (!flag('SHORTS_ENABLED')) { s.shorts = []; s.stage = 'upload'; save(r); }
     else try { s.shorts = await makeShorts(dir, s.script, s.sceneTimes); }
@@ -157,12 +224,12 @@ async function step(r) {
     if (DRY) { log('dry run → not queued. Final:', path.join(dir, 'final.mp4')); return 'ready'; }
     const p = s.script.pack;
     const meta = {
-      run: s.id, topic: s.topic.topic, title: p.title.slice(0, 100), tags: p.tags, duration: s.duration,
+      run: s.id, topic: s.topic.topic, title: p.title.slice(0, 100), tags: p.tags, duration: s.duration, reelTitle: s.reel?.title || null,
       // Instagram caption: hook + where the full katha is + hashtags (Hindi hook, English tags)
-      igCaption: `${p.thumb_text} 🙏\nपूरी कथा YouTube (SRA@Bhakti Channel) और Facebook (SRA Bhakti Channel) पर।\n\n` +
+      igCaption: `${s.reel?.title || p.thumb_text} 🙏\nपूरी कथा YouTube (SRA@Bhakti Channel) और Facebook (SRA Bhakti Channel) पर।\n\n` +
         (p.tags || []).filter(t => /^[a-z0-9 ]+$/i.test(t)).slice(0, 8).map(t => '#' + t.replace(/\s+/g, '')).join(' ') + ' #bhakti #hindumythology #katha',
       description: `${p.description}\n\nChapters\n${s.chapters.map(([t, n]) => `${t} ${n}`).join('\n')}\n\n` +
-        `Music: ${s.music.join(', ')} (Mixkit).\n\nDisclaimer: This video presents a devotional katha for faith, moral ` +
+        `Music: ${s.music.join(', ')} (Mixkit). Sound effects: Freesound (CC0).\n\nDisclaimer: This video presents a devotional katha for faith, moral ` +
         `learning and entertainment. Visuals and voice are AI-generated.`,
     };
     fs.writeFileSync(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
@@ -172,6 +239,7 @@ async function step(r) {
     for (const sh of s.shorts || []) if (fs.existsSync(path.join(dir, sh.file))) files.push([sh.file, 'video/mp4']);
     if (s.shorts?.length) files.push(['shorts.json', 'application/json']);
     if (s.reel && fs.existsSync(path.join(dir, 'reel.mp4'))) files.push(['reel.mp4', 'video/mp4']);
+    if (s.reel?.standalone && fs.existsSync(path.join(dir, 'reel_short.mp4'))) files.push(['reel_short.mp4', 'video/mp4']);
     for (const [f, mime] of files) {
       if (have.includes(`${s.id}__${f}`)) continue;
       log('to Drive:', f);
