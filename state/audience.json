@@ -1,61 +1,54 @@
 {
-  "at": "2026-12-17T22:01:56.691Z",
+  "at": "2026-12-18T12:40:08.712Z",
   "channels": [
-    "FaKT MAHADEV",
-    "FaKT Dharmik Katha",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films",
-    "Kahani Samrat"
+    "Mystery of the World",
+    "Anant Gatha",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Shri Leela Charitam"
   ],
   "wants": [
     {
-      "topic": "Mysterious riddles and obscure identity dilemmas from Mahabharata/Ramayana",
-      "evidence": "FaKT MAHADEV's 'दिन में बहन रात को नारी... वह कौन सी स्त्री है' achieved 26.46x normal with 4.2M views in 43 days.",
+      "topic": "Neem Karoli Baba Miracles & Modern Avatar Stories",
+      "evidence": "Anant Gatha scored 35.39x and 19.06x normal views (over 16M total views) on Hanuman Ansh Avtar / Neem Karoli Baba full stories.",
       "strength": 10
     },
     {
-      "topic": "Direct clashes between cosmic forces (e.g., Mahadev vs Yamraj over a devotee's life)",
-      "evidence": "Kahani Samrat's 'यमराज जब वृद्ध के प्राण लेने पहुँचे, तो स्वयं महादेव को देख दंग रह गए' hit 14.29x normal with 2.4M views in 24 days.",
+      "topic": "Emotional Shiva Folk Leelas & Human Disguise Stories",
+      "evidence": "Shri Leela Charitam generated 8.9M and 3.1M views (17.78x and 14.25x performance) with stories of Mahadev disguised in humble human settings (e.g. Yamraj, sweeping broom).",
+      "strength": 10
+    },
+    {
+      "topic": "Obscure Rishi Stories & Purana Rahasya (e.g., Markandeya Purana)",
+      "evidence": "Mystery of the World hit 16.79x normal (1.2M views) on Markandeya Purana & Indra's wife story, outperforming their median significantly.",
       "strength": 9
     },
     {
-      "topic": "Endearing folk twists where innocent devotees mistakenly confront or punish a deity",
-      "evidence": "Kahani Samrat's 'अम्मा ने भगवान शिव को ही चोर समझकर रस्सी से बाँध दिया' reached 6.13x normal with 1.6M views.",
+      "topic": "Complete Ekadashi & Festival Vrat Kathas with Puja Vidhi",
+      "evidence": "FaKT Pauranik Katha achieved massive spikes on Devuthani Ekadashi (51.53x, 1.4M views) and Utpanna Ekadashi (30.22x).",
+      "strength": 9
+    },
+    {
+      "topic": "Cosmic Origin Mysteries of Tridev (Devi Bhagavat / Purana Rahasya)",
+      "evidence": "Kalyug Rahasya reached 4.83x and 4.62x normal views with titles explaining the real parents and origin of Brahma, Vishnu, and Mahesh.",
       "strength": 8
-    },
-    {
-      "topic": "Unconventional relationship turning points and post-war moral dilemmas (e.g., Tulsidas-Ratnavali, Mandodari marrying Vibhishan)",
-      "evidence": "FaKT MAHADEV videos on Ratnavali's words (5.98x normal) and Mandodari's marriage to Vibhishan (3.97x normal).",
-      "strength": 8
-    },
-    {
-      "topic": "Complete 'Full Movie' style single-video epics rather than serialized parts",
-      "evidence": "Rasiya Films' Ramayana Full Movie hit 15.53x normal (456K views), while 'महाभारत PART 1 – भीष्म' collapsed at 0.08x normal.",
-      "strength": 7
-    },
-    {
-      "topic": "Calendar-specific Vrat Kathas paired with exact Vidhi right before major tithis (Vivah Panchami, Tulsi Vivah, Amla Navami)",
-      "evidence": "FaKT Dharmik Katha's seasonal videos dominated their catalog (Vivah Panchami at 7.41x normal, Amla Navami at 3.89x normal).",
-      "strength": 7
     }
   ],
   "gaps": [
-    "Unbiased, deep-dive explanations of controversial actions in Puranas/Epics (e.g., why Mandodari chose Vibhishan, Bali's perspective, Ahalya's redemption) without moralizing or censorship.",
-    "Dramatic, cinematic confrontations of death vs devotion (Markandeya vs Yamraj, Savitri vs Yamraj, Nachiketa) presented as thrilling narratives rather than slow sermons.",
-    "Obscure puzzles and lesser-known characters of Mahabharata and Puranic lore that challenge common knowledge.",
-    "Full-length uninterrupted standalone epics that eliminate frustrating 'Part 1 / Part 2' abandonment."
+    "Deep textual narrative breakdowns of lesser-known Puranas (like Markandeya Purana or Devi Bhagavat) beyond basic surface stories.",
+    "Cinematic long-form 'Full Movie' style compilations focused on 20th-century saints connected to traditional deities.",
+    "High-emotion storytelling depicting Mahadev's direct intervention in common domestic life scenarios."
   ],
   "saturated": [
-    "Generic 'Bhagwan disguised as a sadhu visits a poor devotee' tales (e.g., Bajrangbali testing Suman scored 0.0x normal).",
-    "Standard episodic retellings of well-known chapters like Bhishma Pratigya or Parashuram duel without a novel hook (0.08x normal).",
-    "Dry ritual/Pind Daan background stories lacking suspense or narrative conflict (e.g., Sita Mata Pind Daan at 0.06x normal).",
-    "Repetitive, unedited Shiv Mahapuran livestreams with generic titles that cannibalize audience watch time."
+    "Sita Agni Pariksha and Earth immersion stories (Mystery of the World video performed at 0.02x normal).",
+    "Krishna's birth in Devaki's cell / basic Krishna Leela (performed at 0.01x normal).",
+    "Standard Chanakya and Chandragupta political history documentaries (performed at 0.19x normal).",
+    "Basic/routine Govardhan Puja and Bhai Dooj stories (performed at 0.07x-0.09x normal)."
   ],
   "title_patterns": [
-    "[ग्रंथ का नाम]। [पहेली या विरोधाभास]? वह कौन सा/सी पात्र है? [रहस्य / नाम]",
-    "[यमराज/काल] जब प्राण लेने पहुँचे, तो स्वयं [महादेव/इष्टदेव] को देख दंग रह गए! 😱 फिर क्या हुआ...",
-    "आखिर [घटना/मृत्यु] के बाद [विवादास्पद निर्णय] क्यों हुआ? [स्थान/पात्र] का अनसुना रहस्य",
-    "[भक्त] ने भगवान [शिव/हनुमान] को ही [चोर/अंजान] समझकर [अजीब सज़ा दी]! 😱 फिर जो हुआ...",
-    "[ग्रंथ/चरित्र] Full Movie | पूरी कहानी एक ही वीडियो में 🚩"
+    "Shock/Curiosity Emotional Leela Hook: 'जब [Person/Disguise] ने किया [Unusual Action] 😱 फिर जो हुआ... | [Deity] Katha'",
+    "Purana Secret Disclosure: '[Rishi/Deity] ने खोले [Purana Name] के महारहस्य | संपूर्ण [Topic] कथा'",
+    "Cosmological Origin Question: '[Tridev/Deity] की उत्पत्ति कैसे हुई? [Name] के असली माता-पिता कौन हैं? [Scripture] का रहस्य!'",
+    "Search & Date Optimized Vrat Title: '[Ekadashi/Festival Name] Vrat Katha ~ संपूर्ण कथा पूजा विधि नियम'"
   ]
 }
