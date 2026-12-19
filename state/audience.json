@@ -1,46 +1,54 @@
 {
-  "at": "2026-12-19T05:01:01.584Z",
+  "at": "2026-12-19T11:59:43.777Z",
   "channels": [
-    "Sanatan Divya Katha",
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$"
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "FaKT Dharmik Katha",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Deities disguised as poor laborers or servants helping humble devotees",
-      "evidence": "Maa Durga as laborer in field (vsNormal 14.69), Hanuman Ji as laborer in dry field (vsNormal 18.36), Maa Durga sweeping a poor man's hut (vsNormal 7.63)",
+      "topic": "Deathbed revelations and secret character dialogues in Ramayana/Mahabharata",
+      "evidence": "Fakt Mahadev's video 'मरते हुए रावण ने मंदोदरी से कहा...' generated 15.42x normal views with over 108k views/day.",
       "strength": 10
     },
     {
-      "topic": "Rich vs. Poor family drama with divine intervention (Arrogant Jethani vs. Devoted Bahu)",
-      "evidence": "Mata Lakshmi leaving rich Jethani's palace for poor Bahu's kheer (vsNormal 4.26), Lakshmi vs Daridrata trial on Diwali (vsNormal 34.68)",
+      "topic": "Scriptural riddles and paradoxical questions about mythological figures",
+      "evidence": "Fakt Mahadev's video 'दिन में बहन रात को नारी...' generated 13.78x normal views with 4.2M+ views.",
       "strength": 9
     },
     {
-      "topic": "Mahadev stepping in to protect devotees against death/Yamraj or emotional bond with Nandi",
-      "evidence": "Mahadev standing against Yamdoot at midnight (vsNormal 9.94), Nandi's action making Mahadev cry (vsNormal 4.23)",
+      "topic": "Timed seasonal Vrat Kathas (Vivah Panchami, Amla Navami, Tulsi Vivah, Diwali)",
+      "evidence": "Gyan Adhyatmik Katha and FaKT Dharmik Katha videos on Vivah Panchami (7.29x), Diwali (6.26x), and Dhanteras (5.44x) heavily over-performed.",
+      "strength": 9
+    },
+    {
+      "topic": "Complete long-form epic compilations in a single video ('Full Movie' format)",
+      "evidence": "Rasiya Films' 'Ramayana Full Movie | रामायण की पूरी कहानी एक ही फिल्म में' achieved 18.56x normal views.",
       "strength": 8
     },
     {
-      "topic": "Specific festival-tied Vrat Kathas with dramatic storytelling",
-      "evidence": "Kalashtami Vrat Katha (vsNormal 14.91), Diwali Lakshmi-Daridrata Katha (vsNormal 34.68)",
-      "strength": 8
+      "topic": "Life-changing turning points of saints and sages (e.g., Tulsidas & Ratnavali)",
+      "evidence": "Fakt Mahadev's Tulsidas detachment story reached 3.19x normal views (1.5M total views).",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Dramatized narrative-driven Vrat Kathas instead of plain ritualistic recitations",
-    "Deeply emotional, story-led miracles of regional/lesser-focused deities (e.g., Kal Bhairav, Skanda) focused on real-life poverty and suffering"
+    "Deep mystery-driven analysis of scriptural secrets and lesser-known character dynamics rather than basic retellings.",
+    "Comprehensive single-video compilations of entire epics instead of fragmented multi-part episodes that lose viewer interest.",
+    "Early release of upcoming niche Vrat Kathas (like Vivah Panchami and Amla Navami) complete with exact timing and Vidhi before major channels post."
   ],
   "saturated": [
-    "Generic Vastu tips and kitchen item remedies (e.g., 'रसोई की 5 चीजे दूसरों को देने से...')",
-    "Generic philosophical questions without a dramatic story arc ('भगवान परीक्षा क्यों लेते हैं?')",
-    "Generic short-form AI facts or humorous mythological shorts with English titles"
+    "Generic Sita Dasharath Pind Daan retellings during Pitru Paksha without a mystery hook (vsNormal 0.03).",
+    "Standard multi-part episodic Mahabharata origins (e.g., Bhishma/Ganga Part 1 without an intriguing angle, vsNormal 0.10).",
+    "Repeated live streams using identical non-descriptive titles (e.g., generic Shiv Mahapuran live streams dropping to vsNormal 0.50).",
+    "Late or un-angled Navratri day-by-day Katha uploads."
   ],
   "title_patterns": [
-    "गरीब [भक्त/महिला] के [खेत/घर] में मजदूर/झाड़ू लगाने आईं [देवी/देवता] 😱🙏 | [Story Name]",
-    "आखिर क्यों [देवता] ने [अमीर रिश्तेदार] को छोड़ [गरीब भक्त] के घर [चमत्कार किया]?",
-    "आधी रात को [संकट/यमदूत] पहुँचा, पर सामने स्वयं [महादेव] को देख..."
+    "Mystery/Secret Hook: [Character A] ने [Character B] से क्या कहा/मेरे सबसे बड़े शत्रु ये थे 😱",
+    "Riddle/Paradox Hook: [Story Context] | वह कौन सी स्त्री है / यह राज़ क्या है?",
+    "Seasonal Event Hook: [Festival Name 2026] की संपूर्ण व्रत कथा और पूजा विधि",
+    "Single Video Complete Narrative: [Epic Name] Full Movie | पूरी कहानी एक ही वीडियो में 🚩"
   ]
 }
