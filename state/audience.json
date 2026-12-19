@@ -1,54 +1,46 @@
 {
-  "at": "2026-12-18T12:40:08.712Z",
+  "at": "2026-12-19T05:01:01.584Z",
   "channels": [
-    "Mystery of the World",
-    "Anant Gatha",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Shri Leela Charitam"
+    "Sanatan Divya Katha",
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$"
   ],
   "wants": [
     {
-      "topic": "Neem Karoli Baba Miracles & Modern Avatar Stories",
-      "evidence": "Anant Gatha scored 35.39x and 19.06x normal views (over 16M total views) on Hanuman Ansh Avtar / Neem Karoli Baba full stories.",
+      "topic": "Deities disguised as poor laborers or servants helping humble devotees",
+      "evidence": "Maa Durga as laborer in field (vsNormal 14.69), Hanuman Ji as laborer in dry field (vsNormal 18.36), Maa Durga sweeping a poor man's hut (vsNormal 7.63)",
       "strength": 10
     },
     {
-      "topic": "Emotional Shiva Folk Leelas & Human Disguise Stories",
-      "evidence": "Shri Leela Charitam generated 8.9M and 3.1M views (17.78x and 14.25x performance) with stories of Mahadev disguised in humble human settings (e.g. Yamraj, sweeping broom).",
-      "strength": 10
-    },
-    {
-      "topic": "Obscure Rishi Stories & Purana Rahasya (e.g., Markandeya Purana)",
-      "evidence": "Mystery of the World hit 16.79x normal (1.2M views) on Markandeya Purana & Indra's wife story, outperforming their median significantly.",
+      "topic": "Rich vs. Poor family drama with divine intervention (Arrogant Jethani vs. Devoted Bahu)",
+      "evidence": "Mata Lakshmi leaving rich Jethani's palace for poor Bahu's kheer (vsNormal 4.26), Lakshmi vs Daridrata trial on Diwali (vsNormal 34.68)",
       "strength": 9
     },
     {
-      "topic": "Complete Ekadashi & Festival Vrat Kathas with Puja Vidhi",
-      "evidence": "FaKT Pauranik Katha achieved massive spikes on Devuthani Ekadashi (51.53x, 1.4M views) and Utpanna Ekadashi (30.22x).",
-      "strength": 9
+      "topic": "Mahadev stepping in to protect devotees against death/Yamraj or emotional bond with Nandi",
+      "evidence": "Mahadev standing against Yamdoot at midnight (vsNormal 9.94), Nandi's action making Mahadev cry (vsNormal 4.23)",
+      "strength": 8
     },
     {
-      "topic": "Cosmic Origin Mysteries of Tridev (Devi Bhagavat / Purana Rahasya)",
-      "evidence": "Kalyug Rahasya reached 4.83x and 4.62x normal views with titles explaining the real parents and origin of Brahma, Vishnu, and Mahesh.",
+      "topic": "Specific festival-tied Vrat Kathas with dramatic storytelling",
+      "evidence": "Kalashtami Vrat Katha (vsNormal 14.91), Diwali Lakshmi-Daridrata Katha (vsNormal 34.68)",
       "strength": 8
     }
   ],
   "gaps": [
-    "Deep textual narrative breakdowns of lesser-known Puranas (like Markandeya Purana or Devi Bhagavat) beyond basic surface stories.",
-    "Cinematic long-form 'Full Movie' style compilations focused on 20th-century saints connected to traditional deities.",
-    "High-emotion storytelling depicting Mahadev's direct intervention in common domestic life scenarios."
+    "Dramatized narrative-driven Vrat Kathas instead of plain ritualistic recitations",
+    "Deeply emotional, story-led miracles of regional/lesser-focused deities (e.g., Kal Bhairav, Skanda) focused on real-life poverty and suffering"
   ],
   "saturated": [
-    "Sita Agni Pariksha and Earth immersion stories (Mystery of the World video performed at 0.02x normal).",
-    "Krishna's birth in Devaki's cell / basic Krishna Leela (performed at 0.01x normal).",
-    "Standard Chanakya and Chandragupta political history documentaries (performed at 0.19x normal).",
-    "Basic/routine Govardhan Puja and Bhai Dooj stories (performed at 0.07x-0.09x normal)."
+    "Generic Vastu tips and kitchen item remedies (e.g., 'रसोई की 5 चीजे दूसरों को देने से...')",
+    "Generic philosophical questions without a dramatic story arc ('भगवान परीक्षा क्यों लेते हैं?')",
+    "Generic short-form AI facts or humorous mythological shorts with English titles"
   ],
   "title_patterns": [
-    "Shock/Curiosity Emotional Leela Hook: 'जब [Person/Disguise] ने किया [Unusual Action] 😱 फिर जो हुआ... | [Deity] Katha'",
-    "Purana Secret Disclosure: '[Rishi/Deity] ने खोले [Purana Name] के महारहस्य | संपूर्ण [Topic] कथा'",
-    "Cosmological Origin Question: '[Tridev/Deity] की उत्पत्ति कैसे हुई? [Name] के असली माता-पिता कौन हैं? [Scripture] का रहस्य!'",
-    "Search & Date Optimized Vrat Title: '[Ekadashi/Festival Name] Vrat Katha ~ संपूर्ण कथा पूजा विधि नियम'"
+    "गरीब [भक्त/महिला] के [खेत/घर] में मजदूर/झाड़ू लगाने आईं [देवी/देवता] 😱🙏 | [Story Name]",
+    "आखिर क्यों [देवता] ने [अमीर रिश्तेदार] को छोड़ [गरीब भक्त] के घर [चमत्कार किया]?",
+    "आधी रात को [संकट/यमदूत] पहुँचा, पर सामने स्वयं [महादेव] को देख..."
   ]
 }
