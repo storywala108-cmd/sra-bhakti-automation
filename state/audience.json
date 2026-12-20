@@ -1,48 +1,53 @@
 {
-  "at": "2026-12-20T12:07:22.985Z",
+  "at": "2026-12-20T17:16:59.439Z",
   "channels": [
-    "Kahani Samrat",
-    "Mystery of the World",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Shri Leela Charitam"
+    "Sanatan Divya Katha",
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$"
   ],
   "wants": [
     {
-      "topic": "Mahadev performing humble physical labor/domestic tasks disguised to protect innocent devotees",
-      "evidence": "Shri Leela Charitam videos (sweeping floor vs Yamraj: 17.44x, carrying firewood for blind old woman: 16.52x, broom chasing story: 14.56x) and Kahani Samrat (Mahadev cleaning/sweeping vs Yamraj: 13.73x)",
+      "topic": "Gods taking disguises as laborers or helpers to secretly help poor devotees",
+      "evidence": "Top performing videos across channels: 'गरीब लड़की के खेत में मजदूर बनकर आईं माता रानी' (14.32x), 'मज़दूर बनकर आए हनुमान जी!' (17.63x), 'गरीब विधवा के घर चक्की चला रही थीं माँ दुर्गा' (4.95x).",
       "strength": 10
     },
     {
-      "topic": "Timely Ekadashi and seasonal Vrat Kathas with complete Puja Vidhi",
-      "evidence": "FaKT Pauranik Katha's Devuthani Ekadashi (65.96x), Utpanna Ekadashi (36.61x), and Kartik Purnima (25.26x)",
+      "topic": "Deities protecting devotees against Yamraj or extreme peril",
+      "evidence": "'आधी रात को यमदूत पहुँचा वृद्ध के प्राण लेने, पर सामने स्वयं महादेव को देख काँप उठा!' (9.58x vsNormal).",
       "strength": 9
     },
     {
-      "topic": "Cosmic origins of Trideva (Brahma, Vishnu, Shiva) and lesser-known Puranic secrets",
-      "evidence": "Kalyug Rahasya's videos on Trideva origins via Devi Bhagwat Purana (4.71x, 4.52x) and Hayagriva Avatar (3.94x)",
+      "topic": "Rich vs Poor / Arrogant relative vs Humble devotee moral kathas with Laxmi/Durga intervention",
+      "evidence": "'दिवाली की रात माता लक्ष्मी और दरिद्रता की परीक्षा' (34.66x), 'अमीर जेठानी का महल छोड़ गरीब बहू के घर बनाई खीर' (4.31x).",
+      "strength": 9
+    },
+    {
+      "topic": "Emotional stories of Mahadev, Parvati, and Nandi showing deep divine compassion",
+      "evidence": "'नंदी ने ऐसा क्या किया कि महादेव की आँखों से आँसू बह निकले?' (3.49x), 'महादेव और माँ पार्वती ने बचाई इस गरीब बहन की सूनी गोद' (6.55x).",
       "strength": 8
     },
     {
-      "topic": "Lesser-known Markandeya Purana chapters involving Rishis and Apsaras",
-      "evidence": "Mystery of the World's Rishi Markandeya & Indra's wife (17.3x) and Rishi Durvasa & Apsara Vapu Part 2 (5.55x)",
-      "strength": 8
+      "topic": "Specific day count Vrat Kathas focused on poverty removal",
+      "evidence": "'11 बुधवार व्रत कथा - गरीब से गरीब भक्त की झोली भर देते हैं गणेश जी' (6.24x), '21 शुक्रवार की कथा' (2.68x).",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Detailed chapter-by-chapter Puranic deep dives (e.g. Markandeya Purana, Devi Bhagwat Purana) narrated as dramatic episodic stories rather than brief summaries",
-    "Humorous yet deeply emotional encounters between innocent rural folk (elderly women/simple villagers) and disguises of Bholenath"
+    "Deeply emotional narrative kathas for lesser-covered deities like Kartikeya (Skanda) or Nandi with rich character-driven storytelling.",
+    "Kathas resolving specific social/family distress (childlessness, poverty, injustice by relatives) through direct divine intervention rather than dry ritualistic recitations."
   ],
   "saturated": [
-    "Basic Ramayana events like Sita's Agni Pariksha and merging into Earth (vsNormal 0.02)",
-    "Standard Krishna Janm in Kansa's dungeon outside of Janmashtami season (vsNormal 0.01)",
-    "Generic high-level Shiva-Shakti summaries without specific intriguing narrative hooks (vsNormal 0.01)",
-    "Generic moral fables like Seth turning away Mata Lakshmi (vsNormal 0.34)"
+    "Generic Vastu tips and ritualistic rules (e.g. 'रसोई की 5 चीजे', vsNormal 0.02).",
+    "Dry calendar Vrat Kathas lacking narrative drama (e.g. 'धनु संक्रांति व्रत कथा', vsNormal 0.55).",
+    "Abstract philosophical topics without character story arcs (e.g. 'भगवान भक्तों की परीक्षा क्यों लेते हैं', vsNormal 0.0).",
+    "Forced humor or modern comedy twists on deities (e.g. 'महादेव के खेत में गणेश जी की रसोई 😂', vsNormal 0.04)."
   ],
   "title_patterns": [
-    "जब [Yamraj/Villain] [Action] पहुँचे, तो स्वयं [God] को [Surprising Action] देख दंग रह गए! 😱 फिर क्या हुआ...",
-    "[Innocent Person/अम्मा] ने [God] को ही [Chor/Misunderstanding] समझकर [Broom/Rope Action]! 😱 फिर जो हुआ!",
-    "🔱 [Trideva/Vishnu] की उत्पत्ति कैसे हुई? [Brahma, Vishnu, Mahesh] के असली माता-पिता कौन हैं? [Purana Name] का रहस्य!",
-    "[Festival Name] Vrat Katha [Year] ~ [Festival] की कहानी ~ पूजा विधि नियम ~ संपूर्ण कथा"
+    "गरीब [Devotee/Relation] के [Place] में [Work/Disguise] बनकर आए/आईं [Deity]! फिर हुआ चमत्कार 😱🙏",
+    "आखिर क्यों [Deity] ने अमीर [Relative 1] का महल छोड़ गरीब [Relative 2] के घर [Action]?",
+    "आधी रात को [Danger] पहुँचा, पर सामने स्वयं [Deity] को देख काँप उठा! फिर जो हुआ...",
+    "[X Number] [Day/Vrat] कथा | गरीब से गरीब भक्त की झोली भर देते हैं [Deity]"
   ]
 }
