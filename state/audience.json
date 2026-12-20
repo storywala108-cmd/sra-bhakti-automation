@@ -1,54 +1,48 @@
 {
-  "at": "2026-12-19T11:59:43.777Z",
+  "at": "2026-12-20T12:07:22.985Z",
   "channels": [
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "FaKT Dharmik Katha",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films"
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Shri Leela Charitam"
   ],
   "wants": [
     {
-      "topic": "Deathbed revelations and secret character dialogues in Ramayana/Mahabharata",
-      "evidence": "Fakt Mahadev's video 'मरते हुए रावण ने मंदोदरी से कहा...' generated 15.42x normal views with over 108k views/day.",
+      "topic": "Mahadev performing humble physical labor/domestic tasks disguised to protect innocent devotees",
+      "evidence": "Shri Leela Charitam videos (sweeping floor vs Yamraj: 17.44x, carrying firewood for blind old woman: 16.52x, broom chasing story: 14.56x) and Kahani Samrat (Mahadev cleaning/sweeping vs Yamraj: 13.73x)",
       "strength": 10
     },
     {
-      "topic": "Scriptural riddles and paradoxical questions about mythological figures",
-      "evidence": "Fakt Mahadev's video 'दिन में बहन रात को नारी...' generated 13.78x normal views with 4.2M+ views.",
+      "topic": "Timely Ekadashi and seasonal Vrat Kathas with complete Puja Vidhi",
+      "evidence": "FaKT Pauranik Katha's Devuthani Ekadashi (65.96x), Utpanna Ekadashi (36.61x), and Kartik Purnima (25.26x)",
       "strength": 9
     },
     {
-      "topic": "Timed seasonal Vrat Kathas (Vivah Panchami, Amla Navami, Tulsi Vivah, Diwali)",
-      "evidence": "Gyan Adhyatmik Katha and FaKT Dharmik Katha videos on Vivah Panchami (7.29x), Diwali (6.26x), and Dhanteras (5.44x) heavily over-performed.",
-      "strength": 9
-    },
-    {
-      "topic": "Complete long-form epic compilations in a single video ('Full Movie' format)",
-      "evidence": "Rasiya Films' 'Ramayana Full Movie | रामायण की पूरी कहानी एक ही फिल्म में' achieved 18.56x normal views.",
+      "topic": "Cosmic origins of Trideva (Brahma, Vishnu, Shiva) and lesser-known Puranic secrets",
+      "evidence": "Kalyug Rahasya's videos on Trideva origins via Devi Bhagwat Purana (4.71x, 4.52x) and Hayagriva Avatar (3.94x)",
       "strength": 8
     },
     {
-      "topic": "Life-changing turning points of saints and sages (e.g., Tulsidas & Ratnavali)",
-      "evidence": "Fakt Mahadev's Tulsidas detachment story reached 3.19x normal views (1.5M total views).",
-      "strength": 7
+      "topic": "Lesser-known Markandeya Purana chapters involving Rishis and Apsaras",
+      "evidence": "Mystery of the World's Rishi Markandeya & Indra's wife (17.3x) and Rishi Durvasa & Apsara Vapu Part 2 (5.55x)",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Deep mystery-driven analysis of scriptural secrets and lesser-known character dynamics rather than basic retellings.",
-    "Comprehensive single-video compilations of entire epics instead of fragmented multi-part episodes that lose viewer interest.",
-    "Early release of upcoming niche Vrat Kathas (like Vivah Panchami and Amla Navami) complete with exact timing and Vidhi before major channels post."
+    "Detailed chapter-by-chapter Puranic deep dives (e.g. Markandeya Purana, Devi Bhagwat Purana) narrated as dramatic episodic stories rather than brief summaries",
+    "Humorous yet deeply emotional encounters between innocent rural folk (elderly women/simple villagers) and disguises of Bholenath"
   ],
   "saturated": [
-    "Generic Sita Dasharath Pind Daan retellings during Pitru Paksha without a mystery hook (vsNormal 0.03).",
-    "Standard multi-part episodic Mahabharata origins (e.g., Bhishma/Ganga Part 1 without an intriguing angle, vsNormal 0.10).",
-    "Repeated live streams using identical non-descriptive titles (e.g., generic Shiv Mahapuran live streams dropping to vsNormal 0.50).",
-    "Late or un-angled Navratri day-by-day Katha uploads."
+    "Basic Ramayana events like Sita's Agni Pariksha and merging into Earth (vsNormal 0.02)",
+    "Standard Krishna Janm in Kansa's dungeon outside of Janmashtami season (vsNormal 0.01)",
+    "Generic high-level Shiva-Shakti summaries without specific intriguing narrative hooks (vsNormal 0.01)",
+    "Generic moral fables like Seth turning away Mata Lakshmi (vsNormal 0.34)"
   ],
   "title_patterns": [
-    "Mystery/Secret Hook: [Character A] ने [Character B] से क्या कहा/मेरे सबसे बड़े शत्रु ये थे 😱",
-    "Riddle/Paradox Hook: [Story Context] | वह कौन सी स्त्री है / यह राज़ क्या है?",
-    "Seasonal Event Hook: [Festival Name 2026] की संपूर्ण व्रत कथा और पूजा विधि",
-    "Single Video Complete Narrative: [Epic Name] Full Movie | पूरी कहानी एक ही वीडियो में 🚩"
+    "जब [Yamraj/Villain] [Action] पहुँचे, तो स्वयं [God] को [Surprising Action] देख दंग रह गए! 😱 फिर क्या हुआ...",
+    "[Innocent Person/अम्मा] ने [God] को ही [Chor/Misunderstanding] समझकर [Broom/Rope Action]! 😱 फिर जो हुआ!",
+    "🔱 [Trideva/Vishnu] की उत्पत्ति कैसे हुई? [Brahma, Vishnu, Mahesh] के असली माता-पिता कौन हैं? [Purana Name] का रहस्य!",
+    "[Festival Name] Vrat Katha [Year] ~ [Festival] की कहानी ~ पूजा विधि नियम ~ संपूर्ण कथा"
   ]
 }
