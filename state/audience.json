@@ -1,48 +1,48 @@
 {
-  "at": "2026-12-21T15:11:22.799Z",
+  "at": "2026-12-21T21:02:43.365Z",
   "channels": [
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "FaKT Dharmik Katha",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films"
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Shri Leela Charitam"
   ],
   "wants": [
     {
-      "topic": "Life lessons and moral dilemmas of mythological figures",
-      "evidence": "High performance of 'Fakt Mahadev' videos exploring Ravana's secrets or Tulsidas's personal life choices.",
-      "strength": 9
-    },
-    {
-      "topic": "Riddles and mysterious questions about deities",
-      "evidence": "The massive viral success of 'Din mein behen raat ko nari' (Mahabharata riddle) on Fakt Mahadev.",
+      "topic": "Mahadev (Shiva) Leela involving humble devotees",
+      "evidence": "Shri Leela Charitam and Kahani Samrat videos featuring Shiva doing manual labor or interacting with elderly women consistently hit >13x vsNormal.",
       "strength": 10
     },
     {
-      "topic": "Festival-specific Vrat Kathas (Vrat-centric storytelling)",
-      "evidence": "Consistent high performance of Diwali, Dhanteras, and Sharad Purnima stories across multiple channels.",
+      "topic": "Ekadashi Vrat Katha with ritual instructions",
+      "evidence": "FaKT Pauranik Katha's high performance on Ekadashi specific content shows a demand for actionable religious ritual guides.",
+      "strength": 9
+    },
+    {
+      "topic": "Puranic deep-dives into specific Rishi/Devta interactions",
+      "evidence": "Mystery of the World's performance on Markandeya Purana and Durvasa Muni stories.",
       "strength": 8
     },
     {
-      "topic": "Full-length episodic summaries or 'Full Movie' style compilations",
-      "evidence": "Rasiya Films' high vsNormal on 'Ramayana Full Movie' and 'Moral Story' compilations.",
-      "strength": 7
+      "topic": "Origin stories of the Trinity (Brahma, Vishnu, Mahesh)",
+      "evidence": "Kalyug Rahasya's high engagement on 'Who are the parents of the Trinity' videos.",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Deep-dive psychological reasoning behind controversial mythological actions (e.g., why Sita performed Dasharatha's Pind Daan).",
-    "Clearer connections between ancient mythological events and modern-day life struggles.",
-    "Higher production quality 'AI-assisted' visual storytelling for lesser-known Puranic characters."
+    "Clearer distinctions between Puranic scripture and folk-tales (lok-katha), as viewers often confuse the two.",
+    "Detailed 'Puja Vidhi' (ritual steps) for lesser-known Ekadashis that aren't just generic summaries.",
+    "Visual storytelling that avoids repetitive stock footage; viewers prefer distinct character portrayals."
   ],
   "saturated": [
-    "Generic 'Shiv Mahapuran' live streams (unless featuring specific high-profile narrators like Pradeep Mishra).",
-    "Repetitive, basic 'Ahoi Ashtami' or 'Ekadashi' story retellings without a unique angle or visual hook.",
-    "Standard, non-narrative Puranic recitations that lack a 'mystery' or 'lesson' framing."
+    "Generic 'Bhai Dooj' or 'Govardhan Puja' stories (these perform poorly likely due to extreme competition on festival dates).",
+    "Basic 'Ramayana' summaries (unless they focus on a very obscure, specific incident).",
+    "General 'Krishna Janm' (Birth) stories which are heavily saturated."
   ],
   "title_patterns": [
-    "The 'Secret/Hidden Truth' hook: 'Marte hue Ravan ne Mandodari se kaha...'",
-    "The 'Riddle/Question' hook: 'Woh kaun si stri hai...'",
-    "The 'Festival + Vrat Katha' combo: 'Festival Name + Vrat Katha + Puja Vidhi'",
-    "The 'Shock/Emoji' factor: Using emojis like 😱 or 🚩 to signal emotional or epic content."
+    "Use of high-shock emojis (😱, 🔱, 👻) combined with a 'reversal of roles' hook (e.g., God doing manual labor for a devotee).",
+    "Direct questions in the title that challenge common knowledge (e.g., 'Who are the parents of the Trinity?').",
+    "Combining 'Miracle' (Chamatkar) with 'Scripture Name' (e.g., 'Markandeya Purana') to establish authority and intrigue.",
+    "Mentioning specific dates or years (e.g., '2026') to signal current utility and relevance."
   ]
 }
