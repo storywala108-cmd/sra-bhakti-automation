@@ -1,53 +1,48 @@
 {
-  "at": "2026-12-20T17:16:59.439Z",
+  "at": "2026-12-21T15:11:22.799Z",
   "channels": [
-    "Sanatan Divya Katha",
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$"
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "FaKT Dharmik Katha",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Gods taking disguises as laborers or helpers to secretly help poor devotees",
-      "evidence": "Top performing videos across channels: 'गरीब लड़की के खेत में मजदूर बनकर आईं माता रानी' (14.32x), 'मज़दूर बनकर आए हनुमान जी!' (17.63x), 'गरीब विधवा के घर चक्की चला रही थीं माँ दुर्गा' (4.95x).",
+      "topic": "Life lessons and moral dilemmas of mythological figures",
+      "evidence": "High performance of 'Fakt Mahadev' videos exploring Ravana's secrets or Tulsidas's personal life choices.",
+      "strength": 9
+    },
+    {
+      "topic": "Riddles and mysterious questions about deities",
+      "evidence": "The massive viral success of 'Din mein behen raat ko nari' (Mahabharata riddle) on Fakt Mahadev.",
       "strength": 10
     },
     {
-      "topic": "Deities protecting devotees against Yamraj or extreme peril",
-      "evidence": "'आधी रात को यमदूत पहुँचा वृद्ध के प्राण लेने, पर सामने स्वयं महादेव को देख काँप उठा!' (9.58x vsNormal).",
-      "strength": 9
-    },
-    {
-      "topic": "Rich vs Poor / Arrogant relative vs Humble devotee moral kathas with Laxmi/Durga intervention",
-      "evidence": "'दिवाली की रात माता लक्ष्मी और दरिद्रता की परीक्षा' (34.66x), 'अमीर जेठानी का महल छोड़ गरीब बहू के घर बनाई खीर' (4.31x).",
-      "strength": 9
-    },
-    {
-      "topic": "Emotional stories of Mahadev, Parvati, and Nandi showing deep divine compassion",
-      "evidence": "'नंदी ने ऐसा क्या किया कि महादेव की आँखों से आँसू बह निकले?' (3.49x), 'महादेव और माँ पार्वती ने बचाई इस गरीब बहन की सूनी गोद' (6.55x).",
+      "topic": "Festival-specific Vrat Kathas (Vrat-centric storytelling)",
+      "evidence": "Consistent high performance of Diwali, Dhanteras, and Sharad Purnima stories across multiple channels.",
       "strength": 8
     },
     {
-      "topic": "Specific day count Vrat Kathas focused on poverty removal",
-      "evidence": "'11 बुधवार व्रत कथा - गरीब से गरीब भक्त की झोली भर देते हैं गणेश जी' (6.24x), '21 शुक्रवार की कथा' (2.68x).",
+      "topic": "Full-length episodic summaries or 'Full Movie' style compilations",
+      "evidence": "Rasiya Films' high vsNormal on 'Ramayana Full Movie' and 'Moral Story' compilations.",
       "strength": 7
     }
   ],
   "gaps": [
-    "Deeply emotional narrative kathas for lesser-covered deities like Kartikeya (Skanda) or Nandi with rich character-driven storytelling.",
-    "Kathas resolving specific social/family distress (childlessness, poverty, injustice by relatives) through direct divine intervention rather than dry ritualistic recitations."
+    "Deep-dive psychological reasoning behind controversial mythological actions (e.g., why Sita performed Dasharatha's Pind Daan).",
+    "Clearer connections between ancient mythological events and modern-day life struggles.",
+    "Higher production quality 'AI-assisted' visual storytelling for lesser-known Puranic characters."
   ],
   "saturated": [
-    "Generic Vastu tips and ritualistic rules (e.g. 'रसोई की 5 चीजे', vsNormal 0.02).",
-    "Dry calendar Vrat Kathas lacking narrative drama (e.g. 'धनु संक्रांति व्रत कथा', vsNormal 0.55).",
-    "Abstract philosophical topics without character story arcs (e.g. 'भगवान भक्तों की परीक्षा क्यों लेते हैं', vsNormal 0.0).",
-    "Forced humor or modern comedy twists on deities (e.g. 'महादेव के खेत में गणेश जी की रसोई 😂', vsNormal 0.04)."
+    "Generic 'Shiv Mahapuran' live streams (unless featuring specific high-profile narrators like Pradeep Mishra).",
+    "Repetitive, basic 'Ahoi Ashtami' or 'Ekadashi' story retellings without a unique angle or visual hook.",
+    "Standard, non-narrative Puranic recitations that lack a 'mystery' or 'lesson' framing."
   ],
   "title_patterns": [
-    "गरीब [Devotee/Relation] के [Place] में [Work/Disguise] बनकर आए/आईं [Deity]! फिर हुआ चमत्कार 😱🙏",
-    "आखिर क्यों [Deity] ने अमीर [Relative 1] का महल छोड़ गरीब [Relative 2] के घर [Action]?",
-    "आधी रात को [Danger] पहुँचा, पर सामने स्वयं [Deity] को देख काँप उठा! फिर जो हुआ...",
-    "[X Number] [Day/Vrat] कथा | गरीब से गरीब भक्त की झोली भर देते हैं [Deity]"
+    "The 'Secret/Hidden Truth' hook: 'Marte hue Ravan ne Mandodari se kaha...'",
+    "The 'Riddle/Question' hook: 'Woh kaun si stri hai...'",
+    "The 'Festival + Vrat Katha' combo: 'Festival Name + Vrat Katha + Puja Vidhi'",
+    "The 'Shock/Emoji' factor: Using emojis like 😱 or 🚩 to signal emotional or epic content."
   ]
 }
