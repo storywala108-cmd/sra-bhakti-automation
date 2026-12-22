@@ -1,65 +1,47 @@
 {
-  "at": "2026-12-22T13:57:21.155Z",
+  "at": "2026-12-22T23:05:29.584Z",
   "channels": [
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "FaKT Dharmik Katha",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films"
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha",
+    "Shri Leela Charitam"
   ],
   "wants": [
     {
-      "topic": "Festival‑specific katha with detailed ritual steps (Diwali, Dhanteras, Sharad Purnima, Amla Navami, Tulsi Vivah)",
-      "evidence": "Gyan Adhyatmik Katha – Diwali Katha (vsNormal 5.62), Dhanteras Katha (4.9), Sharad Purnima Katha (4.53); FaKT Dharmik Katha – Amla Navami (4.76), Tulsi Vivah (4.5)",
-      "strength": 9
-    },
-    {
-      "topic": "Mythological love/ marriage narratives (Ram‑Sita, Tulsi‑Mata, divine couples)",
-      "evidence": "FaKT Dharmik Katha – Ram Sita Vivah Panchami 2026 (vsNormal 5.27); Tulsi Mata Katha (4.5)",
-      "strength": 8
-    },
-    {
-      "topic": "Unconventional antagonist perspectives (Ravana’s last words, Mahabharat’s hidden sister story)",
-      "evidence": "FaKT MAHADEV – “Mahabharat. दिन में बहन रात को नारी…” (vsNormal 13.82); “मरते हुए रावण ने मंदोदरी से कहा…” (vsNormal 8.8)",
+      "topic": "Mahadev's humble down-to-earth leela with naive elderly devotees (e.g. Shiva sweeping floors, gathering firewood, or getting scolded by an old woman)",
+      "evidence": "Shri Leela Charitam's videos with vsNormal 17.08, 14.93, 11.46; Kahani Samrat's videos with vsNormal 13.32, 6.33.",
       "strength": 10
     },
     {
-      "topic": "Live interactive Shiv‑Mahapuran sessions with Q&A",
-      "evidence": "Pradeep Mishra Live – multiple live streams (vsNormal 3.69, 3.18, 1.86) and repeated viewer re‑watch pattern",
-      "strength": 7
-    },
-    {
-      "topic": "Modern moral‑story retellings that tie myth to everyday lessons",
-      "evidence": "Rasiya Films – “From Street Vendor to Business King” (vsNormal 73.3), “From Drought‑Stricken Fields…” (vsNormal 43.19)",
+      "topic": "Less-known provocative or controversial stories from Markandeya Puran (Rishis, Apsaras, Gods)",
+      "evidence": "Mystery of the World's 'Rishi Markandeya ne Indra ki patni ke sath...' (vsNormal 18.02) and Durvasa/Apsara Vapu (vsNormal 5.6).",
       "strength": 9
     },
     {
-      "topic": "Series/Part 2 requests for popular katha (e.g., Ram‑Sita Vivah Part 2, Sharad Purnima Series)",
-      "evidence": "Consistently high vsNormal for first‑run festival katha suggests audience will seek continuations; no existing Part 2 videos in data",
+      "topic": "Cosmic creation secrets & the origins/parents of Brahma, Vishnu, and Mahesh according to Devi Bhagavata Puran",
+      "evidence": "Kalyug Rahasya's videos on Trimurti origins consistently scoring vsNormal 4.18 - 4.33.",
+      "strength": 8
+    },
+    {
+      "topic": "Specific Ekadashi Vrat Kathas timed with puja vidhi and rules",
+      "evidence": "FaKT Pauranik Katha's Devuthani (vsNormal 9.1), Mokshada (vsNormal 6.11), and Utpanna Ekadashi (vsNormal 4.77).",
       "strength": 7
     }
   ],
   "gaps": [
-    "Step‑by‑step puja guides (ingredients, timing, mantras) for each festival – viewers often ask “how exactly do we perform the puja?”",
-    "Symbolism and deeper meaning behind mythic events – comments like “explain why Lakshmi appears on Diwali” are missing",
-    "Comparative versions of the same story (regional variations, Sanskrit vs. folk) – audience wants “different tellings of the same katha”",
-    "Short, bite‑size videos (<5 min) for mobile consumption – current top videos are >10 min",
-    "English/Hinglish subtitles for non‑native Hindi speakers – requested in comments on live streams",
-    "Higher production value (animation, sound design) for epic narratives – viewers note “the audio is flat”"
+    "In-depth episodic coverage of specific Purans (like Markandeya Puran and Devi Bhagavata Puran) beyond surface-level summaries.",
+    "Stories exploring the cosmic lineage and parentage of major deities backed by text citations rather than clickbait alone."
   ],
   "saturated": [
-    "Generic “Ramayan Full Movie” uploads without unique commentary or editing",
-    "Broad “Mahabharat” retellings that repeat well‑known plot points",
-    "Plain festival katha without a fresh angle (e.g., “Diwali Ki Katha” repeated yearly with same script)"
+    "Standard Ramayana and Mahabharata events with no new angle (e.g. Krishna's birth in prison, Sita's Agni Pariksha, both performing poorly at vsNormal 0.02).",
+    "Generic social family drama dressed up as devotional tales (e.g. husband leaving on wedding night at vsNormal 0.02).",
+    "Basic/routine festival recitations without a compelling question hook (e.g. generic Bhai Dooj or Govardhan Puja kathas at vsNormal 0.01-0.02)."
   ],
   "title_patterns": [
-    "\"[Festival/Deity] Katha | [Festival] Story in Hindi\"",
-    "\"[Festival] Vrat Katha | [Year]\"",
-    "\"[Mythical Character] Story | Moral Lesson\"",
-    "\"Live | Shiv Mahapuran Katha | [Host]\"",
-    "\"[Mythic Event] Part 2 | [Year]\"",
-    "\"[Motivational Story] | Full AI Movie\"",
-    "\"[Character] Explained: Why …?\"",
-    "\"[Festival] Katha | Step‑by‑Step Puja Guide\""
+    "Shock / Paradox Hook: 'जब [Situation], तो स्वयं [Deity] को [Unusual Action] देख दंग रह गए! 😱'",
+    "Provocative Puranic Question: '[Rishi/Deity] ने [Target] के साथ ऐसा क्यों किया | [Purana Name]'",
+    "Cosmic Secret Question: '🔱 [Cosmic Event]? [Deity 1, 2, 3] के असली माता-पिता कौन हैं?'",
+    "Vrat + Vidhi Clarity: '[Vrat Name] Vrat Katha ~ [Name] Ki Kahani ~ पूजा विधि नियम 2026'"
   ]
 }
