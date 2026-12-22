@@ -1,48 +1,42 @@
 {
-  "at": "2026-12-21T21:02:43.365Z",
+  "at": "2026-12-22T00:32:42.343Z",
   "channels": [
-    "Kahani Samrat",
-    "Mystery of the World",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Shri Leela Charitam"
+    "Sanatan Divya Katha",
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$"
   ],
   "wants": [
     {
-      "topic": "Mahadev (Shiva) Leela involving humble devotees",
-      "evidence": "Shri Leela Charitam and Kahani Samrat videos featuring Shiva doing manual labor or interacting with elderly women consistently hit >13x vsNormal.",
+      "topic": "Divine Intervention in Poverty (Miracle Stories)",
+      "evidence": "Sanatan Divya Katha and Divya Bhakti Katha's top videos (e.g., 'Maa Durga helping poor farmer/widow') consistently show vsNormal scores above 10.0.",
       "strength": 10
     },
     {
-      "topic": "Ekadashi Vrat Katha with ritual instructions",
-      "evidence": "FaKT Pauranik Katha's high performance on Ekadashi specific content shows a demand for actionable religious ritual guides.",
+      "topic": "High-Stakes Divine Confrontation (Yamraj/Mahadev)",
+      "evidence": "Divya Bhakti Katha’s video 'Yamraj reaching to take life but seeing Mahadev' has massive engagement (586 comments).",
       "strength": 9
     },
     {
-      "topic": "Puranic deep-dives into specific Rishi/Devta interactions",
-      "evidence": "Mystery of the World's performance on Markandeya Purana and Durvasa Muni stories.",
-      "strength": 8
-    },
-    {
-      "topic": "Origin stories of the Trinity (Brahma, Vishnu, Mahesh)",
-      "evidence": "Kalyug Rahasya's high engagement on 'Who are the parents of the Trinity' videos.",
+      "topic": "Vrat Katha (Ritual-specific narratives)",
+      "evidence": "har sam katha shows consistent, high-performing engagement for specific days like Budhwar (Wednesday) and Skand Shashthi.",
       "strength": 8
     }
   ],
   "gaps": [
-    "Clearer distinctions between Puranic scripture and folk-tales (lok-katha), as viewers often confuse the two.",
-    "Detailed 'Puja Vidhi' (ritual steps) for lesser-known Ekadashis that aren't just generic summaries.",
-    "Visual storytelling that avoids repetitive stock footage; viewers prefer distinct character portrayals."
+    "Viewers are looking for more 'part 2' or continuation stories where the long-term impact of the miracle on the devotee's life is explained.",
+    "There is a lack of deep-dive explanations for why specific rituals (like Vrats) are performed beyond just the surface-level story.",
+    "Viewers often ask for specific deity-focused stories in the comments that are not addressed by current creators."
   ],
   "saturated": [
-    "Generic 'Bhai Dooj' or 'Govardhan Puja' stories (these perform poorly likely due to extreme competition on festival dates).",
-    "Basic 'Ramayana' summaries (unless they focus on a very obscure, specific incident).",
-    "General 'Krishna Janm' (Birth) stories which are heavily saturated."
+    "General Vastu tips (e.g., '5 things not to give away from kitchen') are performing poorly and are likely saturated.",
+    "Short-form AI-generated or generic 'facts' videos about mythology are losing traction compared to narrative-driven storytelling.",
+    "Basic Pitru Paksha explanations are seeing very low engagement (vsNormal 0.01)."
   ],
   "title_patterns": [
-    "Use of high-shock emojis (😱, 🔱, 👻) combined with a 'reversal of roles' hook (e.g., God doing manual labor for a devotee).",
-    "Direct questions in the title that challenge common knowledge (e.g., 'Who are the parents of the Trinity?').",
-    "Combining 'Miracle' (Chamatkar) with 'Scripture Name' (e.g., 'Markandeya Purana') to establish authority and intrigue.",
-    "Mentioning specific dates or years (e.g., '2026') to signal current utility and relevance."
+    "Use of high-stakes emojis (😱, 🙏, 🔱, 😭) combined with emotional triggers like 'गरीब' (Poor) or 'चमत्कार' (Miracle).",
+    "Direct questions or cliffhangers in the title: 'फिर जो हुआ...' (Then what happened...) or 'आखिर क्यों...' (Why exactly...).",
+    "Highlighting the deity's physical presence in a human situation: 'मज़दूर बनकर आए हनुमान जी' (Hanuman Ji came as a laborer)."
   ]
 }
