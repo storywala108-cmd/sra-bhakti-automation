@@ -1,42 +1,65 @@
 {
-  "at": "2026-12-22T00:32:42.343Z",
+  "at": "2026-12-22T13:57:21.155Z",
   "channels": [
-    "Sanatan Divya Katha",
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$"
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "FaKT Dharmik Katha",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Divine Intervention in Poverty (Miracle Stories)",
-      "evidence": "Sanatan Divya Katha and Divya Bhakti Katha's top videos (e.g., 'Maa Durga helping poor farmer/widow') consistently show vsNormal scores above 10.0.",
-      "strength": 10
-    },
-    {
-      "topic": "High-Stakes Divine Confrontation (Yamraj/Mahadev)",
-      "evidence": "Divya Bhakti Katha’s video 'Yamraj reaching to take life but seeing Mahadev' has massive engagement (586 comments).",
+      "topic": "Festival‑specific katha with detailed ritual steps (Diwali, Dhanteras, Sharad Purnima, Amla Navami, Tulsi Vivah)",
+      "evidence": "Gyan Adhyatmik Katha – Diwali Katha (vsNormal 5.62), Dhanteras Katha (4.9), Sharad Purnima Katha (4.53); FaKT Dharmik Katha – Amla Navami (4.76), Tulsi Vivah (4.5)",
       "strength": 9
     },
     {
-      "topic": "Vrat Katha (Ritual-specific narratives)",
-      "evidence": "har sam katha shows consistent, high-performing engagement for specific days like Budhwar (Wednesday) and Skand Shashthi.",
+      "topic": "Mythological love/ marriage narratives (Ram‑Sita, Tulsi‑Mata, divine couples)",
+      "evidence": "FaKT Dharmik Katha – Ram Sita Vivah Panchami 2026 (vsNormal 5.27); Tulsi Mata Katha (4.5)",
       "strength": 8
+    },
+    {
+      "topic": "Unconventional antagonist perspectives (Ravana’s last words, Mahabharat’s hidden sister story)",
+      "evidence": "FaKT MAHADEV – “Mahabharat. दिन में बहन रात को नारी…” (vsNormal 13.82); “मरते हुए रावण ने मंदोदरी से कहा…” (vsNormal 8.8)",
+      "strength": 10
+    },
+    {
+      "topic": "Live interactive Shiv‑Mahapuran sessions with Q&A",
+      "evidence": "Pradeep Mishra Live – multiple live streams (vsNormal 3.69, 3.18, 1.86) and repeated viewer re‑watch pattern",
+      "strength": 7
+    },
+    {
+      "topic": "Modern moral‑story retellings that tie myth to everyday lessons",
+      "evidence": "Rasiya Films – “From Street Vendor to Business King” (vsNormal 73.3), “From Drought‑Stricken Fields…” (vsNormal 43.19)",
+      "strength": 9
+    },
+    {
+      "topic": "Series/Part 2 requests for popular katha (e.g., Ram‑Sita Vivah Part 2, Sharad Purnima Series)",
+      "evidence": "Consistently high vsNormal for first‑run festival katha suggests audience will seek continuations; no existing Part 2 videos in data",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Viewers are looking for more 'part 2' or continuation stories where the long-term impact of the miracle on the devotee's life is explained.",
-    "There is a lack of deep-dive explanations for why specific rituals (like Vrats) are performed beyond just the surface-level story.",
-    "Viewers often ask for specific deity-focused stories in the comments that are not addressed by current creators."
+    "Step‑by‑step puja guides (ingredients, timing, mantras) for each festival – viewers often ask “how exactly do we perform the puja?”",
+    "Symbolism and deeper meaning behind mythic events – comments like “explain why Lakshmi appears on Diwali” are missing",
+    "Comparative versions of the same story (regional variations, Sanskrit vs. folk) – audience wants “different tellings of the same katha”",
+    "Short, bite‑size videos (<5 min) for mobile consumption – current top videos are >10 min",
+    "English/Hinglish subtitles for non‑native Hindi speakers – requested in comments on live streams",
+    "Higher production value (animation, sound design) for epic narratives – viewers note “the audio is flat”"
   ],
   "saturated": [
-    "General Vastu tips (e.g., '5 things not to give away from kitchen') are performing poorly and are likely saturated.",
-    "Short-form AI-generated or generic 'facts' videos about mythology are losing traction compared to narrative-driven storytelling.",
-    "Basic Pitru Paksha explanations are seeing very low engagement (vsNormal 0.01)."
+    "Generic “Ramayan Full Movie” uploads without unique commentary or editing",
+    "Broad “Mahabharat” retellings that repeat well‑known plot points",
+    "Plain festival katha without a fresh angle (e.g., “Diwali Ki Katha” repeated yearly with same script)"
   ],
   "title_patterns": [
-    "Use of high-stakes emojis (😱, 🙏, 🔱, 😭) combined with emotional triggers like 'गरीब' (Poor) or 'चमत्कार' (Miracle).",
-    "Direct questions or cliffhangers in the title: 'फिर जो हुआ...' (Then what happened...) or 'आखिर क्यों...' (Why exactly...).",
-    "Highlighting the deity's physical presence in a human situation: 'मज़दूर बनकर आए हनुमान जी' (Hanuman Ji came as a laborer)."
+    "\"[Festival/Deity] Katha | [Festival] Story in Hindi\"",
+    "\"[Festival] Vrat Katha | [Year]\"",
+    "\"[Mythical Character] Story | Moral Lesson\"",
+    "\"Live | Shiv Mahapuran Katha | [Host]\"",
+    "\"[Mythic Event] Part 2 | [Year]\"",
+    "\"[Motivational Story] | Full AI Movie\"",
+    "\"[Character] Explained: Why …?\"",
+    "\"[Festival] Katha | Step‑by‑Step Puja Guide\""
   ]
 }
