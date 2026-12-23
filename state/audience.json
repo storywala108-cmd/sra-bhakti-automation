@@ -1,47 +1,43 @@
 {
-  "at": "2026-12-23T05:53:49.928Z",
+  "at": "2026-12-23T18:59:06.631Z",
   "channels": [
-    "Sanatan Divya Katha",
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba",
-    "⑱ƥѱȓãήȃ$"
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "FaKT Dharmik Katha",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Deities disguised as humble laborers or servants doing household work for poor devotees",
-      "evidence": "Hanuman Ji becoming a laborer in dry field (59.64x vsNormal), Maa Durga sweeping in a poor hut (8.16x vsNormal) & milling flour for a widow (4.59x vsNormal), Maa Laxmi mistaken for a maid (10.5x vsNormal)",
+      "topic": "Mysterious mythological riddles, obscure puzzles, and hidden secrets from Mahabharata and Ramayana",
+      "evidence": "FaKT MAHADEV's riddle video 'दिन में बहन रात को नारी...' achieved 13.74x normal views (4.5M+ views). Videos exploring secret dialogues like Ravana's deathbed revelation to Mandodari performed 7.69x better.",
       "strength": 10
     },
     {
-      "topic": "Mahadev directly confronting Yamdoot to protect aging/dying devotees",
-      "evidence": "Yamdoot coming at midnight for old man, Mahadev appearing and stopping him (32.72x vsNormal)",
+      "topic": "Timely, event-synced Vrat Kathas and Puja Vidhi right before major Hindu festivals",
+      "evidence": "Gyan Adhyatmik Katha & FaKT Dharmik Katha achieved 4.4x to 5.6x normal views on timed festival kathas (Diwali, Dhanteras, Sharad Purnima, Tulsi Vivah, Vivah Panchami).",
       "strength": 9
     },
     {
-      "topic": "Rich vs. Poor devotion contrast (Maa Laxmi rejecting arrogant wealth for pure poverty)",
-      "evidence": "Maa Laxmi leaving rich jethani's palace for poor bahu's simple kheer (4.38x vsNormal), Laxmi vs. Daridrata test story (34.66x vsNormal)",
-      "strength": 9
-    },
-    {
-      "topic": "Number-based Vrat Kathas targeting immediate life solutions",
-      "evidence": "11 Budhwar Vrat Katha (6.1x vsNormal), 21 Somvar Pradosh Vrat Katha (5.51x vsNormal)",
+      "topic": "Cinematic side-character backstories and sacrifices narrated as full animated/AI movies",
+      "evidence": "Rasiya Films' story of Jatayu and Sampati ('दो भाइयों का त्याग, रावण से युद्ध और मोक्ष') beat channel baseline by 20.77x.",
       "strength": 8
     }
   ],
   "gaps": [
-    "Deeply emotional, full-length narratives detailing deities performing humble acts of physical labor (sweeping, farming, grinding wheat) out of love for devotees",
-    "Dramatic, multi-part confrontations between Yamraj/Yamdoot and Mahadev or Mata Durga shielding devoted elders",
-    "Detailed Kathas highlighting the exact tests of Mata Laxmi vs. Daridrata within modern family dynamics"
+    "High-quality visual/AI animated storytelling dedicated to lesser-known character arcs (e.g., Jatayu & Sampati, Ratnavali & Tulsidas).",
+    "Detailed scripture-backed solutions to intriguing mythological riddles and paradoxes rather than clickbait without depth.",
+    "Narrative audio dramas capturing emotional deathbed confessions and secret dialogues of key Ramayana/Mahabharata characters."
   ],
   "saturated": [
-    "Generic Vastu tips and routine home remedies (e.g., '5 kitchen items causing poverty')",
-    "Plain, un-dramatized monthly/seasonal Vrat Kathas without an emotional narrative anchor (e.g., Dhanu Sankranti, Margashirsha Maas)",
-    "Gimmicky AI-generated comedy or fruit-smashing shorts involving Hindu deities"
+    "Generic, out-of-season Ekadashi Vrat Kathas posted without a compelling visual or hook.",
+    "Unedited generic live streams of Shiv Puran kathas without clear topic segmentation.",
+    "Repetitive, basic stories on standard rituals like Pitru Paksha Pind Daan or Sankashti Chaturthi without a unique narrative angle."
   ],
   "title_patterns": [
-    "गरीब [व्यक्ति] के [स्थान] में [मज़दूर/झाड़ू/चक्की] बनकर आए [भगवान/माता]! फिर हुआ चमत्कार 😱🙏",
-    "आधी रात को यमदूत पहुँचा [भक्त] के प्राण लेने, पर सामने स्वयं [भगवान] को देख काँप उठा!",
-    "आखिर क्यों [भगवान] ने अमीर [रिश्ता] का महल छोड़ गरीब [रिश्ता] के घर बनाया [भोजन]?"
+    "Curiosity Riddle Hook: '[Mythological riddle/mystery question] | वह कौन सी स्त्री है / ये दो लोग कौन थे?'",
+    "Secret Dialogue/Dying Words: 'मरते हुए [Character A] ने [Character B] से कहा...' or '[Character A] ने [Character B] से क्या कहा...'",
+    "Festival Vrat & Ritual: '[Festival Name] की पावन/संपूर्ण कथा और पूजा विधि [Year]'",
+    "Cinematic Epic Arc: '[Character 1] और [Character 2] की संपूर्ण कथा 🙏 [Theme of sacrifice/redemption] | [Epic Name] Full Movie'"
   ]
 }
