@@ -1,47 +1,47 @@
 {
-  "at": "2026-12-22T23:05:29.584Z",
+  "at": "2026-12-23T05:53:49.928Z",
   "channels": [
-    "Kahani Samrat",
-    "Mystery of the World",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha",
-    "Shri Leela Charitam"
+    "Sanatan Divya Katha",
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba",
+    "⑱ƥѱȓãήȃ$"
   ],
   "wants": [
     {
-      "topic": "Mahadev's humble down-to-earth leela with naive elderly devotees (e.g. Shiva sweeping floors, gathering firewood, or getting scolded by an old woman)",
-      "evidence": "Shri Leela Charitam's videos with vsNormal 17.08, 14.93, 11.46; Kahani Samrat's videos with vsNormal 13.32, 6.33.",
+      "topic": "Deities disguised as humble laborers or servants doing household work for poor devotees",
+      "evidence": "Hanuman Ji becoming a laborer in dry field (59.64x vsNormal), Maa Durga sweeping in a poor hut (8.16x vsNormal) & milling flour for a widow (4.59x vsNormal), Maa Laxmi mistaken for a maid (10.5x vsNormal)",
       "strength": 10
     },
     {
-      "topic": "Less-known provocative or controversial stories from Markandeya Puran (Rishis, Apsaras, Gods)",
-      "evidence": "Mystery of the World's 'Rishi Markandeya ne Indra ki patni ke sath...' (vsNormal 18.02) and Durvasa/Apsara Vapu (vsNormal 5.6).",
+      "topic": "Mahadev directly confronting Yamdoot to protect aging/dying devotees",
+      "evidence": "Yamdoot coming at midnight for old man, Mahadev appearing and stopping him (32.72x vsNormal)",
       "strength": 9
     },
     {
-      "topic": "Cosmic creation secrets & the origins/parents of Brahma, Vishnu, and Mahesh according to Devi Bhagavata Puran",
-      "evidence": "Kalyug Rahasya's videos on Trimurti origins consistently scoring vsNormal 4.18 - 4.33.",
-      "strength": 8
+      "topic": "Rich vs. Poor devotion contrast (Maa Laxmi rejecting arrogant wealth for pure poverty)",
+      "evidence": "Maa Laxmi leaving rich jethani's palace for poor bahu's simple kheer (4.38x vsNormal), Laxmi vs. Daridrata test story (34.66x vsNormal)",
+      "strength": 9
     },
     {
-      "topic": "Specific Ekadashi Vrat Kathas timed with puja vidhi and rules",
-      "evidence": "FaKT Pauranik Katha's Devuthani (vsNormal 9.1), Mokshada (vsNormal 6.11), and Utpanna Ekadashi (vsNormal 4.77).",
-      "strength": 7
+      "topic": "Number-based Vrat Kathas targeting immediate life solutions",
+      "evidence": "11 Budhwar Vrat Katha (6.1x vsNormal), 21 Somvar Pradosh Vrat Katha (5.51x vsNormal)",
+      "strength": 8
     }
   ],
   "gaps": [
-    "In-depth episodic coverage of specific Purans (like Markandeya Puran and Devi Bhagavata Puran) beyond surface-level summaries.",
-    "Stories exploring the cosmic lineage and parentage of major deities backed by text citations rather than clickbait alone."
+    "Deeply emotional, full-length narratives detailing deities performing humble acts of physical labor (sweeping, farming, grinding wheat) out of love for devotees",
+    "Dramatic, multi-part confrontations between Yamraj/Yamdoot and Mahadev or Mata Durga shielding devoted elders",
+    "Detailed Kathas highlighting the exact tests of Mata Laxmi vs. Daridrata within modern family dynamics"
   ],
   "saturated": [
-    "Standard Ramayana and Mahabharata events with no new angle (e.g. Krishna's birth in prison, Sita's Agni Pariksha, both performing poorly at vsNormal 0.02).",
-    "Generic social family drama dressed up as devotional tales (e.g. husband leaving on wedding night at vsNormal 0.02).",
-    "Basic/routine festival recitations without a compelling question hook (e.g. generic Bhai Dooj or Govardhan Puja kathas at vsNormal 0.01-0.02)."
+    "Generic Vastu tips and routine home remedies (e.g., '5 kitchen items causing poverty')",
+    "Plain, un-dramatized monthly/seasonal Vrat Kathas without an emotional narrative anchor (e.g., Dhanu Sankranti, Margashirsha Maas)",
+    "Gimmicky AI-generated comedy or fruit-smashing shorts involving Hindu deities"
   ],
   "title_patterns": [
-    "Shock / Paradox Hook: 'जब [Situation], तो स्वयं [Deity] को [Unusual Action] देख दंग रह गए! 😱'",
-    "Provocative Puranic Question: '[Rishi/Deity] ने [Target] के साथ ऐसा क्यों किया | [Purana Name]'",
-    "Cosmic Secret Question: '🔱 [Cosmic Event]? [Deity 1, 2, 3] के असली माता-पिता कौन हैं?'",
-    "Vrat + Vidhi Clarity: '[Vrat Name] Vrat Katha ~ [Name] Ki Kahani ~ पूजा विधि नियम 2026'"
+    "गरीब [व्यक्ति] के [स्थान] में [मज़दूर/झाड़ू/चक्की] बनकर आए [भगवान/माता]! फिर हुआ चमत्कार 😱🙏",
+    "आधी रात को यमदूत पहुँचा [भक्त] के प्राण लेने, पर सामने स्वयं [भगवान] को देख काँप उठा!",
+    "आखिर क्यों [भगवान] ने अमीर [रिश्ता] का महल छोड़ गरीब [रिश्ता] के घर बनाया [भोजन]?"
   ]
 }
