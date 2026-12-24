@@ -1,43 +1,48 @@
 {
-  "at": "2026-12-23T18:59:06.631Z",
+  "at": "2026-12-24T05:57:18.881Z",
   "channels": [
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "FaKT Dharmik Katha",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films"
+    "Vedic charcha",
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha"
   ],
   "wants": [
     {
-      "topic": "Mysterious mythological riddles, obscure puzzles, and hidden secrets from Mahabharata and Ramayana",
-      "evidence": "FaKT MAHADEV's riddle video 'दिन में बहन रात को नारी...' achieved 13.74x normal views (4.5M+ views). Videos exploring secret dialogues like Ravana's deathbed revelation to Mandodari performed 7.69x better.",
+      "topic": "Afterlife and Post-Death Journeys",
+      "evidence": "Vedic Charcha's 'Vaitarani Nadi' video (vsNormal 19.71) and 'Chardham' travel-mythology hybrids.",
       "strength": 10
     },
     {
-      "topic": "Timely, event-synced Vrat Kathas and Puja Vidhi right before major Hindu festivals",
-      "evidence": "Gyan Adhyatmik Katha & FaKT Dharmik Katha achieved 4.4x to 5.6x normal views on timed festival kathas (Diwali, Dhanteras, Sharad Purnima, Tulsi Vivah, Vivah Panchami).",
+      "topic": "Divine Leelas involving Human Interaction",
+      "evidence": "Kahani Samrat's high-performing videos (e.g., Mahadev/Bajrangbali as humans/thieves) show a preference for relatable, emotional storytelling.",
       "strength": 9
     },
     {
-      "topic": "Cinematic side-character backstories and sacrifices narrated as full animated/AI movies",
-      "evidence": "Rasiya Films' story of Jatayu and Sampati ('दो भाइयों का त्याग, रावण से युद्ध और मोक्ष') beat channel baseline by 20.77x.",
+      "topic": "Origin Stories of Tridev and Cosmic Entities",
+      "evidence": "Kalyug Rahasya's high performance on 'Origin of Brahma, Vishnu, Mahesh' videos.",
       "strength": 8
+    },
+    {
+      "topic": "Ekadashi Vrat Kathas (Time-sensitive)",
+      "evidence": "FaKT Pauranik Katha's high vsNormal scores on Ekadashi-specific content.",
+      "strength": 9
     }
   ],
   "gaps": [
-    "High-quality visual/AI animated storytelling dedicated to lesser-known character arcs (e.g., Jatayu & Sampati, Ratnavali & Tulsidas).",
-    "Detailed scripture-backed solutions to intriguing mythological riddles and paradoxes rather than clickbait without depth.",
-    "Narrative audio dramas capturing emotional deathbed confessions and secret dialogues of key Ramayana/Mahabharata characters."
+    "Viewers often ask for 'Part 2' or 'Next Part' in comments, indicating a lack of long-form, serialized storytelling that feels complete.",
+    "Detailed, authentic rituals (Puja Vidhi) combined with the 'why' (mythological history) are often requested but rarely delivered with high production quality.",
+    "Clearer distinction between historical fact and mythological legend is frequently requested in comments to resolve confusion."
   ],
   "saturated": [
-    "Generic, out-of-season Ekadashi Vrat Kathas posted without a compelling visual or hook.",
-    "Unedited generic live streams of Shiv Puran kathas without clear topic segmentation.",
-    "Repetitive, basic stories on standard rituals like Pitru Paksha Pind Daan or Sankashti Chaturthi without a unique narrative angle."
+    "Generic Navratri or Diwali 'Pauranik Katha' videos (these often show the lowest vsNormal scores).",
+    "Basic 'Krishna Janam' or 'Ramayana' summaries which are now treated as commodity content.",
+    "Short-form 'Shiva-Shakti' compilations that lack a strong narrative hook."
   ],
   "title_patterns": [
-    "Curiosity Riddle Hook: '[Mythological riddle/mystery question] | वह कौन सी स्त्री है / ये दो लोग कौन थे?'",
-    "Secret Dialogue/Dying Words: 'मरते हुए [Character A] ने [Character B] से कहा...' or '[Character A] ने [Character B] से क्या कहा...'",
-    "Festival Vrat & Ritual: '[Festival Name] की पावन/संपूर्ण कथा और पूजा विधि [Year]'",
-    "Cinematic Epic Arc: '[Character 1] और [Character 2] की संपूर्ण कथा 🙏 [Theme of sacrifice/redemption] | [Epic Name] Full Movie'"
+    "Use of high-stakes, emotional hooks (e.g., 'Yamraj', 'Death', 'Bhayanak Yatra').",
+    "Combining travel/pilgrimage with 'Rahasyamayi' (mysterious) secrets (e.g., 'Chardham Yatra ke Anusune Rahasya').",
+    "Using emojis to signal drama (😱, 🔱, 🙏) combined with all-caps curiosity gaps.",
+    "Specific Vrat dates (e.g., '2026') to create urgency for ritual-seeking audiences."
   ]
 }
