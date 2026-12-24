@@ -148,7 +148,7 @@
       "title": "Hubba Bubba",
       "hits": 9,
       "outlierSum": 450,
-      "scannedAt": "2026-12-23T05:53:05.040Z",
+      "scannedAt": "2026-12-24T13:48:01.886Z",
       "subs": 37800,
       "lastSeen": "2026-11-12T07:27:19.618Z"
     },
@@ -164,7 +164,7 @@
       "title": "Shri Leela Charitam",
       "hits": 18,
       "outlierSum": 612.1899999999999,
-      "scannedAt": "2026-12-22T23:05:06.890Z",
+      "scannedAt": "2026-12-24T13:48:00.414Z",
       "subs": 62700,
       "lastSeen": "2026-12-14T13:56:38.102Z"
     },
@@ -554,11 +554,11 @@
     },
     "UCHU0qM1UNwvl5uUwtdNEIgw": {
       "title": "Mystery of the World",
-      "hits": 34,
-      "outlierSum": 1032.3,
+      "hits": 36,
+      "outlierSum": 1053.98,
       "scannedAt": "2026-12-24T05:57:01.010Z",
-      "subs": 20400,
-      "lastSeen": "2026-12-21T21:02:29.421Z"
+      "subs": 20700,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCCxCwobfdMmLHtpyhCFiouA": {
       "title": "Adhaiya Kahani",
@@ -1164,7 +1164,7 @@
       "title": "Sanatan Divya Katha",
       "hits": 19,
       "outlierSum": 378.2,
-      "scannedAt": "2026-12-23T05:53:03.976Z",
+      "scannedAt": "2026-12-24T13:48:00.781Z",
       "subs": 14600,
       "lastSeen": "2026-12-22T13:56:27.184Z"
     },
@@ -1234,11 +1234,11 @@
     },
     "UC5mFCcwJ552kmxf0fREE3Og": {
       "title": "Dharma Ganga Bhakti ",
-      "hits": 9,
-      "outlierSum": 0.30999999999999994,
+      "hits": 10,
+      "outlierSum": 0.33999999999999997,
       "scannedAt": null,
       "subs": 1250000,
-      "lastSeen": "2026-12-24T05:56:59.945Z"
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCX94bgXQHh4-txR_9yJuveQ": {
       "title": "Muffin TV",
@@ -1364,7 +1364,7 @@
       "title": "Divya Bhakti Katha",
       "hits": 15,
       "outlierSum": 463.06,
-      "scannedAt": "2026-12-23T05:53:04.316Z",
+      "scannedAt": "2026-12-24T13:48:01.140Z",
       "subs": 16600,
       "lastSeen": "2026-12-22T23:05:05.037Z"
     },
@@ -1772,7 +1772,7 @@
       "title": "har sam katha ",
       "hits": 43,
       "outlierSum": 621.2900000000006,
-      "scannedAt": "2026-12-23T05:53:04.680Z",
+      "scannedAt": "2026-12-24T13:48:01.548Z",
       "subs": 16700,
       "lastSeen": "2026-12-23T05:53:03.535Z"
     },
@@ -1794,11 +1794,11 @@
     },
     "UCN5s5cTaG8DlqDNIgR63qwQ": {
       "title": "Ask Sanatan Dharma ",
-      "hits": 16,
-      "outlierSum": 108.67,
+      "hits": 17,
+      "outlierSum": 114.36,
       "scannedAt": null,
-      "subs": 41100,
-      "lastSeen": "2026-12-23T05:53:03.535Z"
+      "subs": 41300,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UC6kIELE_YicZN2k-YCBaIEw": {
       "title": "Manipur GK & Current Affairs",
@@ -1994,11 +1994,11 @@
     },
     "UCNwPWlwda-Rlsu-zRhnQAeQ": {
       "title": "Vedic charcha",
-      "hits": 30,
-      "outlierSum": 282.65,
+      "hits": 31,
+      "outlierSum": 295.33,
       "scannedAt": "2026-12-24T05:57:00.305Z",
       "subs": 43500,
-      "lastSeen": "2026-12-24T05:56:59.945Z"
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCg2wa6q5eSqDrGsJ08Olekw": {
       "title": "NEELA DARBAR ",
@@ -2026,11 +2026,11 @@
     },
     "UCsMvowhtW0i0bA8qsJnBZlg": {
       "title": "Ai story katha",
-      "hits": 6,
-      "outlierSum": 1.25,
+      "hits": 7,
+      "outlierSum": 1.5,
       "scannedAt": null,
       "subs": 80200,
-      "lastSeen": "2026-12-21T21:02:29.421Z"
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UC4shN7-LIoLPYCcY0QE8XUg": {
       "title": "Amar Katha ",
@@ -2250,19 +2250,19 @@
     },
     "UC07RXCSLxcxw-BSZdwzcXeg": {
       "title": "SONA TOON",
-      "hits": 5,
-      "outlierSum": 250,
+      "hits": 6,
+      "outlierSum": 300,
       "scannedAt": null,
-      "subs": 3940,
-      "lastSeen": "2026-12-21T21:02:29.421Z"
+      "subs": 4250,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCgd70RyvoWkLR2vtPhzcdJw": {
       "title": "GarbhShiksha",
-      "hits": 6,
-      "outlierSum": 151.63,
+      "hits": 7,
+      "outlierSum": 167.78,
       "scannedAt": null,
-      "subs": 3730,
-      "lastSeen": "2026-12-22T00:30:47.883Z"
+      "subs": 4230,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCPY0INtQ_TqLR5eaPHcNC3w": {
       "title": "Satlok Itihas",
@@ -2506,11 +2506,11 @@
     },
     "UCxnGk3u078fd3FB1nMinqWg": {
       "title": "TRUE TALK",
-      "hits": 28,
-      "outlierSum": 588.6099999999999,
+      "hits": 29,
+      "outlierSum": 614.8499999999999,
       "scannedAt": null,
-      "subs": 7810,
-      "lastSeen": "2026-12-24T05:56:59.945Z"
+      "subs": 7820,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCf7rkAPuwSkTViMvOgWJ3iA": {
       "title": "Vastu By PDOL",
@@ -2522,11 +2522,11 @@
     },
     "UCWtZG7rqZa2Arm8SVgXPK3A": {
       "title": "madhav",
-      "hits": 3,
-      "outlierSum": 12.33,
+      "hits": 4,
+      "outlierSum": 17.95,
       "scannedAt": null,
-      "subs": 47800,
-      "lastSeen": "2026-12-21T21:02:29.421Z"
+      "subs": 47900,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UClPlUjCD6g-ozLK1ujgLr0A": {
       "title": "DEVAVRITTA",
@@ -2706,19 +2706,19 @@
     },
     "UCBmLAIZIOn-SmNIVXODXUCA": {
       "title": "KK Audio Book",
-      "hits": 2,
-      "outlierSum": 33.67,
+      "hits": 3,
+      "outlierSum": 47.78,
       "scannedAt": null,
-      "subs": 11200,
-      "lastSeen": "2026-12-21T21:02:29.421Z"
+      "subs": 12300,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCC3F2SDR_2RjUXResU7EE4g": {
       "title": "GyanVerse",
-      "hits": 3,
-      "outlierSum": 7.8100000000000005,
+      "hits": 4,
+      "outlierSum": 11.030000000000001,
       "scannedAt": null,
-      "subs": 150,
-      "lastSeen": "2026-12-21T21:02:29.421Z"
+      "subs": 153,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCLihOHJQ4CMp35yR7sj4oxw": {
       "title": "Amazing Katha",
@@ -2818,11 +2818,11 @@
     },
     "UCxLTNeFeTdvd494Odvh7C3g": {
       "title": "Real India",
-      "hits": 4,
-      "outlierSum": 21.46,
+      "hits": 5,
+      "outlierSum": 27.1,
       "scannedAt": null,
-      "subs": 402000,
-      "lastSeen": "2026-12-22T23:05:05.037Z"
+      "subs": 403000,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCMX00oxndbfNafar9F8Mtjg": {
       "title": "Sarvatra Hindutva",
@@ -3082,11 +3082,11 @@
     },
     "UCJ0Ean2vhRgY3K4jbJ9KGmg": {
       "title": "Fakt Katha",
-      "hits": 9,
-      "outlierSum": 20.45,
+      "hits": 10,
+      "outlierSum": 22.919999999999998,
       "scannedAt": null,
       "subs": 44900,
-      "lastSeen": "2026-12-24T05:56:59.945Z"
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UC6pMBVTGG8Bp5LDInf4Ud0Q": {
       "title": "Sanatan Marg",
@@ -3130,19 +3130,19 @@
     },
     "UCIZLf06D86C1C8Lha1RTuJA": {
       "title": "VEDRAVA ",
-      "hits": 1,
-      "outlierSum": 50,
+      "hits": 2,
+      "outlierSum": 100,
       "scannedAt": null,
-      "subs": 459,
-      "lastSeen": "2026-12-21T21:02:29.421Z"
+      "subs": 481,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UC_fEW2qONhKMeeIHyS7wWKA": {
       "title": "Satlok Ashram",
-      "hits": 1,
-      "outlierSum": 0.07,
+      "hits": 2,
+      "outlierSum": 0.15000000000000002,
       "scannedAt": null,
       "subs": 1280000,
-      "lastSeen": "2026-12-21T21:02:29.421Z"
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCqDNTQnp3DwG4pEeZC6LkRA": {
       "title": "Anku Tales",
@@ -3234,11 +3234,11 @@
     },
     "UCtqPOeF0yCl5s98_vqByVeg": {
       "title": "Prachin Marg TV",
-      "hits": 2,
-      "outlierSum": 0.7,
+      "hits": 3,
+      "outlierSum": 1.0499999999999998,
       "scannedAt": null,
       "subs": 161000,
-      "lastSeen": "2026-12-24T05:56:59.945Z"
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     },
     "UCnmM8bq4mZnRWa0YJVmwi4A": {
       "title": "Explorer history",
@@ -3287,6 +3287,46 @@
       "scannedAt": null,
       "subs": 1070000,
       "lastSeen": "2026-12-24T05:56:59.945Z"
+    },
+    "UC_rPatHX5cnpilrCa-64iTQ": {
+      "title": "Shanti Sanatani ",
+      "hits": 1,
+      "outlierSum": 50,
+      "scannedAt": null,
+      "subs": 2310,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
+    },
+    "UCPVx2PDjAbQ3f0Sy3IjVLfw": {
+      "title": "JyotiKaLove01",
+      "hits": 1,
+      "outlierSum": 24.4,
+      "scannedAt": null,
+      "subs": 34,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
+    },
+    "UCUBjq9M2iiSwUXDV2NRs7Lg": {
+      "title": "Katha Mantra Tv",
+      "hits": 1,
+      "outlierSum": 4.03,
+      "scannedAt": null,
+      "subs": 22,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
+    },
+    "UC5NdRMjZvMeYVLlHKDU3tXA": {
+      "title": "Kunal Danvir video ",
+      "hits": 1,
+      "outlierSum": 2.74,
+      "scannedAt": null,
+      "subs": 30,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
+    },
+    "UCaPCs9jHKSdw-YYA-yfRrqQ": {
+      "title": "Sheetal Prakash Ghag ",
+      "hits": 1,
+      "outlierSum": 0.77,
+      "scannedAt": null,
+      "subs": 1210,
+      "lastSeen": "2026-12-24T13:47:59.768Z"
     }
   }
 }

@@ -1,48 +1,48 @@
 {
-  "at": "2026-12-24T05:57:18.881Z",
+  "at": "2026-12-24T13:48:36.643Z",
   "channels": [
-    "Vedic charcha",
-    "Kahani Samrat",
-    "Mystery of the World",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha"
+    "Shri Leela Charitam",
+    "Sanatan Divya Katha",
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba"
   ],
   "wants": [
     {
-      "topic": "Afterlife and Post-Death Journeys",
-      "evidence": "Vedic Charcha's 'Vaitarani Nadi' video (vsNormal 19.71) and 'Chardham' travel-mythology hybrids.",
+      "topic": "Divine Service/Humility (God doing menial tasks for devotees)",
+      "evidence": "Shri Leela Charitam (Mahadev sweeping), Sanatan Divya Katha (Durga cleaning hut), Divya Bhakti Katha (Hanuman working in fields)",
       "strength": 10
     },
     {
-      "topic": "Divine Leelas involving Human Interaction",
-      "evidence": "Kahani Samrat's high-performing videos (e.g., Mahadev/Bajrangbali as humans/thieves) show a preference for relatable, emotional storytelling.",
+      "topic": "Divine Intervention for the Destitute/Elderly",
+      "evidence": "Shri Leela Charitam (Blind woman/Elderly), Sanatan Divya Katha (Poor girl/Poor mother)",
       "strength": 9
     },
     {
-      "topic": "Origin Stories of Tridev and Cosmic Entities",
-      "evidence": "Kalyug Rahasya's high performance on 'Origin of Brahma, Vishnu, Mahesh' videos.",
+      "topic": "Shock/High-Stakes Confrontations with Yamraj",
+      "evidence": "Shri Leela Charitam (Yamraj meeting Mahadev), Divya Bhakti Katha (Yamraj reaching for a soul)",
+      "strength": 9
+    },
+    {
+      "topic": "Miracle Manifestation via Mundane Objects",
+      "evidence": "Divya Bhakti Katha (Gold from fruit/hammer), Sanatan Divya Katha (Axe in river)",
       "strength": 8
-    },
-    {
-      "topic": "Ekadashi Vrat Kathas (Time-sensitive)",
-      "evidence": "FaKT Pauranik Katha's high vsNormal scores on Ekadashi-specific content.",
-      "strength": 9
     }
   ],
   "gaps": [
-    "Viewers often ask for 'Part 2' or 'Next Part' in comments, indicating a lack of long-form, serialized storytelling that feels complete.",
-    "Detailed, authentic rituals (Puja Vidhi) combined with the 'why' (mythological history) are often requested but rarely delivered with high production quality.",
-    "Clearer distinction between historical fact and mythological legend is frequently requested in comments to resolve confusion."
+    "Viewers often express frustration with 'clickbait' titles where the promised miracle is delayed too long or lacks a clear moral resolution.",
+    "There is a lack of deep-dive explanations for specific vrat (fasting) rituals; viewers seem to prefer narrative stories over instructional content.",
+    "Missing content regarding the 'why' behind God's testing of devotees; comments often ask why a specific character suffered despite being a devotee."
   ],
   "saturated": [
-    "Generic Navratri or Diwali 'Pauranik Katha' videos (these often show the lowest vsNormal scores).",
-    "Basic 'Krishna Janam' or 'Ramayana' summaries which are now treated as commodity content.",
-    "Short-form 'Shiva-Shakti' compilations that lack a strong narrative hook."
+    "General 'Vrat Katha' (fasting stories) videos that lack a dramatic hook or high-stakes conflict.",
+    "Repetitive 'God as a laborer' stories that do not include a specific 'shock' element or a confrontation with a villain/Yamraj.",
+    "Generic animated shorts that use AI-generated visuals without a strong emotional narrative."
   ],
   "title_patterns": [
-    "Use of high-stakes, emotional hooks (e.g., 'Yamraj', 'Death', 'Bhayanak Yatra').",
-    "Combining travel/pilgrimage with 'Rahasyamayi' (mysterious) secrets (e.g., 'Chardham Yatra ke Anusune Rahasya').",
-    "Using emojis to signal drama (😱, 🔱, 🙏) combined with all-caps curiosity gaps.",
-    "Specific Vrat dates (e.g., '2026') to create urgency for ritual-seeking audiences."
+    "Use of high-intensity emojis (😱, 🙏, 🤣) to signal emotional stakes.",
+    "The 'God doing a menial task' hook (e.g., 'Why is Mahadev sweeping?').",
+    "The 'Confrontation' hook (e.g., 'Yamraj arrived to take the soul, but then...').",
+    "Direct address to the viewer's curiosity (e.g., 'Why did the Seth kick out Goddess Lakshmi?')."
   ]
 }
