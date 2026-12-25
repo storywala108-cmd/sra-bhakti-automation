@@ -1,48 +1,57 @@
 {
-  "at": "2026-12-25T13:40:56.310Z",
+  "at": "2026-12-25T18:42:18.142Z",
   "channels": [
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films"
+    "Vedic charcha",
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha"
   ],
   "wants": [
     {
-      "topic": "Moral lessons from specific festivals (Diwali, Dhanteras, Sharad Purnima)",
-      "evidence": "High vsNormal across multiple channels (⑱ƥѱȓãήȃ$, Gyan Adhyatmik Katha) for festival-specific kathas.",
+      "topic": "Chardham Yatra & Himalayan Sacred Pilgrimage Mysteries",
+      "evidence": "Vedic charcha's Chardham videos hit vsNormal of 118.61 (577k views in 28d) and 12.03 (1M views), showing massive demand for combined travel-mythology narratives.",
       "strength": 10
     },
     {
-      "topic": "Riddles and 'Who am I?' mythological character challenges",
-      "evidence": "FaKT MAHADEV's 'Mahabharat' riddle video achieved 13.7x normal views.",
+      "topic": "Yamraj, Garuda Purana & Afterlife Secrets (Vaitarni River / Death Journey)",
+      "evidence": "Kahani Samrat's video on Yamraj vs Mahadev achieved vsNormal 53.55 (2.4M views in 32d); Vedic charcha's Vaitarni River video hit vsNormal 19.7 (2M views).",
       "strength": 9
     },
     {
-      "topic": "Hidden secrets of major deities (Lakshmi, Mahadev, Parvati) in domestic/poverty contexts",
-      "evidence": "Videos focusing on gods helping the poor or testing their devotion consistently outperform standard biographical content.",
+      "topic": "Provocative & Lesser-Known Rishi Stories (Markandeya & Devi Bhagavat Purana)",
+      "evidence": "Mystery of the World gained 18.86 vsNormal (1.3M views) on Rishi Markandeya and Indra's wife story, and 5.63 vsNormal on Durvasa & Vapu Apsara.",
       "strength": 9
     },
     {
-      "topic": "Live devotional streaming (Shiv Mahapuran)",
-      "evidence": "Pradeep Mishra Live channel shows consistent high engagement with live daily kathas.",
+      "topic": "Cosmic Origin Mysteries (Parents of Tridev / Creation of Brahma, Vishnu, Mahesh)",
+      "evidence": "Kalyug Rahasya reached 5.18 and 5.02 vsNormal (600k+ views each) strictly on 'Who created Tridev' and 'Real parents of Brahma Vishnu Mahesh'.",
       "strength": 8
+    },
+    {
+      "topic": "Time-Sensitive Specific Vrat Kathas (Devuthani & Utpanna Ekadashi)",
+      "evidence": "FaKT Pauranik Katha scored 9.91 vsNormal (1.4M views) on Devuthani Ekadashi and 6.66 on Margashirsha Purnima stories.",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Lack of deep-dive explanations on the 'why' behind specific rituals (e.g., why particular items are avoided in the kitchen or specific pind-daan logic).",
-    "Viewers express frustration with generic storytelling; they want specific mythological 'secrets' or 'unknown facts' rather than standard summaries.",
-    "Clearer distinction between historical mythology and specific Vastu/astrological advice."
+    "Comparative analysis of Tridev creation across conflicting Puranas (Shiva Purana vs Devi Bhagavat vs Vishnu Purana).",
+    "Detailed, multi-part audio kathas of the Markandeya Purana with context instead of standalone clickbait hooks.",
+    "Comprehensive step-by-step visual narrative of the soul's 13-day journey according to Garuda Purana.",
+    "Authentic local Puranic lore behind ancient Himalayan shrines beyond just basic Chardham highlights."
   ],
   "saturated": [
-    "General summaries of Ramayan or Mahabharat without a unique hook or riddle.",
-    "Short-form Vastu tips (e.g., '5 things not to give away') are performing poorly compared to long-form storytelling.",
-    "Generic Pitru Paksha explanations that don't offer a specific emotional or narrative angle."
+    "Basic Krishna birth story in Kamsa's jail (vsNormal 0.02 on Mystery of the World).",
+    "Sita Agni Pariksha and returning to Mother Earth (vsNormal 0.02 on Mystery of the World).",
+    "Generic surface-level summaries of Neem Karoli Baba / Kainchi Dham (vsNormal 0.11 on Vedic charcha).",
+    "Generic Navratri / Navdurga story overviews without unique angles (vsNormal 0.04 on Kalyug Rahasya).",
+    "Out-of-season Bhai Dooj / Govardhan Puja fast kathas without specific timing/puja-vidhi hooks (vsNormal 0.02)."
   ],
   "title_patterns": [
-    "Use of emotional hooks: 'आखिर क्यों' (Why on earth), 'सूनी गोद' (Empty womb), 'गरीब बहन' (Poor sister).",
-    "High-stakes conflict: 'माता लक्ष्मी और दरिद्रता की परीक्षा' (Test of Lakshmi vs Poverty).",
-    "Riddle-based titles: 'दिन में बहन रात को नारी... वह कौन सी स्त्री है?'",
-    "Urgency and Live indicators: '🔴 Live | शिव महापुराण कथा'."
+    "[Rishi/Deity] ने [Other Figure] के साथ ऐसा क्यों किया | [Purana Name] की अद्भुत कथा",
+    "तीनों देवताओं की उत्पत्ति कैसे हुई? [Brahma, Vishnu, Mahesh] के असली माता-पिता कौन हैं?",
+    "[Yamraj/Mahadev] जब [Target] के पास पहुँचे, तो [Surprising Outcome]! 😱",
+    "[Location/River] का रहस्य: मृत्यु के बाद आत्मा की भयावह यात्रा | [Garuda Purana/Puranic Secret]",
+    "[Pilgrimage Site] की संपूर्ण कथा 😱 | अनसुने रहस्य और पौराणिक कहानियाँ"
   ]
 }
