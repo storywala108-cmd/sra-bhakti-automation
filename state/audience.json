@@ -1,48 +1,48 @@
 {
-  "at": "2026-12-24T13:48:36.643Z",
+  "at": "2026-12-25T13:40:56.310Z",
   "channels": [
-    "Shri Leela Charitam",
-    "Sanatan Divya Katha",
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba"
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Divine Service/Humility (God doing menial tasks for devotees)",
-      "evidence": "Shri Leela Charitam (Mahadev sweeping), Sanatan Divya Katha (Durga cleaning hut), Divya Bhakti Katha (Hanuman working in fields)",
+      "topic": "Moral lessons from specific festivals (Diwali, Dhanteras, Sharad Purnima)",
+      "evidence": "High vsNormal across multiple channels (⑱ƥѱȓãήȃ$, Gyan Adhyatmik Katha) for festival-specific kathas.",
       "strength": 10
     },
     {
-      "topic": "Divine Intervention for the Destitute/Elderly",
-      "evidence": "Shri Leela Charitam (Blind woman/Elderly), Sanatan Divya Katha (Poor girl/Poor mother)",
+      "topic": "Riddles and 'Who am I?' mythological character challenges",
+      "evidence": "FaKT MAHADEV's 'Mahabharat' riddle video achieved 13.7x normal views.",
       "strength": 9
     },
     {
-      "topic": "Shock/High-Stakes Confrontations with Yamraj",
-      "evidence": "Shri Leela Charitam (Yamraj meeting Mahadev), Divya Bhakti Katha (Yamraj reaching for a soul)",
+      "topic": "Hidden secrets of major deities (Lakshmi, Mahadev, Parvati) in domestic/poverty contexts",
+      "evidence": "Videos focusing on gods helping the poor or testing their devotion consistently outperform standard biographical content.",
       "strength": 9
     },
     {
-      "topic": "Miracle Manifestation via Mundane Objects",
-      "evidence": "Divya Bhakti Katha (Gold from fruit/hammer), Sanatan Divya Katha (Axe in river)",
+      "topic": "Live devotional streaming (Shiv Mahapuran)",
+      "evidence": "Pradeep Mishra Live channel shows consistent high engagement with live daily kathas.",
       "strength": 8
     }
   ],
   "gaps": [
-    "Viewers often express frustration with 'clickbait' titles where the promised miracle is delayed too long or lacks a clear moral resolution.",
-    "There is a lack of deep-dive explanations for specific vrat (fasting) rituals; viewers seem to prefer narrative stories over instructional content.",
-    "Missing content regarding the 'why' behind God's testing of devotees; comments often ask why a specific character suffered despite being a devotee."
+    "Lack of deep-dive explanations on the 'why' behind specific rituals (e.g., why particular items are avoided in the kitchen or specific pind-daan logic).",
+    "Viewers express frustration with generic storytelling; they want specific mythological 'secrets' or 'unknown facts' rather than standard summaries.",
+    "Clearer distinction between historical mythology and specific Vastu/astrological advice."
   ],
   "saturated": [
-    "General 'Vrat Katha' (fasting stories) videos that lack a dramatic hook or high-stakes conflict.",
-    "Repetitive 'God as a laborer' stories that do not include a specific 'shock' element or a confrontation with a villain/Yamraj.",
-    "Generic animated shorts that use AI-generated visuals without a strong emotional narrative."
+    "General summaries of Ramayan or Mahabharat without a unique hook or riddle.",
+    "Short-form Vastu tips (e.g., '5 things not to give away') are performing poorly compared to long-form storytelling.",
+    "Generic Pitru Paksha explanations that don't offer a specific emotional or narrative angle."
   ],
   "title_patterns": [
-    "Use of high-intensity emojis (😱, 🙏, 🤣) to signal emotional stakes.",
-    "The 'God doing a menial task' hook (e.g., 'Why is Mahadev sweeping?').",
-    "The 'Confrontation' hook (e.g., 'Yamraj arrived to take the soul, but then...').",
-    "Direct address to the viewer's curiosity (e.g., 'Why did the Seth kick out Goddess Lakshmi?')."
+    "Use of emotional hooks: 'आखिर क्यों' (Why on earth), 'सूनी गोद' (Empty womb), 'गरीब बहन' (Poor sister).",
+    "High-stakes conflict: 'माता लक्ष्मी और दरिद्रता की परीक्षा' (Test of Lakshmi vs Poverty).",
+    "Riddle-based titles: 'दिन में बहन रात को नारी... वह कौन सी स्त्री है?'",
+    "Urgency and Live indicators: '🔴 Live | शिव महापुराण कथा'."
   ]
 }
