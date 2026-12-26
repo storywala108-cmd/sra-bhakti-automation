@@ -1,47 +1,49 @@
 {
-  "at": "2026-12-26T17:40:00.011Z",
+  "at": "2026-12-26T21:48:30.186Z",
   "channels": [
-    "Shri Leela Charitam",
-    "Sanatan Divya Katha",
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba"
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Deities performing humble domestic/manual labor (sweeping, farming, maid work) for poor or helpless devotees",
-      "evidence": "Divya Bhakti Katha's Hanuman Ji laborer video (54.95x vsNormal), Shri Leela Charitam's Mahadev sweeping videos (16.6x and 15.49x vsNormal), Sanatan Divya Katha's Durga cleaning/labor videos (11.05x and 6.31x vsNormal).",
+      "topic": "Festival Vrat Kathas focused on Lakshmi, poverty vs wealth, and household moral dilemmas",
+      "evidence": "Diwali Lakshmi katha on ⑱ƥѱȓãήȃ$ hit 34.74x vsNormal (8.8M views), Dhanteras and Sharad Purnima on Gyan Adhyatmik Katha scored 4.5x-5.5x normal, Kojagiri Purnima (rich jethani vs poor bahu) hit 4.52x.",
       "strength": 10
     },
     {
-      "topic": "Direct confrontation between Yamraj/Yamdoot and Mahadev protecting an elderly devotee at the moment of death",
-      "evidence": "Divya Bhakti Katha's Yamdoot video (31.85x vsNormal) and Shri Leela Charitam's Yamraj video (16.6x vsNormal).",
+      "topic": "Riddles, hidden identities, and obscure moral puzzles from Mahabharata and Ramayana",
+      "evidence": "Fakt Mahadev's riddle title 'दिन में बहन रात को नारी...' achieved 13.66x vsNormal (4.6M views, 2900+ comments), and dying Ravana revealing his real two enemies hit 5.89x vsNormal.",
       "strength": 9
     },
     {
-      "topic": "Protagonists who are vulnerable/disabled (blind old women, impoverished villagers) mistaking a disguised God for a servant",
-      "evidence": "Shri Leela Charitam's blind old woman video (9.32x vsNormal) and Divya Bhakti Katha's blind Sharda mistaking Maa Lakshmi for a maid (10.37x vsNormal).",
-      "strength": 9
+      "topic": "Emotional stories of divine intervention for childless women and the destitute (Amavasya/Purnima/Shiv-Parvati)",
+      "evidence": "⑱ƥѱȓãήȃ$ video 'आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब बहन की सूनी गोद?' hit 7.52x vsNormal with 2.2M views.",
+      "strength": 8
     },
     {
-      "topic": "Specific day-based Vrat Kathas (Pradosh, Wednesday Ganesh Vrat) with clear ritual benefits",
-      "evidence": "har sam katha's 11 Budhwar Vrat Katha (4.18x vsNormal) outperforming their general content.",
-      "strength": 6
+      "topic": "Untold personal backstories of legendary bhaktas and sages (e.g., Tulsidas & Ratnavali)",
+      "evidence": "Fakt Mahadev's story on Ratnavali confronting Tulsidas gained 1.7M views at 3.45x vsNormal.",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Deeply emotional, slow-paced storytelling focusing on the personal relationship between destitute/elderly devotees and deities in disguise.",
-    "Resolutions to high-stakes deathbed interventions (Yamraj vs. Shiva narratives) that explore the spiritual mechanics of devotion reversing karma/death."
+    "Deep narrative explanations for cryptic scriptural riddles ('दिन में बहन रात को नारी...') rather than clickbait hooks that leave viewers hanging without source references",
+    "Detailed emotional backstory on how devotion overrides harsh planetary/karmic curses (poor sister, destitute bahu narrative arcs with clear resolution)",
+    "Nuanced retellings of dialogues between dying villains/heroes (e.g., Ravana's final confessions, Bhishma on the arrow bed) that present fresh philosophical insights instead of standard textbook verses"
   ],
   "saturated": [
-    "Generic Western fable adaptations reskinned with Hindu themes (e.g., honest woodcutter dropping an axe in the river).",
-    "Abstract philosophical Q&A videos ('Why does God test us?').",
-    "Comedic or lightweight cartoonish portrayals of deities ('Ganesh ji ki rasoi 😂').",
-    "Shorts/AI-generated random god facts ('When Gods hit fruits with a hammer')."
+    "Generic Pitru Paksha rules and Shraddha rituals (consistently ranked among weakest: 0.01x to 0.03x normal across channels)",
+    "Superficial Vastu and kitchen superstition tips (#vastutips hit 0.02x vsNormal)",
+    "Standard repetitive Ekadashi vrat kathas without an emotional story spine (0.19x vsNormal)",
+    "Generic Live streaming recordings of continuous discourses without customized hooks or edited narrative pacing"
   ],
   "title_patterns": [
-    "जब [Vulnerable Person: अंधी अम्मा / वृद्ध] के [Situation: प्राण लेने पहुँचे यमराज / कहने पर], तो स्वयं [Deity: महादेव / माँ दुर्गा] [Humble Action: झाड़ू लगाते / मजदूरी करते] देख [Emotion: रह गया दंग / काँप उठा]! 😱 फिर जो हुआ...",
-    "[Disguise/Action: मज़दूर / नौकरानी बनकर आईं] [Deity: माँ दुर्गा / हनुमान जी]! 😱🙏 | [Miracle: सूखे खेत में चला दिया चमत्कार / फिर हुआ ऐसा चमत्कार]",
-    "[Misunderstanding: अंधी अम्मा ने] [Deity: भगवान शिव / मां लक्ष्मी] को [Lowly Role: झाड़ू लेकर भगाने लगी / नौकरानी समझा]! 😱 फिर हुआ चमत्कार"
+    "[Festival/Vrat Name] कथा: आखिर क्यों [Deity] ने [Oppressor/Rich Relative] को छोड़ [Humble Devotee] की परीक्षा ली?",
+    "[Epic Name]। [Cryptic Poetic Riddle / Paradox]? वह कौन सा/सी [Character] है?",
+    "मरते हुए [Legendary Character] ने [Confidant] से कहे वो अंतिम रहस्य / 'मेरे सबसे बड़े शत्रु ये थे'",
+    "आखिर क्यों [Mahadev/Mata Lakshmi] ने बचाई इस [गरीब/निःसंतान] की लाज? 😱🔱 | [Occasion] Katha"
   ]
 }
