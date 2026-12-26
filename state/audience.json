@@ -1,57 +1,47 @@
 {
-  "at": "2026-12-25T18:42:18.142Z",
+  "at": "2026-12-26T17:40:00.011Z",
   "channels": [
-    "Vedic charcha",
-    "Kahani Samrat",
-    "Mystery of the World",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha"
+    "Shri Leela Charitam",
+    "Sanatan Divya Katha",
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba"
   ],
   "wants": [
     {
-      "topic": "Chardham Yatra & Himalayan Sacred Pilgrimage Mysteries",
-      "evidence": "Vedic charcha's Chardham videos hit vsNormal of 118.61 (577k views in 28d) and 12.03 (1M views), showing massive demand for combined travel-mythology narratives.",
+      "topic": "Deities performing humble domestic/manual labor (sweeping, farming, maid work) for poor or helpless devotees",
+      "evidence": "Divya Bhakti Katha's Hanuman Ji laborer video (54.95x vsNormal), Shri Leela Charitam's Mahadev sweeping videos (16.6x and 15.49x vsNormal), Sanatan Divya Katha's Durga cleaning/labor videos (11.05x and 6.31x vsNormal).",
       "strength": 10
     },
     {
-      "topic": "Yamraj, Garuda Purana & Afterlife Secrets (Vaitarni River / Death Journey)",
-      "evidence": "Kahani Samrat's video on Yamraj vs Mahadev achieved vsNormal 53.55 (2.4M views in 32d); Vedic charcha's Vaitarni River video hit vsNormal 19.7 (2M views).",
+      "topic": "Direct confrontation between Yamraj/Yamdoot and Mahadev protecting an elderly devotee at the moment of death",
+      "evidence": "Divya Bhakti Katha's Yamdoot video (31.85x vsNormal) and Shri Leela Charitam's Yamraj video (16.6x vsNormal).",
       "strength": 9
     },
     {
-      "topic": "Provocative & Lesser-Known Rishi Stories (Markandeya & Devi Bhagavat Purana)",
-      "evidence": "Mystery of the World gained 18.86 vsNormal (1.3M views) on Rishi Markandeya and Indra's wife story, and 5.63 vsNormal on Durvasa & Vapu Apsara.",
+      "topic": "Protagonists who are vulnerable/disabled (blind old women, impoverished villagers) mistaking a disguised God for a servant",
+      "evidence": "Shri Leela Charitam's blind old woman video (9.32x vsNormal) and Divya Bhakti Katha's blind Sharda mistaking Maa Lakshmi for a maid (10.37x vsNormal).",
       "strength": 9
     },
     {
-      "topic": "Cosmic Origin Mysteries (Parents of Tridev / Creation of Brahma, Vishnu, Mahesh)",
-      "evidence": "Kalyug Rahasya reached 5.18 and 5.02 vsNormal (600k+ views each) strictly on 'Who created Tridev' and 'Real parents of Brahma Vishnu Mahesh'.",
-      "strength": 8
-    },
-    {
-      "topic": "Time-Sensitive Specific Vrat Kathas (Devuthani & Utpanna Ekadashi)",
-      "evidence": "FaKT Pauranik Katha scored 9.91 vsNormal (1.4M views) on Devuthani Ekadashi and 6.66 on Margashirsha Purnima stories.",
-      "strength": 7
+      "topic": "Specific day-based Vrat Kathas (Pradosh, Wednesday Ganesh Vrat) with clear ritual benefits",
+      "evidence": "har sam katha's 11 Budhwar Vrat Katha (4.18x vsNormal) outperforming their general content.",
+      "strength": 6
     }
   ],
   "gaps": [
-    "Comparative analysis of Tridev creation across conflicting Puranas (Shiva Purana vs Devi Bhagavat vs Vishnu Purana).",
-    "Detailed, multi-part audio kathas of the Markandeya Purana with context instead of standalone clickbait hooks.",
-    "Comprehensive step-by-step visual narrative of the soul's 13-day journey according to Garuda Purana.",
-    "Authentic local Puranic lore behind ancient Himalayan shrines beyond just basic Chardham highlights."
+    "Deeply emotional, slow-paced storytelling focusing on the personal relationship between destitute/elderly devotees and deities in disguise.",
+    "Resolutions to high-stakes deathbed interventions (Yamraj vs. Shiva narratives) that explore the spiritual mechanics of devotion reversing karma/death."
   ],
   "saturated": [
-    "Basic Krishna birth story in Kamsa's jail (vsNormal 0.02 on Mystery of the World).",
-    "Sita Agni Pariksha and returning to Mother Earth (vsNormal 0.02 on Mystery of the World).",
-    "Generic surface-level summaries of Neem Karoli Baba / Kainchi Dham (vsNormal 0.11 on Vedic charcha).",
-    "Generic Navratri / Navdurga story overviews without unique angles (vsNormal 0.04 on Kalyug Rahasya).",
-    "Out-of-season Bhai Dooj / Govardhan Puja fast kathas without specific timing/puja-vidhi hooks (vsNormal 0.02)."
+    "Generic Western fable adaptations reskinned with Hindu themes (e.g., honest woodcutter dropping an axe in the river).",
+    "Abstract philosophical Q&A videos ('Why does God test us?').",
+    "Comedic or lightweight cartoonish portrayals of deities ('Ganesh ji ki rasoi 😂').",
+    "Shorts/AI-generated random god facts ('When Gods hit fruits with a hammer')."
   ],
   "title_patterns": [
-    "[Rishi/Deity] ने [Other Figure] के साथ ऐसा क्यों किया | [Purana Name] की अद्भुत कथा",
-    "तीनों देवताओं की उत्पत्ति कैसे हुई? [Brahma, Vishnu, Mahesh] के असली माता-पिता कौन हैं?",
-    "[Yamraj/Mahadev] जब [Target] के पास पहुँचे, तो [Surprising Outcome]! 😱",
-    "[Location/River] का रहस्य: मृत्यु के बाद आत्मा की भयावह यात्रा | [Garuda Purana/Puranic Secret]",
-    "[Pilgrimage Site] की संपूर्ण कथा 😱 | अनसुने रहस्य और पौराणिक कहानियाँ"
+    "जब [Vulnerable Person: अंधी अम्मा / वृद्ध] के [Situation: प्राण लेने पहुँचे यमराज / कहने पर], तो स्वयं [Deity: महादेव / माँ दुर्गा] [Humble Action: झाड़ू लगाते / मजदूरी करते] देख [Emotion: रह गया दंग / काँप उठा]! 😱 फिर जो हुआ...",
+    "[Disguise/Action: मज़दूर / नौकरानी बनकर आईं] [Deity: माँ दुर्गा / हनुमान जी]! 😱🙏 | [Miracle: सूखे खेत में चला दिया चमत्कार / फिर हुआ ऐसा चमत्कार]",
+    "[Misunderstanding: अंधी अम्मा ने] [Deity: भगवान शिव / मां लक्ष्मी] को [Lowly Role: झाड़ू लेकर भगाने लगी / नौकरानी समझा]! 😱 फिर हुआ चमत्कार"
   ]
 }

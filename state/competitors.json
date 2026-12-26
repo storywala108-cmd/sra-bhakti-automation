@@ -148,7 +148,7 @@
       "title": "Hubba Bubba",
       "hits": 9,
       "outlierSum": 450,
-      "scannedAt": "2026-12-24T13:48:01.886Z",
+      "scannedAt": "2026-12-26T17:39:19.264Z",
       "subs": 37800,
       "lastSeen": "2026-11-12T07:27:19.618Z"
     },
@@ -164,7 +164,7 @@
       "title": "Shri Leela Charitam",
       "hits": 18,
       "outlierSum": 612.1899999999999,
-      "scannedAt": "2026-12-24T13:48:00.414Z",
+      "scannedAt": "2026-12-26T17:39:16.417Z",
       "subs": 62700,
       "lastSeen": "2026-12-14T13:56:38.102Z"
     },
@@ -1164,7 +1164,7 @@
       "title": "Sanatan Divya Katha",
       "hits": 24,
       "outlierSum": 466.05999999999995,
-      "scannedAt": "2026-12-24T13:48:00.781Z",
+      "scannedAt": "2026-12-26T17:39:16.788Z",
       "subs": 14800,
       "lastSeen": "2026-12-25T18:41:47.607Z"
     },
@@ -1234,11 +1234,11 @@
     },
     "UC5mFCcwJ552kmxf0fREE3Og": {
       "title": "Dharma Ganga Bhakti ",
-      "hits": 12,
-      "outlierSum": 0.4,
+      "hits": 13,
+      "outlierSum": 0.43000000000000005,
       "scannedAt": null,
       "subs": 1250000,
-      "lastSeen": "2026-12-25T18:41:47.607Z"
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     },
     "UCX94bgXQHh4-txR_9yJuveQ": {
       "title": "Muffin TV",
@@ -1362,11 +1362,11 @@
     },
     "UCHObtibgcEhJIqpV6lhn6tQ": {
       "title": "Divya Bhakti Katha",
-      "hits": 15,
-      "outlierSum": 463.06,
-      "scannedAt": "2026-12-24T13:48:01.140Z",
-      "subs": 16600,
-      "lastSeen": "2026-12-22T23:05:05.037Z"
+      "hits": 16,
+      "outlierSum": 513.06,
+      "scannedAt": "2026-12-26T17:39:17.132Z",
+      "subs": 17500,
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     },
     "UCS_SALf9Nw9gARqzesu1WoQ": {
       "title": "इतिहास कथा",
@@ -1578,11 +1578,11 @@
     },
     "UC4WGxoyOKeOw2rh3M_wqRWQ": {
       "title": "Deva Katha & Mandir Yatra",
-      "hits": 9,
-      "outlierSum": 79.01,
+      "hits": 11,
+      "outlierSum": 139.21,
       "scannedAt": null,
-      "subs": 42700,
-      "lastSeen": "2026-12-22T23:05:05.037Z"
+      "subs": 43000,
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     },
     "UCjZug1NM_LjzoGzTTeieU1w": {
       "title": "Gopesh Gyan YouTube Channel",
@@ -1772,7 +1772,7 @@
       "title": "har sam katha ",
       "hits": 43,
       "outlierSum": 621.2900000000006,
-      "scannedAt": "2026-12-24T13:48:01.548Z",
+      "scannedAt": "2026-12-26T17:39:18.857Z",
       "subs": 16700,
       "lastSeen": "2026-12-23T05:53:03.535Z"
     },
@@ -1994,11 +1994,11 @@
     },
     "UCNwPWlwda-Rlsu-zRhnQAeQ": {
       "title": "Vedic charcha",
-      "hits": 33,
-      "outlierSum": 321.68999999999994,
+      "hits": 34,
+      "outlierSum": 335.25999999999993,
       "scannedAt": "2026-12-25T18:41:48.082Z",
-      "subs": 43500,
-      "lastSeen": "2026-12-25T18:41:47.607Z"
+      "subs": 43600,
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     },
     "UCg2wa6q5eSqDrGsJ08Olekw": {
       "title": "NEELA DARBAR ",
@@ -2378,11 +2378,11 @@
     },
     "UCEKoNJ-yhbr9zRAsTV_8tdw": {
       "title": "Kids Coco",
-      "hits": 4,
-      "outlierSum": 200,
+      "hits": 5,
+      "outlierSum": 239.28,
       "scannedAt": null,
-      "subs": 23100,
-      "lastSeen": "2026-12-12T05:49:34.033Z"
+      "subs": 39700,
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     },
     "UClrSc0fX3MC56J8pdBClL2g": {
       "title": "Natkhat Nandlal",
@@ -2610,11 +2610,11 @@
     },
     "UC4Kj9mVhx8Z8oUsedzmj-fQ": {
       "title": "Mere Mahadev",
-      "hits": 4,
-      "outlierSum": 200,
+      "hits": 5,
+      "outlierSum": 250,
       "scannedAt": null,
-      "subs": 7080,
-      "lastSeen": "2026-12-22T23:05:05.037Z"
+      "subs": 7250,
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     },
     "UCGCh409DId2JGBRGnyIfhEw": {
       "title": "Real Thugesh ",
@@ -2818,11 +2818,11 @@
     },
     "UCxLTNeFeTdvd494Odvh7C3g": {
       "title": "Real India",
-      "hits": 5,
-      "outlierSum": 27.1,
+      "hits": 6,
+      "outlierSum": 32.93,
       "scannedAt": null,
-      "subs": 403000,
-      "lastSeen": "2026-12-24T13:47:59.768Z"
+      "subs": 404000,
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     },
     "UCMX00oxndbfNafar9F8Mtjg": {
       "title": "Sarvatra Hindutva",
@@ -3010,11 +3010,11 @@
     },
     "UC1PE7a0vCZ_3NV8Qg2QQ5vA": {
       "title": "Shiva Hindi TV Show",
-      "hits": 3,
-      "outlierSum": 4.220000000000001,
+      "hits": 4,
+      "outlierSum": 5.4,
       "scannedAt": null,
-      "subs": 737000,
-      "lastSeen": "2026-12-22T23:05:05.037Z"
+      "subs": 741000,
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     },
     "UCjIslM9fVuYeXKogx6AQ8lg": {
       "title": "Devik sagar",
@@ -3082,11 +3082,11 @@
     },
     "UCJ0Ean2vhRgY3K4jbJ9KGmg": {
       "title": "Fakt Katha",
-      "hits": 12,
-      "outlierSum": 27.869999999999997,
+      "hits": 13,
+      "outlierSum": 30.349999999999998,
       "scannedAt": null,
       "subs": 44900,
-      "lastSeen": "2026-12-25T18:41:47.607Z"
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     },
     "UC6pMBVTGG8Bp5LDInf4Ud0Q": {
       "title": "Sanatan Marg",
@@ -3234,11 +3234,11 @@
     },
     "UCtqPOeF0yCl5s98_vqByVeg": {
       "title": "Prachin Marg TV",
-      "hits": 5,
-      "outlierSum": 1.75,
+      "hits": 6,
+      "outlierSum": 2.1,
       "scannedAt": null,
       "subs": 161000,
-      "lastSeen": "2026-12-25T18:41:47.607Z"
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     },
     "UCnmM8bq4mZnRWa0YJVmwi4A": {
       "title": "Explorer history",
@@ -3423,6 +3423,14 @@
       "scannedAt": null,
       "subs": 563000,
       "lastSeen": "2026-12-25T18:41:47.607Z"
+    },
+    "UC4NfqmRq2WQfY-tHUJ5Gtww": {
+      "title": "Shiv Vani Motivational Speech",
+      "hits": 1,
+      "outlierSum": 6.78,
+      "scannedAt": null,
+      "subs": 201000,
+      "lastSeen": "2026-12-26T17:39:16.027Z"
     }
   }
 }
