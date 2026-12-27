@@ -1,49 +1,48 @@
 {
-  "at": "2026-12-26T21:48:30.186Z",
+  "at": "2026-12-27T05:37:25.413Z",
   "channels": [
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films"
+    "Vedic charcha",
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha"
   ],
   "wants": [
     {
-      "topic": "Festival Vrat Kathas focused on Lakshmi, poverty vs wealth, and household moral dilemmas",
-      "evidence": "Diwali Lakshmi katha on ⑱ƥѱȓãήȃ$ hit 34.74x vsNormal (8.8M views), Dhanteras and Sharad Purnima on Gyan Adhyatmik Katha scored 4.5x-5.5x normal, Kojagiri Purnima (rich jethani vs poor bahu) hit 4.52x.",
+      "topic": "Afterlife and Post-Death Journeys (Garuda Purana)",
+      "evidence": "Vedic Charcha's 'Vaitarani Nadi' video has massive long-term views (2M+); high vsNormal ratios across channels for death-related mysteries.",
       "strength": 10
     },
     {
-      "topic": "Riddles, hidden identities, and obscure moral puzzles from Mahabharata and Ramayana",
-      "evidence": "Fakt Mahadev's riddle title 'दिन में बहन रात को नारी...' achieved 13.66x vsNormal (4.6M views, 2900+ comments), and dying Ravana revealing his real two enemies hit 5.89x vsNormal.",
+      "topic": "Divine Leelas involving human intervention/miracles",
+      "evidence": "Kahani Samrat's top-performing videos (Yamraj, Mahadev, Bajrangbali) involve gods interacting with ordinary humans in unexpected ways.",
       "strength": 9
     },
     {
-      "topic": "Emotional stories of divine intervention for childless women and the destitute (Amavasya/Purnima/Shiv-Parvati)",
-      "evidence": "⑱ƥѱȓãήȃ$ video 'आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब बहन की सूनी गोद?' hit 7.52x vsNormal with 2.2M views.",
+      "topic": "Origin stories of the Trinity (Brahma, Vishnu, Mahesh)",
+      "evidence": "Kalyug Rahasya's best performance comes from videos explaining the creation and lineage of the Trimurti.",
       "strength": 8
     },
     {
-      "topic": "Untold personal backstories of legendary bhaktas and sages (e.g., Tulsidas & Ratnavali)",
-      "evidence": "Fakt Mahadev's story on Ratnavali confronting Tulsidas gained 1.7M views at 3.45x vsNormal.",
-      "strength": 7
+      "topic": "Detailed Vrat Katha and Ritual Procedures",
+      "evidence": "FaKT Pauranik Katha's high-performing content is tied specifically to upcoming festival dates (Ekadashi, Purnima).",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Deep narrative explanations for cryptic scriptural riddles ('दिन में बहन रात को नारी...') rather than clickbait hooks that leave viewers hanging without source references",
-    "Detailed emotional backstory on how devotion overrides harsh planetary/karmic curses (poor sister, destitute bahu narrative arcs with clear resolution)",
-    "Nuanced retellings of dialogues between dying villains/heroes (e.g., Ravana's final confessions, Bhishma on the arrow bed) that present fresh philosophical insights instead of standard textbook verses"
+    "Clear, simplified explanations of complex Puranic lineages (e.g., how specific sages are related to specific gods).",
+    "Visual storytelling for abstract concepts like the 'creation of the universe' which are often just voice-over heavy.",
+    "Interactive Q&A segments addressing specific doubts about ritual procedures (Vidhi) that are often left vague in general katha videos."
   ],
   "saturated": [
-    "Generic Pitru Paksha rules and Shraddha rituals (consistently ranked among weakest: 0.01x to 0.03x normal across channels)",
-    "Superficial Vastu and kitchen superstition tips (#vastutips hit 0.02x vsNormal)",
-    "Standard repetitive Ekadashi vrat kathas without an emotional story spine (0.19x vsNormal)",
-    "Generic Live streaming recordings of continuous discourses without customized hooks or edited narrative pacing"
+    "Generic 'Ramayana' or 'Mahabharata' summaries without a specific, unique hook or mystery angle.",
+    "Basic Navratri or Diwali festival stories that are uploaded by thousands of channels simultaneously.",
+    "General 'miracle' stories of local saints that lack historical context or deep mythological grounding."
   ],
   "title_patterns": [
-    "[Festival/Vrat Name] कथा: आखिर क्यों [Deity] ने [Oppressor/Rich Relative] को छोड़ [Humble Devotee] की परीक्षा ली?",
-    "[Epic Name]। [Cryptic Poetic Riddle / Paradox]? वह कौन सा/सी [Character] है?",
-    "मरते हुए [Legendary Character] ने [Confidant] से कहे वो अंतिम रहस्य / 'मेरे सबसे बड़े शत्रु ये थे'",
-    "आखिर क्यों [Mahadev/Mata Lakshmi] ने बचाई इस [गरीब/निःसंतान] की लाज? 😱🔱 | [Occasion] Katha"
+    "Using '😱' or '🙏' emojis to signal shock or devotion.",
+    "Including 'Rahasya' (Secret) or 'Ankahi/Anusuni' (Unheard) to pique curiosity.",
+    "Mentioning specific, high-stakes outcomes (e.g., 'Death's journey', 'How to get children', 'The truth behind...').",
+    "Highlighting a 'clash' or 'confrontation' between divine entities (e.g., 'Yamraj vs Mahadev')."
   ]
 }
