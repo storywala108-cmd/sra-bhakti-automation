@@ -1,48 +1,47 @@
 {
-  "at": "2026-12-27T05:37:25.413Z",
+  "at": "2026-12-27T22:13:38.300Z",
   "channels": [
-    "Vedic charcha",
-    "Kahani Samrat",
-    "Mystery of the World",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha"
+    "Shri Leela Charitam",
+    "Sanatan Divya Katha",
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba"
   ],
   "wants": [
     {
-      "topic": "Afterlife and Post-Death Journeys (Garuda Purana)",
-      "evidence": "Vedic Charcha's 'Vaitarani Nadi' video has massive long-term views (2M+); high vsNormal ratios across channels for death-related mysteries.",
+      "topic": "Deities disguised as humble laborers or servants performing mundane tasks (sweeping, farming) for poor/elderly/blind devotees",
+      "evidence": "Divya Bhakti Katha's Hanuman Ji laborer video (vsNormal 60.43), Shri Leela Charitam's broom videos (vsNormal 16.46 & 15.66), Sanatan Divya Katha's Durga laborer/sweeper videos (vsNormal 10.85 & 6.26)",
       "strength": 10
     },
     {
-      "topic": "Divine Leelas involving human intervention/miracles",
-      "evidence": "Kahani Samrat's top-performing videos (Yamraj, Mahadev, Bajrangbali) involve gods interacting with ordinary humans in unexpected ways.",
+      "topic": "Direct confrontation between Yamraj/Yamdoot and Mahadev protecting an elderly devotee's life",
+      "evidence": "Divya Bhakti Katha's midnight Yamdoot vs Mahadev video (vsNormal 36.89) and Shri Leela Charitam's Yamraj vs Mahadev sweeping video (vsNormal 16.46)",
       "strength": 9
     },
     {
-      "topic": "Origin stories of the Trinity (Brahma, Vishnu, Mahesh)",
-      "evidence": "Kalyug Rahasya's best performance comes from videos explaining the creation and lineage of the Trimurti.",
+      "topic": "Mistaken identity where a devotee (especially blind or poor) unknowingly mistreats or employs a disguised deity",
+      "evidence": "Shri Leela Charitam's blind old woman ordering Mahadev (vsNormal 9.07) and Divya Bhakti Katha's blind Sharda mistaking Maa Lakshmi for a maid (vsNormal 11.83)",
       "strength": 8
     },
     {
-      "topic": "Detailed Vrat Katha and Ritual Procedures",
-      "evidence": "FaKT Pauranik Katha's high-performing content is tied specifically to upcoming festival dates (Ekadashi, Purnima).",
-      "strength": 8
+      "topic": "Number-bound specific Vrat Kathas promising quick relief for poverty/family happiness (e.g., 11 Budhwar, 21 Somvar Pradosh)",
+      "evidence": "har sam katha's 11 Budhwar Vrat Katha (vsNormal 4.19) and 21 Somvar Pradosh Vrat Katha (vsNormal 1.83)",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Clear, simplified explanations of complex Puranic lineages (e.g., how specific sages are related to specific gods).",
-    "Visual storytelling for abstract concepts like the 'creation of the universe' which are often just voice-over heavy.",
-    "Interactive Q&A segments addressing specific doubts about ritual procedures (Vidhi) that are often left vague in general katha videos."
+    "High-emotion stories featuring Mahadev protecting elderly devotees from death/Yamraj with visual narrative flair",
+    "Deep emotionally grounded stories where Maa Durga or Hanuman Ji intervene directly in extreme rural poverty/farming struggles"
   ],
   "saturated": [
-    "Generic 'Ramayana' or 'Mahabharata' summaries without a specific, unique hook or mystery angle.",
-    "Basic Navratri or Diwali festival stories that are uploaded by thousands of channels simultaneously.",
-    "General 'miracle' stories of local saints that lack historical context or deep mythological grounding."
+    "Generic Panchatantra-style morals like the woodcutter and golden axe (Sanatan Divya Katha vsNormal 0.01)",
+    "Standard monthly seasonal vrat kathas without specific numbers or strong emotional hooks (Dhanu Sankranti, Margashirsha Maas)",
+    "Silly comedy/modernized AI scenarios involving deities (e.g., Ganesh Ji kitchen comedy, hitting fruits with hammers)"
   ],
   "title_patterns": [
-    "Using '😱' or '🙏' emojis to signal shock or devotion.",
-    "Including 'Rahasya' (Secret) or 'Ankahi/Anusuni' (Unheard) to pique curiosity.",
-    "Mentioning specific, high-stakes outcomes (e.g., 'Death's journey', 'How to get children', 'The truth behind...').",
-    "Highlighting a 'clash' or 'confrontation' between divine entities (e.g., 'Yamraj vs Mahadev')."
+    "जब [Elderly/Blind Devotee] के प्राण लेने पहुँचे यमराज/यमदूत, तो सामने स्वयं [Deity] को देख रह गया दंग!😱",
+    "[Poor/Blind Devotee] ने [Deity] को नौकर/मज़दूर समझा! 😱 फिर हुआ ऐसा चमत्कार कि पूरा गाँव रह गया हैरान",
+    "गरीब/वृद्ध के घर में झाड़ू लगा/मज़दूरी कर रहे थे [Deity]! 😱 फिर हुआ चमत्कार | [Deity] Ki Kahani",
+    "[Number] [Day Name] व्रत कथा | गरीब से गरीब भक्त की झोली भर देते हैं [Deity]"
   ]
 }
