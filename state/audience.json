@@ -1,47 +1,52 @@
 {
-  "at": "2026-12-27T22:13:38.300Z",
+  "at": "2026-12-28T06:11:40.000Z",
   "channels": [
-    "Shri Leela Charitam",
-    "Sanatan Divya Katha",
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba"
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Deities disguised as humble laborers or servants performing mundane tasks (sweeping, farming) for poor/elderly/blind devotees",
-      "evidence": "Divya Bhakti Katha's Hanuman Ji laborer video (vsNormal 60.43), Shri Leela Charitam's broom videos (vsNormal 16.46 & 15.66), Sanatan Divya Katha's Durga laborer/sweeper videos (vsNormal 10.85 & 6.26)",
+      "topic": "Household Contrast & Moral Test Stories (Poor vs Rich, Jethani vs Bahu, Devotion vs Arrogance)",
+      "evidence": "⑱ƥѱȓãήȃ$ top video (Diwali Mata Laxmi & Daridrata test, vsNormal 34.79) and Kojagiri Purnima story (Laxmi leaving rich Jethani for poor Bahu, vsNormal 4.57)",
       "strength": 10
     },
     {
-      "topic": "Direct confrontation between Yamraj/Yamdoot and Mahadev protecting an elderly devotee's life",
-      "evidence": "Divya Bhakti Katha's midnight Yamdoot vs Mahadev video (vsNormal 36.89) and Shri Leela Charitam's Yamraj vs Mahadev sweeping video (vsNormal 16.46)",
+      "topic": "Intriguing Mythological Riddles & Unknown Secrets of Ramayan/Mahabharat",
+      "evidence": "FaKT MAHADEV top videos ('दिन में बहन रात को नारी... वह कौन सी स्त्री है', vsNormal 13.67; and 'मरते हुए रावण ने मंदोदरी से कहा मेरे सबसे बड़े शत्रु राम नहीं...', vsNormal 5.39)",
       "strength": 9
     },
     {
-      "topic": "Mistaken identity where a devotee (especially blind or poor) unknowingly mistreats or employs a disguised deity",
-      "evidence": "Shri Leela Charitam's blind old woman ordering Mahadev (vsNormal 9.07) and Divya Bhakti Katha's blind Sharda mistaking Maa Lakshmi for a maid (vsNormal 11.83)",
+      "topic": "Divine Intervention Kathas for Childless/Impoverished Women (Mahadev-Parvati Blessings)",
+      "evidence": "⑱ƥѱȓãήȃ$ video on Mahadev-Parvati saving a poor sister's barren womb (vsNormal 7.74)",
+      "strength": 9
+    },
+    {
+      "topic": "Full AI Animated Mythological Movies / Visual Narratives",
+      "evidence": "Rasiya Films' 'Sati Savitri Full Animated Story' achieving a massive 250.79 vsNormal",
       "strength": 8
     },
     {
-      "topic": "Number-bound specific Vrat Kathas promising quick relief for poverty/family happiness (e.g., 11 Budhwar, 21 Somvar Pradosh)",
-      "evidence": "har sam katha's 11 Budhwar Vrat Katha (vsNormal 4.19) and 21 Somvar Pradosh Vrat Katha (vsNormal 1.83)",
+      "topic": "Life-Changing Turning Points of Legendary Saints",
+      "evidence": "FaKT MAHADEV video on Tulsidas and Ratnavali's dialogue (vsNormal 3.51)",
       "strength": 7
     }
   ],
   "gaps": [
-    "High-emotion stories featuring Mahadev protecting elderly devotees from death/Yamraj with visual narrative flair",
-    "Deep emotionally grounded stories where Maa Durga or Hanuman Ji intervene directly in extreme rural poverty/farming struggles"
+    "Deeply emotional, fully animated (AI visual) renditions of lesser-known Pauranik sub-stories rather than plain audio recitations",
+    "Explaining secret mythological riddles and hidden dialogues with high-quality visual context instead of static images"
   ],
   "saturated": [
-    "Generic Panchatantra-style morals like the woodcutter and golden axe (Sanatan Divya Katha vsNormal 0.01)",
-    "Standard monthly seasonal vrat kathas without specific numbers or strong emotional hooks (Dhanu Sankranti, Margashirsha Maas)",
-    "Silly comedy/modernized AI scenarios involving deities (e.g., Ganesh Ji kitchen comedy, hitting fruits with hammers)"
+    "Generic, unedited routine Ekadashi and Ahoi Ashtami Vrat Kathas without unique narrative angles",
+    "Short generic Vastu tips (e.g., 'रसोई की 5 चीजें') lacking devotional or story context",
+    "Repetitive long-form unedited live stream re-uploads without highlighted narrative clips"
   ],
   "title_patterns": [
-    "जब [Elderly/Blind Devotee] के प्राण लेने पहुँचे यमराज/यमदूत, तो सामने स्वयं [Deity] को देख रह गया दंग!😱",
-    "[Poor/Blind Devotee] ने [Deity] को नौकर/मज़दूर समझा! 😱 फिर हुआ ऐसा चमत्कार कि पूरा गाँव रह गया हैरान",
-    "गरीब/वृद्ध के घर में झाड़ू लगा/मज़दूरी कर रहे थे [Deity]! 😱 फिर हुआ चमत्कार | [Deity] Ki Kahani",
-    "[Number] [Day Name] व्रत कथा | गरीब से गरीब भक्त की झोली भर देते हैं [Deity]"
+    "Curiosity Riddles & Shock Quotes: '[Riddle/Quote] | वह कौन सी स्त्री है / ये दो लोग थे 😱'",
+    "Moral & Financial Contrast: 'आखिर क्यों माँ लक्ष्मी ने अमीर [X] छोड़ गरीब [Y] के घर...'",
+    "Divine Test & Miracle: '[Festival Name] की रात [Deity 1] और [Deity 2] की परीक्षा!'",
+    "Emotional Miracle Hook: 'आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब...'"
   ]
 }
