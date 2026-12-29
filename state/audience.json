@@ -1,53 +1,41 @@
 {
-  "at": "2026-12-29T01:51:49.001Z",
+  "at": "2026-12-29T14:59:07.946Z",
   "channels": [
-    "Vedic charcha",
-    "Kahani Samrat",
-    "Mystery of the World",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha"
+    "Shri Leela Charitam",
+    "Sanatan Divya Katha",
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba"
   ],
   "wants": [
     {
-      "topic": "Origin mysteries of Trimurti & Devi Bhagavat secrets (ब्रह्मा, विष्णु और महेश की उत्पत्ति / असली माता-पिता)",
-      "evidence": "Kalyug Rahasya's top videos on Trimurti origin and Devi Bhagawat Purana achieved 5.2x–5.4x normal views.",
+      "topic": "Gods performing manual labor/domestic chores incognito for poor, elderly, or blind devotees",
+      "evidence": "Shri Leela Charitam (Yamraj sees Mahadev sweeping 16.29x, Mahadev picking wood 8.63x), Sanatan Divya Katha (Maa Durga as laborer 8.46x, sweeping hut 4.92x, grinding flour 2.92x), Divya Bhakti Katha (Hanuman Ji as farm laborer 68.41x, Lakshmi as maid 14.15x)",
       "strength": 10
     },
     {
-      "topic": "Unheard Puranic Rishi stories & obscure twists (मार्कंडेय ऋषि, पराशर-सत्यवती मिलन, सती कथा secrets)",
-      "evidence": "Mystery of the World's Rishi Markandeya video exploded at 36.2x vsNormal (1.3M views in 40 days) and Satyavati/Parasara at 10.6x.",
+      "topic": "Yamdoot/Yamraj coming for a devotee's life and getting confronted/shocked by Mahadev",
+      "evidence": "Divya Bhakti Katha ('आधी रात को यमदूत पहुँचा... स्वयं महादेव को देख काँप उठा' - 43.38x vsNormal), Shri Leela Charitam ('जब वृद्ध के प्राण लेने पहुँचे यमराज... स्वयं महादेव को झाड़ू लगाते देख' - 16.29x vsNormal)",
       "strength": 9
     },
     {
-      "topic": "Chardham Yatra unseen secrets & Afterlife journey (वैतरणी नदी, चारधाम यात्रा का रहस्य)",
-      "evidence": "Vedic charcha scored 119.5x vsNormal on Chardham Yatra (645k views in 32 days) and 19.7x on Vaitarni River journey.",
-      "strength": 9
-    },
-    {
-      "topic": "Shocking Mahadev & Yamraj miracle stories with high emotional/dramatic stakes",
-      "evidence": "Kahani Samrat gained 2.4M views (12.5x vsNormal) on Yamraj vs Mahadev story and 1.7M views (6.6x) on Amma tying Shiva.",
-      "strength": 8
-    },
-    {
-      "topic": "Timely & highly detailed Ekadashi / Purnima Vrat Kathas with full rules",
-      "evidence": "FaKT Pauranik Katha generated 1.4M views (4.1x vsNormal) on Devuthani Ekadashi Vrat Katha.",
+      "topic": "Mistaken identity: Blind or helpless devotees mistaking a deity for a servant or helper",
+      "evidence": "Divya Bhakti Katha ('अंधी शारदा ने मां लक्ष्मी को नौकरानी समझा' - 14.15x), Shri Leela Charitam ('अंधी अम्मा के कहने पर जंगल में लकड़ियां उठाने लगे स्वयं महादेव' - 8.63x)",
       "strength": 8
     }
   ],
   "gaps": [
-    "Deep scripture-backed origin stories of gods from Devi Bhagavat Purana and Shiv Purana beyond basic summaries.",
-    "Lesser-known rishi stories (Markandeya, Parasara, Agastya) highlighting lesser-known decisions and cosmic consequences.",
-    "Detailed step-by-step metaphysical explanations of post-death soul journeys (Garuda Purana details beyond basic fear-mongering)."
+    "High-emotion story narratives featuring Hanuman Ji or Maa Durga helping destitute devotees in disguise; most small channels focus too much on generic ritual recitations rather than cinematic story kathas.",
+    "Dramatic face-offs between Yamraj/Yamdoot and Mahadev/Vishnu over righteous devotees."
   ],
   "saturated": [
-    "Generic Krishna Janmashtami and Sita Agni Pariksha stories (Mystery of the World got under 0.04x vsNormal).",
-    "Standard template temple lists and Santan Prapti temple videos (Vedic charcha got 0.08x–0.1x vsNormal).",
-    "Over-done basic festival kathas without unique twists like generic Bhai Dooj, Govardhan Puja, or standard Navdurga compilations (0.01x–0.05x vsNormal)."
+    "Standard repetitive Vrat Kathas (Somvar Pradosh, Shukravar Vrat, Dhanu Sankranti) without dramatic narrative hooks.",
+    "Traditional moral stories (e.g. Woodcutter and golden axe adapted with Maa Lakshmi).",
+    "Gimmicky AI facts/shorts or comedy angles featuring deities (e.g. Ganesh Ji's kitchen/humorous tropes)."
   ],
   "title_patterns": [
-    "[Rishi/Deity] ने [Character] के साथ ऐसा क्यों किया | [Purana Name] की अद्भुत कथा",
-    "तीनों देवताओं की उत्पत्ति कैसे हुई? [God A, B, C] के असली माता-पिता कौन हैं?",
-    "[Sacred Place/River] का रहस्य: [Afterlife/Moksha concept] की अनसुनी कहानी 😱",
-    "जब [Deity/Yamraj] [Situation] पहुँचे, तो स्वयं [Higher God] को देख दंग रह गए! 😱"
+    "जब [यमराज/यमदूत] पहुँचा [वृद्ध/भक्त] के प्राण लेने, तो स्वयं [महादेव/भगवान] को [झाड़ू लगाते/सामने] देख रह गया दंग! 😱 फिर जो हुआ...",
+    "[गरीब/अंधी अम्मा] के [खेत/घर] में [मजदूर/नौकरानी] बनकर आईं [माँ दुर्गा/लक्ष्मी/हनुमान जी]! 😱🙏 फिर हुआ चमत्कार",
+    "[अंधी/गरीब महिला] ने [देव/देवी] को [मजदूर/नौकरानी] समझा! फिर जो हुआ... 😱 | [Bhakti Story]"
   ]
 }
