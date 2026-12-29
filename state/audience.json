@@ -1,52 +1,53 @@
 {
-  "at": "2026-12-28T06:11:40.000Z",
+  "at": "2026-12-29T01:51:49.001Z",
   "channels": [
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films"
+    "Vedic charcha",
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha"
   ],
   "wants": [
     {
-      "topic": "Household Contrast & Moral Test Stories (Poor vs Rich, Jethani vs Bahu, Devotion vs Arrogance)",
-      "evidence": "⑱ƥѱȓãήȃ$ top video (Diwali Mata Laxmi & Daridrata test, vsNormal 34.79) and Kojagiri Purnima story (Laxmi leaving rich Jethani for poor Bahu, vsNormal 4.57)",
+      "topic": "Origin mysteries of Trimurti & Devi Bhagavat secrets (ब्रह्मा, विष्णु और महेश की उत्पत्ति / असली माता-पिता)",
+      "evidence": "Kalyug Rahasya's top videos on Trimurti origin and Devi Bhagawat Purana achieved 5.2x–5.4x normal views.",
       "strength": 10
     },
     {
-      "topic": "Intriguing Mythological Riddles & Unknown Secrets of Ramayan/Mahabharat",
-      "evidence": "FaKT MAHADEV top videos ('दिन में बहन रात को नारी... वह कौन सी स्त्री है', vsNormal 13.67; and 'मरते हुए रावण ने मंदोदरी से कहा मेरे सबसे बड़े शत्रु राम नहीं...', vsNormal 5.39)",
+      "topic": "Unheard Puranic Rishi stories & obscure twists (मार्कंडेय ऋषि, पराशर-सत्यवती मिलन, सती कथा secrets)",
+      "evidence": "Mystery of the World's Rishi Markandeya video exploded at 36.2x vsNormal (1.3M views in 40 days) and Satyavati/Parasara at 10.6x.",
       "strength": 9
     },
     {
-      "topic": "Divine Intervention Kathas for Childless/Impoverished Women (Mahadev-Parvati Blessings)",
-      "evidence": "⑱ƥѱȓãήȃ$ video on Mahadev-Parvati saving a poor sister's barren womb (vsNormal 7.74)",
+      "topic": "Chardham Yatra unseen secrets & Afterlife journey (वैतरणी नदी, चारधाम यात्रा का रहस्य)",
+      "evidence": "Vedic charcha scored 119.5x vsNormal on Chardham Yatra (645k views in 32 days) and 19.7x on Vaitarni River journey.",
       "strength": 9
     },
     {
-      "topic": "Full AI Animated Mythological Movies / Visual Narratives",
-      "evidence": "Rasiya Films' 'Sati Savitri Full Animated Story' achieving a massive 250.79 vsNormal",
+      "topic": "Shocking Mahadev & Yamraj miracle stories with high emotional/dramatic stakes",
+      "evidence": "Kahani Samrat gained 2.4M views (12.5x vsNormal) on Yamraj vs Mahadev story and 1.7M views (6.6x) on Amma tying Shiva.",
       "strength": 8
     },
     {
-      "topic": "Life-Changing Turning Points of Legendary Saints",
-      "evidence": "FaKT MAHADEV video on Tulsidas and Ratnavali's dialogue (vsNormal 3.51)",
-      "strength": 7
+      "topic": "Timely & highly detailed Ekadashi / Purnima Vrat Kathas with full rules",
+      "evidence": "FaKT Pauranik Katha generated 1.4M views (4.1x vsNormal) on Devuthani Ekadashi Vrat Katha.",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Deeply emotional, fully animated (AI visual) renditions of lesser-known Pauranik sub-stories rather than plain audio recitations",
-    "Explaining secret mythological riddles and hidden dialogues with high-quality visual context instead of static images"
+    "Deep scripture-backed origin stories of gods from Devi Bhagavat Purana and Shiv Purana beyond basic summaries.",
+    "Lesser-known rishi stories (Markandeya, Parasara, Agastya) highlighting lesser-known decisions and cosmic consequences.",
+    "Detailed step-by-step metaphysical explanations of post-death soul journeys (Garuda Purana details beyond basic fear-mongering)."
   ],
   "saturated": [
-    "Generic, unedited routine Ekadashi and Ahoi Ashtami Vrat Kathas without unique narrative angles",
-    "Short generic Vastu tips (e.g., 'रसोई की 5 चीजें') lacking devotional or story context",
-    "Repetitive long-form unedited live stream re-uploads without highlighted narrative clips"
+    "Generic Krishna Janmashtami and Sita Agni Pariksha stories (Mystery of the World got under 0.04x vsNormal).",
+    "Standard template temple lists and Santan Prapti temple videos (Vedic charcha got 0.08x–0.1x vsNormal).",
+    "Over-done basic festival kathas without unique twists like generic Bhai Dooj, Govardhan Puja, or standard Navdurga compilations (0.01x–0.05x vsNormal)."
   ],
   "title_patterns": [
-    "Curiosity Riddles & Shock Quotes: '[Riddle/Quote] | वह कौन सी स्त्री है / ये दो लोग थे 😱'",
-    "Moral & Financial Contrast: 'आखिर क्यों माँ लक्ष्मी ने अमीर [X] छोड़ गरीब [Y] के घर...'",
-    "Divine Test & Miracle: '[Festival Name] की रात [Deity 1] और [Deity 2] की परीक्षा!'",
-    "Emotional Miracle Hook: 'आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब...'"
+    "[Rishi/Deity] ने [Character] के साथ ऐसा क्यों किया | [Purana Name] की अद्भुत कथा",
+    "तीनों देवताओं की उत्पत्ति कैसे हुई? [God A, B, C] के असली माता-पिता कौन हैं?",
+    "[Sacred Place/River] का रहस्य: [Afterlife/Moksha concept] की अनसुनी कहानी 😱",
+    "जब [Deity/Yamraj] [Situation] पहुँचे, तो स्वयं [Higher God] को देख दंग रह गए! 😱"
   ]
 }
