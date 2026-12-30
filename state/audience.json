@@ -1,48 +1,53 @@
 {
-  "at": "2026-12-30T06:12:02.610Z",
+  "at": "2026-12-30T14:14:57.366Z",
   "channels": [
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films"
+    "Vedic charcha",
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha"
   ],
   "wants": [
     {
-      "topic": "Festival-specific Vrat Kathas (Diwali, Dhanteras, Sharad Purnima)",
-      "evidence": "High vsNormal ratios (up to 34.89x) on channels like ⑱ƥѱȓãήȃ$ and Gyan Adhyatmik Katha during festive periods.",
+      "topic": "Mysteries and hidden secrets of pilgrimage sites",
+      "evidence": "Vedic charcha's Chardham video (vsNormal 119.27) and Mystery of the World's high-performing Puranic mystery content.",
       "strength": 10
     },
     {
-      "topic": "Moral dilemmas involving female protagonists (Lakshmi, Parvati, Savitri)",
-      "evidence": "Videos featuring Mata Lakshmi's tests or Sati Savitri's struggle against Yamraj consistently outperform standard content.",
+      "topic": "Afterlife and post-death soul journeys",
+      "evidence": "Vedic charcha's Garuda Purana video (2M+ views) shows a massive interest in the 'what happens after death' angle.",
       "strength": 9
     },
     {
-      "topic": "Mystery/Riddle-based mythological storytelling",
-      "evidence": "Fakt Mahadev's 'Riddle' style video (Day/Night woman) achieved 13.59x vsNormal, suggesting audiences enjoy interactive/curiosity-driven narratives.",
+      "topic": "Dramatic, emotional storytelling of Puranic characters",
+      "evidence": "Kahani Samrat's high-performance videos featuring dramatic character interactions (e.g., Mahadev, Yamraj).",
+      "strength": 9
+    },
+    {
+      "topic": "Origin stories of the Trinity (Brahma, Vishnu, Mahesh)",
+      "evidence": "Kalyug Rahasya's best-performing content focuses on the genealogy and origin of the deities.",
       "strength": 8
     },
     {
-      "topic": "Emotional/Poverty-to-Prosperity transformations",
-      "evidence": "High performance of stories involving 'poor sisters' or 'poor farmers' receiving divine intervention from deities.",
-      "strength": 8
+      "topic": "Ekadashi and Vrat (fasting) ritual guides",
+      "evidence": "FaKT Pauranik Katha's high views on specific Vrat Kathas like Devuthani Ekadashi.",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Detailed explanations of why specific rituals are performed (the 'why' behind the 'what' is often missing in shorter clips).",
-    "Clearer connections between historical mythological events and modern-day practical life problems.",
-    "High-quality visual storytelling for lesser-known Pauranik characters that are currently only covered in text-heavy formats."
+    "Deep dives into the scientific or geographical reasoning behind ancient temple locations.",
+    "Clear, concise explanations of complex Puranic genealogies (who is whose parent/child).",
+    "Visual storytelling that avoids repetitive stock footage or static images for high-stakes mythological battles."
   ],
   "saturated": [
-    "Generic Ekadashi Vrat Kathas (frequent low-performance indicates viewer fatigue).",
-    "Basic 'Do's and Don'ts' of kitchen/home vastu tips (these are seeing very low engagement relative to narrative kathas).",
-    "Repetitive daily live stream clips of the same popular preachers without unique highlights or curated edits."
+    "Generic 'Navratri' or 'Bhai Dooj' stories which are seasonal and highly competitive.",
+    "Basic 'Krishna Janm' (birth) stories which are covered by every channel during Janmashtami.",
+    "Standard 'Sita Agnipariksha' narratives (often seen as low-engagement or over-covered)."
   ],
   "title_patterns": [
-    "Using 'आखिर क्यों' (Why exactly) to frame a mystery or divine test.",
-    "Including high-stakes emotional triggers like 'सूनी गोद' (empty womb) or 'भयंकर गरीबी' (extreme poverty).",
-    "Combining festival names with 'कथा' (Story) and 'व्रत' (Vow/Fast) for searchability.",
-    "Using emojis like 😱, 🔱, and 👑 to signal high-drama or divine intervention."
+    "Using emojis (😱, 🙏, 🔱) to signal high stakes or divinity.",
+    "Incorporating 'Secret' (रहस्य), 'Truth' (सच), or 'Unknown' (अनसुने) in the title.",
+    "Mentioning specific scriptures (Garuda Purana, Devi Bhagwat) to build authority.",
+    "Framing stories as a 'Complete Story' (संपूर्ण कथा) to promise a one-stop-shop experience."
   ]
 }
