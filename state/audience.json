@@ -1,53 +1,42 @@
 {
-  "at": "2026-12-30T14:14:57.366Z",
+  "at": "2026-12-30T19:28:27.059Z",
   "channels": [
-    "Vedic charcha",
-    "Kahani Samrat",
-    "Mystery of the World",
-    "Kalyug Rahasya",
-    "FaKT Pauranik Katha"
+    "Shri Leela Charitam",
+    "Sanatan Divya Katha",
+    "Divya Bhakti Katha",
+    "har sam katha ",
+    "Hubba Bubba"
   ],
   "wants": [
     {
-      "topic": "Mysteries and hidden secrets of pilgrimage sites",
-      "evidence": "Vedic charcha's Chardham video (vsNormal 119.27) and Mystery of the World's high-performing Puranic mystery content.",
+      "topic": "Deities disguised as humble servants/laborers helping poor or vulnerable devotees",
+      "evidence": "Divya Bhakti Katha's Hanuman Ji working as a farm laborer (73.83 vsNormal), Shri Leela Charitam's Shiva/Krishna arriving to serve devotees (20.62 vsNormal), Sanatan Divya Katha's Durga serving in poor households (5.65 vsNormal)",
       "strength": 10
     },
     {
-      "topic": "Afterlife and post-death soul journeys",
-      "evidence": "Vedic charcha's Garuda Purana video (2M+ views) shows a massive interest in the 'what happens after death' angle.",
+      "topic": "Confrontations between Yamraj/Yamdoot and Mahadev over an elderly devotee's life",
+      "evidence": "Divya Bhakti Katha's Yamdoot trembling before Mahadev (48.16 vsNormal) and Shri Leela Charitam's Yamraj seeing Shiva sweeping floors for a devotee (7.83 vsNormal)",
       "strength": 9
     },
     {
-      "topic": "Dramatic, emotional storytelling of Puranic characters",
-      "evidence": "Kahani Samrat's high-performance videos featuring dramatic character interactions (e.g., Mahadev, Yamraj).",
-      "strength": 9
-    },
-    {
-      "topic": "Origin stories of the Trinity (Brahma, Vishnu, Mahesh)",
-      "evidence": "Kalyug Rahasya's best-performing content focuses on the genealogy and origin of the deities.",
+      "topic": "Devotees unknowingly mistreating or misidentifying a disguised deity before a major miracle is revealed",
+      "evidence": "Shri Leela Charitam's old woman chasing Shivji with a broom (7.77 vsNormal) and Divya Bhakti Katha's blind Sharda mistaking Lakshmi for a maid (16.13 vsNormal)",
       "strength": 8
-    },
-    {
-      "topic": "Ekadashi and Vrat (fasting) ritual guides",
-      "evidence": "FaKT Pauranik Katha's high views on specific Vrat Kathas like Devuthani Ekadashi.",
-      "strength": 7
     }
   ],
   "gaps": [
-    "Deep dives into the scientific or geographical reasoning behind ancient temple locations.",
-    "Clear, concise explanations of complex Puranic genealogies (who is whose parent/child).",
-    "Visual storytelling that avoids repetitive stock footage or static images for high-stakes mythological battles."
+    "Emotional storytelling around lesser-known acts of compassion by deities (e.g., Hanuman Ji helping with daily physical farm labor)",
+    "Deeper narrative Kathas explaining the exact miracle behind unexpected interactions between death (Yamraj) and supreme deities (Shiva/Krishna)",
+    "Narratives focusing on devotion despite severe disabilities or poverty without relying on generic Aesop fable adaptations"
   ],
   "saturated": [
-    "Generic 'Navratri' or 'Bhai Dooj' stories which are seasonal and highly competitive.",
-    "Basic 'Krishna Janm' (birth) stories which are covered by every channel during Janmashtami.",
-    "Standard 'Sita Agnipariksha' narratives (often seen as low-engagement or over-covered)."
+    "Standard repetitive Vrat Kathas without storytelling twists (e.g., Margashirsha Maas, Dhanu Sankranti)",
+    "Lazy adaptations of classic Western folktales with Hindu deities plugged in (e.g., Woodcutter and Gold Axe adapted with Goddess Lakshmi)",
+    "Slapstick or meme-based divine animated stories (e.g., 'Ganesh Ji's kitchen' or 'Gods hitting fruits with hammers')"
   ],
   "title_patterns": [
-    "Using emojis (😱, 🙏, 🔱) to signal high stakes or divinity.",
-    "Incorporating 'Secret' (रहस्य), 'Truth' (सच), or 'Unknown' (अनसुने) in the title.",
-    "Mentioning specific scriptures (Garuda Purana, Devi Bhagwat) to build authority.",
-    "Framing stories as a 'Complete Story' (संपूर्ण कथा) to promise a one-stop-shop experience."
+    "जब [Devotee/Yamdoot] [Action], तो स्वयं [Deity] को [Surprising Action] देख रह गया दंग! फिर हुआ चमत्कार...",
+    "[Adjective Devotee] के [Place] में [Disguise Role] बनकर आए/आईं [Deity]! फिर जो हुआ... 😱🙏",
+    "[Adjective Devotee] ने [Deity] को [Misconception] समझा! फिर हुआ ऐसा चमत्कार कि पूरा गाँव रह गया हैरान 😱"
   ]
 }
