@@ -1,41 +1,48 @@
 {
-  "at": "2026-12-29T14:59:07.946Z",
+  "at": "2026-12-30T06:12:02.610Z",
   "channels": [
-    "Shri Leela Charitam",
-    "Sanatan Divya Katha",
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba"
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Gods performing manual labor/domestic chores incognito for poor, elderly, or blind devotees",
-      "evidence": "Shri Leela Charitam (Yamraj sees Mahadev sweeping 16.29x, Mahadev picking wood 8.63x), Sanatan Divya Katha (Maa Durga as laborer 8.46x, sweeping hut 4.92x, grinding flour 2.92x), Divya Bhakti Katha (Hanuman Ji as farm laborer 68.41x, Lakshmi as maid 14.15x)",
+      "topic": "Festival-specific Vrat Kathas (Diwali, Dhanteras, Sharad Purnima)",
+      "evidence": "High vsNormal ratios (up to 34.89x) on channels like ⑱ƥѱȓãήȃ$ and Gyan Adhyatmik Katha during festive periods.",
       "strength": 10
     },
     {
-      "topic": "Yamdoot/Yamraj coming for a devotee's life and getting confronted/shocked by Mahadev",
-      "evidence": "Divya Bhakti Katha ('आधी रात को यमदूत पहुँचा... स्वयं महादेव को देख काँप उठा' - 43.38x vsNormal), Shri Leela Charitam ('जब वृद्ध के प्राण लेने पहुँचे यमराज... स्वयं महादेव को झाड़ू लगाते देख' - 16.29x vsNormal)",
+      "topic": "Moral dilemmas involving female protagonists (Lakshmi, Parvati, Savitri)",
+      "evidence": "Videos featuring Mata Lakshmi's tests or Sati Savitri's struggle against Yamraj consistently outperform standard content.",
       "strength": 9
     },
     {
-      "topic": "Mistaken identity: Blind or helpless devotees mistaking a deity for a servant or helper",
-      "evidence": "Divya Bhakti Katha ('अंधी शारदा ने मां लक्ष्मी को नौकरानी समझा' - 14.15x), Shri Leela Charitam ('अंधी अम्मा के कहने पर जंगल में लकड़ियां उठाने लगे स्वयं महादेव' - 8.63x)",
+      "topic": "Mystery/Riddle-based mythological storytelling",
+      "evidence": "Fakt Mahadev's 'Riddle' style video (Day/Night woman) achieved 13.59x vsNormal, suggesting audiences enjoy interactive/curiosity-driven narratives.",
+      "strength": 8
+    },
+    {
+      "topic": "Emotional/Poverty-to-Prosperity transformations",
+      "evidence": "High performance of stories involving 'poor sisters' or 'poor farmers' receiving divine intervention from deities.",
       "strength": 8
     }
   ],
   "gaps": [
-    "High-emotion story narratives featuring Hanuman Ji or Maa Durga helping destitute devotees in disguise; most small channels focus too much on generic ritual recitations rather than cinematic story kathas.",
-    "Dramatic face-offs between Yamraj/Yamdoot and Mahadev/Vishnu over righteous devotees."
+    "Detailed explanations of why specific rituals are performed (the 'why' behind the 'what' is often missing in shorter clips).",
+    "Clearer connections between historical mythological events and modern-day practical life problems.",
+    "High-quality visual storytelling for lesser-known Pauranik characters that are currently only covered in text-heavy formats."
   ],
   "saturated": [
-    "Standard repetitive Vrat Kathas (Somvar Pradosh, Shukravar Vrat, Dhanu Sankranti) without dramatic narrative hooks.",
-    "Traditional moral stories (e.g. Woodcutter and golden axe adapted with Maa Lakshmi).",
-    "Gimmicky AI facts/shorts or comedy angles featuring deities (e.g. Ganesh Ji's kitchen/humorous tropes)."
+    "Generic Ekadashi Vrat Kathas (frequent low-performance indicates viewer fatigue).",
+    "Basic 'Do's and Don'ts' of kitchen/home vastu tips (these are seeing very low engagement relative to narrative kathas).",
+    "Repetitive daily live stream clips of the same popular preachers without unique highlights or curated edits."
   ],
   "title_patterns": [
-    "जब [यमराज/यमदूत] पहुँचा [वृद्ध/भक्त] के प्राण लेने, तो स्वयं [महादेव/भगवान] को [झाड़ू लगाते/सामने] देख रह गया दंग! 😱 फिर जो हुआ...",
-    "[गरीब/अंधी अम्मा] के [खेत/घर] में [मजदूर/नौकरानी] बनकर आईं [माँ दुर्गा/लक्ष्मी/हनुमान जी]! 😱🙏 फिर हुआ चमत्कार",
-    "[अंधी/गरीब महिला] ने [देव/देवी] को [मजदूर/नौकरानी] समझा! फिर जो हुआ... 😱 | [Bhakti Story]"
+    "Using 'आखिर क्यों' (Why exactly) to frame a mystery or divine test.",
+    "Including high-stakes emotional triggers like 'सूनी गोद' (empty womb) or 'भयंकर गरीबी' (extreme poverty).",
+    "Combining festival names with 'कथा' (Story) and 'व्रत' (Vow/Fast) for searchability.",
+    "Using emojis like 😱, 🔱, and 👑 to signal high-drama or divine intervention."
   ]
 }
