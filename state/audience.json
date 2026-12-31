@@ -1,42 +1,49 @@
 {
-  "at": "2026-12-30T19:28:27.059Z",
+  "at": "2026-12-31T19:49:37.028Z",
   "channels": [
-    "Shri Leela Charitam",
-    "Sanatan Divya Katha",
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba"
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Deities disguised as humble servants/laborers helping poor or vulnerable devotees",
-      "evidence": "Divya Bhakti Katha's Hanuman Ji working as a farm laborer (73.83 vsNormal), Shri Leela Charitam's Shiva/Krishna arriving to serve devotees (20.62 vsNormal), Sanatan Divya Katha's Durga serving in poor households (5.65 vsNormal)",
+      "topic": "Vrat & Festival Kathas blended with Family Moral Conflict (Poor sister/devotee vs. Wealthy relative visited by Lakshmi/Shiva)",
+      "evidence": "18 Puranas hit 35x normal on Diwali Katha focusing on 'Lakshmi vs Daridrata', 8.39x on 'Mahadev & Parvati saving a poor sister's lap', and 4.75x on 'Kojagiri Purnima: Lakshmi leaving rich Jethani for poor Bahu'. Gyan Adhyatmik Katha also saw 4.5x-5.37x on Purnima/Diwali kathas.",
       "strength": 10
     },
     {
-      "topic": "Confrontations between Yamraj/Yamdoot and Mahadev over an elderly devotee's life",
-      "evidence": "Divya Bhakti Katha's Yamdoot trembling before Mahadev (48.16 vsNormal) and Shri Leela Charitam's Yamraj seeing Shiva sweeping floors for a devotee (7.83 vsNormal)",
+      "topic": "Epic Riddles and Mysterious Puzzles from Mahabharata/Ramayana ('वह कौन सी स्त्री है...')",
+      "evidence": "FaKT MAHADEV achieved 13.43x vsNormal (4.8M views) with the riddle angle 'दिन में बहन रात को नारी। सुबह लगे सबकी महतारी । वह कौन सी स्त्री है'.",
       "strength": 9
     },
     {
-      "topic": "Devotees unknowingly mistreating or misidentifying a disguised deity before a major miracle is revealed",
-      "evidence": "Shri Leela Charitam's old woman chasing Shivji with a broom (7.77 vsNormal) and Divya Bhakti Katha's blind Sharda mistaking Lakshmi for a maid (16.13 vsNormal)",
+      "topic": "Unrevealed Deathbed Secrets and Counter-Intuitive Revelations of Mythological Villains/Characters",
+      "evidence": "FaKT MAHADEV hit 4.43x vsNormal with 'मरते हुए रावण ने मंदोदरी से कहा मेरे सबसे बड़े शत्रु राम नहीं ये दो लोग थे' and 3.6x with Ratnavali-Tulsidas dialogue.",
       "strength": 8
+    },
+    {
+      "topic": "Pativrata and High-Stakes Devotion Narratives (Sati Savitri, Yama Confrontations)",
+      "evidence": "Rasiya Films achieved 342x vsNormal on 'सती सावित्री की सम्पूर्ण कथा | जब यमराज से पति के प्राण वापस ले आई सावित्री'.",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Emotional storytelling around lesser-known acts of compassion by deities (e.g., Hanuman Ji helping with daily physical farm labor)",
-    "Deeper narrative Kathas explaining the exact miracle behind unexpected interactions between death (Yamraj) and supreme deities (Shiva/Krishna)",
-    "Narratives focusing on devotion despite severe disabilities or poverty without relying on generic Aesop fable adaptations"
+    "Deep contextual background behind famous curses and obscure dialogue exchanges (viewers drop off standard day-by-day ritual recitations and seek dramatic conversational storytelling).",
+    "Detailed narrative resolution of moral and karmic dilemmas rather than high-level philosophical summaries.",
+    "Cinematic visual retelling of legendary devotion tales (like Savitri defeating Yamraj) with strong emotional depth rather than simple static slideshows."
   ],
   "saturated": [
-    "Standard repetitive Vrat Kathas without storytelling twists (e.g., Margashirsha Maas, Dhanu Sankranti)",
-    "Lazy adaptations of classic Western folktales with Hindu deities plugged in (e.g., Woodcutter and Gold Axe adapted with Goddess Lakshmi)",
-    "Slapstick or meme-based divine animated stories (e.g., 'Ganesh Ji's kitchen' or 'Gods hitting fruits with hammers')"
+    "Standard repetitive Navratri daily roop stories (e.g., Maa Kalratri/Kushmanda day 4/7 kathas plummeting to 0.10x - 0.22x vsNormal).",
+    "Generic Vastu tips, totke, and kitchen superstitions (e.g., 'रसोई की 5 चीजे दूसरों को देने से भयंकर गरीबी आती है' hitting rock-bottom 0.02x vsNormal).",
+    "Basic Sita Vanvas/Pitra Paksha ritual explanations without dramatic twists (e.g., Sita pind daan to Dasharath at 0.03x vsNormal).",
+    "Short-form comedic or low-effort moral shorts without deep mythological narrative."
   ],
   "title_patterns": [
-    "जब [Devotee/Yamdoot] [Action], तो स्वयं [Deity] को [Surprising Action] देख रह गया दंग! फिर हुआ चमत्कार...",
-    "[Adjective Devotee] के [Place] में [Disguise Role] बनकर आए/आईं [Deity]! फिर जो हुआ... 😱🙏",
-    "[Adjective Devotee] ने [Deity] को [Misconception] समझा! फिर हुआ ऐसा चमत्कार कि पूरा गाँव रह गया हैरान 😱"
+    "Riddle/Mystery Hook: [महाभारत/रामायण] + [रहस्यमयी पहेली/सवाल] + 'वह कौन सी स्त्री/पात्र है?'",
+    "Dying Words / Secret Revelation: 'मरते हुए [पात्र] ने [पात्र] से कहा मेरे सबसे बड़े शत्रु/रहस्य [X] नहीं ये थे'",
+    "Social/Class Contrast Divine Miracle: 'आखिर क्यों [भगवान] ने अमीर [जेठानी/राजा] का महल छोड़ गरीब [बहू/बहन] के घर...?'",
+    "High-Stakes Showdown: 'जब [भक्त/सती] ने [यमराज/देवता] से वापस छीन लिए [प्राण/वरदान] | सम्पूर्ण कथा'"
   ]
 }
