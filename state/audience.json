@@ -1,49 +1,48 @@
 {
-  "at": "2026-12-31T19:49:37.028Z",
+  "at": "2026-12-31T23:32:41.396Z",
   "channels": [
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films"
+    "Vedic charcha",
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Kalyug Rahasya",
+    "FaKT Pauranik Katha"
   ],
   "wants": [
     {
-      "topic": "Vrat & Festival Kathas blended with Family Moral Conflict (Poor sister/devotee vs. Wealthy relative visited by Lakshmi/Shiva)",
-      "evidence": "18 Puranas hit 35x normal on Diwali Katha focusing on 'Lakshmi vs Daridrata', 8.39x on 'Mahadev & Parvati saving a poor sister's lap', and 4.75x on 'Kojagiri Purnima: Lakshmi leaving rich Jethani for poor Bahu'. Gyan Adhyatmik Katha also saw 4.5x-5.37x on Purnima/Diwali kathas.",
+      "topic": "Garuda Purana & Afterlife Secrets (Death Journey, Vaitarni River, Yamraj Encounters)",
+      "evidence": "Vedic charcha's Vaitarni video (vsNormal 19.7, 2M+ views) and Kahani Samrat's Yamraj encounter video (vsNormal 12.47, 2.4M views).",
       "strength": 10
     },
     {
-      "topic": "Epic Riddles and Mysterious Puzzles from Mahabharata/Ramayana ('वह कौन सी स्त्री है...')",
-      "evidence": "FaKT MAHADEV achieved 13.43x vsNormal (4.8M views) with the riddle angle 'दिन में बहन रात को नारी। सुबह लगे सबकी महतारी । वह कौन सी स्त्री है'.",
+      "topic": "Sacred Pilgrimage Mysteries & Chardham Pauranik Rahasya",
+      "evidence": "Vedic charcha's Chardham video achieved an extreme viral spike (vsNormal 118.33, 20k views/day).",
       "strength": 9
     },
     {
-      "topic": "Unrevealed Deathbed Secrets and Counter-Intuitive Revelations of Mythological Villains/Characters",
-      "evidence": "FaKT MAHADEV hit 4.43x vsNormal with 'मरते हुए रावण ने मंदोदरी से कहा मेरे सबसे बड़े शत्रु राम नहीं ये दो लोग थे' and 3.6x with Ratnavali-Tulsidas dialogue.",
-      "strength": 8
+      "topic": "Lesser-Known Puranic Controversies & Secret Tales (Markandeya Purana, Satyavati-Parashar, Devi Bhagavat)",
+      "evidence": "Mystery of the World's Rishi Markandeya video (vsNormal 42.7) and Parashar-Satyavati story (vsNormal 12.48).",
+      "strength": 9
     },
     {
-      "topic": "Pativrata and High-Stakes Devotion Narratives (Sati Savitri, Yama Confrontations)",
-      "evidence": "Rasiya Films achieved 342x vsNormal on 'सती सावित्री की सम्पूर्ण कथा | जब यमराज से पति के प्राण वापस ले आई सावित्री'.",
-      "strength": 7
+      "topic": "Cosmic Origins of the Trinity (Brahma, Vishnu, Mahesh Birth Secrets)",
+      "evidence": "Kalyug Rahasya's top two videos focus on the origin of the Trinity via Devi Bhagavat Purana (vsNormal 5.64 and 5.5).",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Deep contextual background behind famous curses and obscure dialogue exchanges (viewers drop off standard day-by-day ritual recitations and seek dramatic conversational storytelling).",
-    "Detailed narrative resolution of moral and karmic dilemmas rather than high-level philosophical summaries.",
-    "Cinematic visual retelling of legendary devotion tales (like Savitri defeating Yamraj) with strong emotional depth rather than simple static slideshows."
+    "In-depth, story-driven explanations of obscure Puranas (e.g., Markandeya Purana, Devi Bhagavat Purana) beyond basic summary videos.",
+    "Detailed, authentic step-by-step breakdowns of post-death soul journeys according to Garuda Purana explained in narrative form.",
+    "Unheard Vishnu Avatars (e.g., Hayagriva) and secret origins of deities that mainstream channels skip."
   ],
   "saturated": [
-    "Standard repetitive Navratri daily roop stories (e.g., Maa Kalratri/Kushmanda day 4/7 kathas plummeting to 0.10x - 0.22x vsNormal).",
-    "Generic Vastu tips, totke, and kitchen superstitions (e.g., 'रसोई की 5 चीजे दूसरों को देने से भयंकर गरीबी आती है' hitting rock-bottom 0.02x vsNormal).",
-    "Basic Sita Vanvas/Pitra Paksha ritual explanations without dramatic twists (e.g., Sita pind daan to Dasharath at 0.03x vsNormal).",
-    "Short-form comedic or low-effort moral shorts without deep mythological narrative."
+    "Standard Ramayana moments like Sita Agni Pariksha and merging into Earth (vsNormal 0.05).",
+    "Basic Krishna Janmashtami dungeon birth stories without a new angle (vsNormal 0.04).",
+    "Generic festival Vrat Kathas uploaded out of season or without dramatic narrative framing (vsNormal 0.01).",
+    "Generic temple lists (e.g., 'Top 5 temples for Santan Prapti' vsNormal 0.08) and surface-level Ravana biography videos (vsNormal 0.09)."
   ],
   "title_patterns": [
-    "Riddle/Mystery Hook: [महाभारत/रामायण] + [रहस्यमयी पहेली/सवाल] + 'वह कौन सी स्त्री/पात्र है?'",
-    "Dying Words / Secret Revelation: 'मरते हुए [पात्र] ने [पात्र] से कहा मेरे सबसे बड़े शत्रु/रहस्य [X] नहीं ये थे'",
-    "Social/Class Contrast Divine Miracle: 'आखिर क्यों [भगवान] ने अमीर [जेठानी/राजा] का महल छोड़ गरीब [बहू/बहन] के घर...?'",
-    "High-Stakes Showdown: 'जब [भक्त/सती] ने [यमराज/देवता] से वापस छीन लिए [प्राण/वरदान] | सम्पूर्ण कथा'"
+    "[Dramatic Character Act/Conflict] + [Shocking Question 😱] + [Purana Name/Rahasya]",
+    "[Cosmic Mystery Question: e.g., तीनों देवताओं की उत्पत्ति कैसे हुई?] + [Purana Reference 🔱]",
+    "[Destination/Afterlife Concept] का रहस्य: मृत्यु के बाद [Subject] की भयावह यात्रा | [Source Purana]"
   ]
 }
