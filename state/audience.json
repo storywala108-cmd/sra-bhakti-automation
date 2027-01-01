@@ -1,47 +1,48 @@
 {
-  "at": "2027-01-01T14:55:40.519Z",
+  "at": "2027-01-01T19:47:12.287Z",
   "channels": [
-    "Shri Leela Charitam",
-    "Sanatan Divya Katha",
-    "Divya Bhakti Katha",
-    "har sam katha ",
-    "Hubba Bubba"
+    "⑱ƥѱȓãήȃ$",
+    "Gyan Adhyatmik Katha",
+    "FaKT MAHADEV",
+    "प्रदीप मिश्रा महादेव Live",
+    "Rasiya Films"
   ],
   "wants": [
     {
-      "topic": "Deities (Mahadev, Maa Durga, Hanuman, Mata Lakshmi) performing humble manual labor in disguise for poor/vulnerable devotees",
-      "evidence": "Hanuman Ji as field laborer (81.89x vsNormal), Shiva serving disguised as a worker (16.27x), Maa Durga sweeping huts/running flour mill (8.17x, 4.84x, 2.86x)",
+      "topic": "Festival-Specific Vrat Kathas (Diwali, Dhanteras, Sharad Purnima)",
+      "evidence": "High vsNormal ratios across multiple channels (e.g., ⑱ƥѱȓãήȃ$ and Gyan Adhyatmik Katha) for seasonal content.",
       "strength": 10
     },
     {
-      "topic": "Yamraj / Yamdoot confronting Deities protecting elderly devotees",
-      "evidence": "Yamdoot reaching to take an old man's soul and trembling after seeing Mahadev himself sweeping/guarding (54.26x and 7.67x vsNormal)",
+      "topic": "Moral Dilemmas of Deities/Mythological Figures",
+      "evidence": "Videos focusing on why a god punished or saved someone (e.g., 'Why did Mahadev save this poor sister') consistently outperform.",
       "strength": 9
     },
     {
-      "topic": "Devotees unwittingly mistaking disguised Gods/Goddesses for servants or intruders",
-      "evidence": "Blind woman mistaking Mata Lakshmi for a maidservant (19.08x vsNormal) and old woman chasing Lord Shiva with a broom (7.8x vsNormal)",
-      "strength": 9
+      "topic": "Riddle-style/Mystery Mythology",
+      "evidence": "Fakt Mahadev's top video regarding a riddle about a woman/sister/mother figure generated massive engagement.",
+      "strength": 8
     },
     {
-      "topic": "Specific, numbered Vrat Kathas offering concrete ritual solutions for household prosperity",
-      "evidence": "'7 मंगलवार की व्रत कथा' (5.75x vsNormal) and '21 सोमवार तक शिवजी को बेलपत्र' (2.48x vsNormal)",
-      "strength": 7
+      "topic": "The 'Poor Person blessed by Divinity' trope",
+      "evidence": "Multiple top-performing videos across channels feature the 'Poor vs Rich' or 'Poverty to Prosperity' narrative linked to Lakshmi or Mahadev.",
+      "strength": 9
     }
   ],
   "gaps": [
-    "Authentic Leelas from Bhakta Charitra where God serves as a house-help (e.g., Sant Eknath's Shrikhandya or Sant Damaji's Vithoba) narrated with deep emotional resonance instead of quick AI tropes",
-    "Kathas resolving specific real-life distress (e.g., daughter's wedding obstacles, severe debt, family illness) through secret divine service",
-    "Detailed post-revelation stories showing the spiritual and material transformation of the entire village"
+    "Deep dives into the specific karmic reasons for suffering (e.g., 'Why did I suffer this in a past life' as asked in Sita/Valmiki context).",
+    "Practical application of Pauranik stories to modern household problems beyond just 'Vastu tips'.",
+    "Detailed explanations of minor characters' backstories that are usually skipped in mainstream Ramayan/Mahabharat retellings."
   ],
   "saturated": [
-    "Generic moralistic 'God tests devotee' stories (0x to 0.01x vsNormal)",
-    "Humorous or slapstick depictions of deities like 'Ganesh ji ki rasoi comedy' (0.2x vsNormal)",
-    "Overused tropes of rich Seths driving away Lakshmi without compelling plot twists (0.16x vsNormal)"
+    "Generic 'Navratri' daily stories (as seen by the low performance of specific day-by-day Navratri videos).",
+    "General 'Vastu' tips that are not tied to a specific narrative or story.",
+    "Repetitive 'Live' streams of the same preacher without unique highlights or specific thematic titles."
   ],
   "title_patterns": [
-    "मज़दूर/नौकर बनकर आए [देवता]! 😱 + [सूखा खेत/गरीब की झोपड़ी] + फिर हुआ चमत्कार",
-    "जब [वृद्ध] के प्राण लेने पहुँचे यमराज, तो स्वयं [महादेव] को [झाड़ू लगाते/सेवा करते] देख काँप उठा!",
-    "[अंधे/वृद्ध भक्त] ने [माता लक्ष्मी/शिवजी] को समझा [नौकरानी/साधारण व्यक्ति]! फिर जो हुआ... 😱🙏"
+    "Use of emotional hooks like 'आखिर क्यों' (Why exactly) and 'सूनी गोद' (Empty womb/despair).",
+    "Inclusion of emojis (🔱, 😱, 👑) to signal high-stakes mythological drama.",
+    "Framing the story as a test or examination of character (e.g., 'Mata Lakshmi ki pariksha').",
+    "Highlighting the 'Poor vs Rich' dynamic directly in the title."
   ]
 }
