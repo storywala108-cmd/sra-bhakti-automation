@@ -1,48 +1,48 @@
 {
-  "at": "2027-01-01T19:47:12.287Z",
+  "at": "2027-01-02T05:59:04.050Z",
   "channels": [
-    "⑱ƥѱȓãήȃ$",
-    "Gyan Adhyatmik Katha",
-    "FaKT MAHADEV",
-    "प्रदीप मिश्रा महादेव Live",
-    "Rasiya Films"
+    "Kids Coco",
+    "Vedic charcha",
+    "Kahani Samrat",
+    "Mystery of the World",
+    "Kalyug Rahasya"
   ],
   "wants": [
     {
-      "topic": "Festival-Specific Vrat Kathas (Diwali, Dhanteras, Sharad Purnima)",
-      "evidence": "High vsNormal ratios across multiple channels (e.g., ⑱ƥѱȓãήȃ$ and Gyan Adhyatmik Katha) for seasonal content.",
+      "topic": "Afterlife and Post-Death Journeys",
+      "evidence": "Vedic charcha's 'Vaitarani Nadi' video (vsNormal 19.7) and 'Garuda Purana' focus.",
       "strength": 10
     },
     {
-      "topic": "Moral Dilemmas of Deities/Mythological Figures",
-      "evidence": "Videos focusing on why a god punished or saved someone (e.g., 'Why did Mahadev save this poor sister') consistently outperform.",
+      "topic": "Origin Stories of Tridev (Brahma, Vishnu, Mahesh)",
+      "evidence": "Kalyug Rahasya's high performance on 'Origin of Gods' videos (vsNormal 5.5 - 5.7).",
       "strength": 9
     },
     {
-      "topic": "Riddle-style/Mystery Mythology",
-      "evidence": "Fakt Mahadev's top video regarding a riddle about a woman/sister/mother figure generated massive engagement.",
+      "topic": "Mythological 'Secret' or 'Unknown' History",
+      "evidence": "Vedic charcha's 'Chardham Yatra' secrets (vsNormal 116.37) and Mystery of the World's 'Markandeya Purana' content.",
+      "strength": 9
+    },
+    {
+      "topic": "Divine Leela involving common mortals",
+      "evidence": "Kahani Samrat's success with 'Yamraj and the old man' and 'Mahadev and the thief' stories.",
       "strength": 8
-    },
-    {
-      "topic": "The 'Poor Person blessed by Divinity' trope",
-      "evidence": "Multiple top-performing videos across channels feature the 'Poor vs Rich' or 'Poverty to Prosperity' narrative linked to Lakshmi or Mahadev.",
-      "strength": 9
     }
   ],
   "gaps": [
-    "Deep dives into the specific karmic reasons for suffering (e.g., 'Why did I suffer this in a past life' as asked in Sita/Valmiki context).",
-    "Practical application of Pauranik stories to modern household problems beyond just 'Vastu tips'.",
-    "Detailed explanations of minor characters' backstories that are usually skipped in mainstream Ramayan/Mahabharat retellings."
+    "In-depth, non-repetitive explanations of specific Puranic lineages beyond just the main deities.",
+    "Visualizing complex metaphysical concepts like the 'Vaitarani river' or 'Soul's journey' without relying on stock footage.",
+    "Addressing specific logical contradictions in mythological timelines that viewers ask about in comments."
   ],
   "saturated": [
-    "Generic 'Navratri' daily stories (as seen by the low performance of specific day-by-day Navratri videos).",
-    "General 'Vastu' tips that are not tied to a specific narrative or story.",
-    "Repetitive 'Live' streams of the same preacher without unique highlights or specific thematic titles."
+    "Generic Navratri or seasonal festival recaps (low performance for Kalyug Rahasya).",
+    "Basic Ramayana summaries (low performance for Mystery of the World).",
+    "General 'Miracle' stories of popular temples without specific historical context."
   ],
   "title_patterns": [
-    "Use of emotional hooks like 'आखिर क्यों' (Why exactly) and 'सूनी गोद' (Empty womb/despair).",
-    "Inclusion of emojis (🔱, 😱, 👑) to signal high-stakes mythological drama.",
-    "Framing the story as a test or examination of character (e.g., 'Mata Lakshmi ki pariksha').",
-    "Highlighting the 'Poor vs Rich' dynamic directly in the title."
+    "Use of high-stakes, emotional hooks (e.g., 'Yamraj', 'Death', 'Secrets', 'Shocking')",
+    "Inclusion of emojis to signal drama (😱, 🔱, 🙏, 😳)",
+    "Framing content as 'Unknown' or 'Hidden' (e.g., 'Ansune Rahasya', 'Real Story')",
+    "Direct questioning in titles to trigger curiosity (e.g., 'Who are the real parents?', 'Why did he do this?')"
   ]
 }
